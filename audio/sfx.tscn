@@ -1,0 +1,111 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://audio/Sfx.cs" id="1_sfx"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/impactGlass_light_000.ogg" id="2_p0"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/impactGlass_light_001.ogg" id="3_p1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/impactGlass_light_002.ogg" id="4_p2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/impactGlass_light_003.ogg" id="5_p3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/impactGlass_light_004.ogg" id="6_p4"]
+[ext_resource type="AudioStream" path="res://assets/audio/ui/switch3.ogg" id="7_switch"]
+[ext_resource type="AudioStream" path="res://assets/audio/ui/switch6.ogg" id="8_ignite"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/metalLatch.ogg" id="9_locked"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/impactBell_heavy_000.ogg" id="10_bell0"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/impactBell_heavy_001.ogg" id="11_bell1"]
+[ext_resource type="AudioStream" path="res://assets/audio/ui/rollover2.ogg" id="12_prompt"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/bookOpen.ogg" id="13_open"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/bookClose.ogg" id="14_close"]
+[ext_resource type="AudioStream" path="res://assets/audio/ui/click2.ogg" id="15_msg"]
+
+[node name="Sfx" type="Node"]
+script = ExtResource("1_sfx")
+
+[node name="ShardPickup0" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("2_p0")
+volume_db = -6.0
+unit_size = 6.0
+max_distance = 30.0
+bus = &"SFX"
+
+[node name="ShardPickup1" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("3_p1")
+volume_db = -6.0
+unit_size = 6.0
+max_distance = 30.0
+bus = &"SFX"
+
+[node name="ShardPickup2" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("4_p2")
+volume_db = -6.0
+unit_size = 6.0
+max_distance = 30.0
+bus = &"SFX"
+
+[node name="ShardPickup3" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("5_p3")
+volume_db = -6.0
+unit_size = 6.0
+max_distance = 30.0
+bus = &"SFX"
+
+[node name="ShardPickup4" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("6_p4")
+volume_db = -6.0
+unit_size = 6.0
+max_distance = 30.0
+bus = &"SFX"
+
+[node name="LanternSwitch" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("7_switch")
+volume_db = -6.0
+unit_size = 5.0
+max_distance = 24.0
+bus = &"SFX"
+
+[node name="FireIgnite" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("8_ignite")
+volume_db = -4.0
+pitch_scale = 0.8
+unit_size = 5.0
+max_distance = 24.0
+bus = &"SFX"
+
+[node name="BarrierLocked" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("9_locked")
+volume_db = -2.0
+unit_size = 6.0
+max_distance = 30.0
+bus = &"SFX"
+
+[node name="BarrierOpen" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("10_bell0")
+volume_db = -2.0
+unit_size = 10.0
+max_distance = 48.0
+bus = &"SFX"
+
+[node name="AltarComplete" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("11_bell1")
+volume_db = -2.0
+unit_size = 10.0
+max_distance = 48.0
+bus = &"SFX"
+
+[node name="Prompt" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("12_prompt")
+volume_db = -14.0
+bus = &"UI"
+
+[node name="NoteOpen" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("13_open")
+volume_db = -4.0
+bus = &"UI"
+
+[node name="NoteClose" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("14_close")
+volume_db = -4.0
+bus = &"UI"
+
+[node name="Message" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("15_msg")
+volume_db = -10.0
+bus = &"UI"

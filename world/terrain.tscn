@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/ground/forest_leaves_04_diff_1k.jpg" id="1_albedo"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/forest_leaves_04_nor_gl_1k.jpg" id="2_normal"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/forest_leaves_04_rough_1k.jpg" id="3_rough"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ground"]
+albedo_color = Color(0.78, 0.74, 0.7, 1)
+albedo_texture = ExtResource("1_albedo")
+roughness_texture = ExtResource("3_rough")
+normal_enabled = true
+normal_scale = 0.5
+normal_texture = ExtResource("2_normal")
+uv1_scale = Vector3(80, 80, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ground"]
+material = SubResource("StandardMaterial3D_ground")
+size = Vector2(240, 240)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ground"]
+size = Vector3(240, 1, 240)
+
+[node name="Terrain" type="StaticBody3D" groups=["surface_grass"]]
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_ground")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_ground")

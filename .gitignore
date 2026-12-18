@@ -1,0 +1,15 @@
+# Cache dan hasil build Godot (dibuat ulang otomatis)
+.godot/
+bin/
+obj/
+*.mono
+# Hasil export
+export_presets.cfg.bak
+build/
+# Editor/OS
+.vs/
+.idea/
+.vscode/
+*.user
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/nature/ground_riverStraight.glb" id="1_water"]
+
+[node name="Pond" type="Node3D"]
+
+[node name="Water1" parent="." instance=ExtResource("1_water")]
+transform = Transform3D(2.44929e-16, 0, 4, 0, 4, 0, -4, 0, 2.44929e-16, -2, 0, -4)
+
+[node name="Water2" parent="." instance=ExtResource("1_water")]
+transform = Transform3D(2.44929e-16, 0, 4, 0, 4, 0, -4, 0, 2.44929e-16, -2, 0, 0)
+
+[node name="Water3" parent="." instance=ExtResource("1_water")]
+transform = Transform3D(2.44929e-16, 0, 4, 0, 4, 0, -4, 0, 2.44929e-16, -2, 0, 4)
+
+[node name="Water4" parent="." instance=ExtResource("1_water")]
+transform = Transform3D(2.44929e-16, 0, 4, 0, 4, 0, -4, 0, 2.44929e-16, 2, 0, -4)
+
+[node name="Water5" parent="." instance=ExtResource("1_water")]
+transform = Transform3D(2.44929e-16, 0, 4, 0, 4, 0, -4, 0, 2.44929e-16, 2, 0, 0)
+
+[node name="Water6" parent="." instance=ExtResource("1_water")]
+transform = Transform3D(2.44929e-16, 0, 4, 0, 4, 0, -4, 0, 2.44929e-16, 2, 0, 4)

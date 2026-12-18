@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://objects/Readable.cs" id="1_readable"]
+[ext_resource type="PackedScene" path="res://assets/models/nature/sign.glb" id="2_model"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_board"]
+size = Vector3(1.2, 1.7, 0.3)
+
+[node name="ReadableSign" type="StaticBody3D"]
+script = ExtResource("1_readable")
+Title = "Papan Petunjuk"
+Text = "Tulis isi papan di sini."
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("BoxShape3D_board")
+
+[node name="Model" parent="." instance=ExtResource("2_model")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)

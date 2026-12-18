@@ -1,0 +1,51 @@
+[gd_scene load_steps=18 format=3]
+
+[ext_resource type="Script" path="res://player/Player.cs" id="1_player"]
+[ext_resource type="Script" path="res://player/Footsteps.cs" id="2_footsteps"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_000.ogg" id="3_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_001.ogg" id="4_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_002.ogg" id="5_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_003.ogg" id="6_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_004.ogg" id="7_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_000.ogg" id="8_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_001.ogg" id="9_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_002.ogg" id="10_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_003.ogg" id="11_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_004.ogg" id="12_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_000.ogg" id="13_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_001.ogg" id="14_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_002.ogg" id="15_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_003.ogg" id="16_step"]
+[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_004.ogg" id="17_step"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.35
+height = 1.7
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_player")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head"]
+fov = 75.0
+current = true
+
+[node name="InteractRay" type="RayCast3D" parent="Head/Camera3D"]
+target_position = Vector3(0, 0, -2.5)
+[node name="FootRay" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+target_position = Vector3(0, -0.6, 0)
+
+[node name="Footsteps" type="AudioStreamPlayer" parent="."]
+volume_db = -8.0
+bus = &"SFX"
+script = ExtResource("2_footsteps")
+GrassSteps = Array[AudioStream]([ExtResource("3_step"), ExtResource("4_step"), ExtResource("5_step"), ExtResource("6_step"), ExtResource("7_step")])
+StoneSteps = Array[AudioStream]([ExtResource("8_step"), ExtResource("9_step"), ExtResource("10_step"), ExtResource("11_step"), ExtResource("12_step")])
+WoodSteps = Array[AudioStream]([ExtResource("13_step"), ExtResource("14_step"), ExtResource("15_step"), ExtResource("16_step"), ExtResource("17_step")])
