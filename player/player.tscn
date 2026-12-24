@@ -1,48 +1,49 @@
-[gd_scene load_steps=18 format=3]
+[gd_scene format=3 uid="uid://dlchxe8svqj7s"]
 
-[ext_resource type="Script" path="res://player/Player.cs" id="1_player"]
-[ext_resource type="Script" path="res://player/Footsteps.cs" id="2_footsteps"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_000.ogg" id="3_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_001.ogg" id="4_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_002.ogg" id="5_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_003.ogg" id="6_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_grass_004.ogg" id="7_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_000.ogg" id="8_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_001.ogg" id="9_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_002.ogg" id="10_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_003.ogg" id="11_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_concrete_004.ogg" id="12_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_000.ogg" id="13_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_001.ogg" id="14_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_002.ogg" id="15_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_003.ogg" id="16_step"]
-[ext_resource type="AudioStream" path="res://assets/audio/footsteps/footstep_wood_004.ogg" id="17_step"]
+[ext_resource type="Script" uid="uid://cud20yrsw8mtk" path="res://player/Player.cs" id="1_player"]
+[ext_resource type="Script" uid="uid://csfvi23kluub5" path="res://player/Footsteps.cs" id="2_footsteps"]
+[ext_resource type="AudioStream" uid="uid://dqie0mfhxr3lu" path="res://assets/audio/footsteps/footstep_grass_000.ogg" id="3_step"]
+[ext_resource type="AudioStream" uid="uid://dvwsr1ud3kuj" path="res://assets/audio/footsteps/footstep_grass_001.ogg" id="4_step"]
+[ext_resource type="AudioStream" uid="uid://bcf1rhkfyod2u" path="res://assets/audio/footsteps/footstep_grass_002.ogg" id="5_step"]
+[ext_resource type="AudioStream" uid="uid://c4l85dia0knoy" path="res://assets/audio/footsteps/footstep_grass_003.ogg" id="6_step"]
+[ext_resource type="AudioStream" uid="uid://dgpqvl77y6r6a" path="res://assets/audio/footsteps/footstep_grass_004.ogg" id="7_step"]
+[ext_resource type="AudioStream" uid="uid://bmwt16f6dkik2" path="res://assets/audio/footsteps/footstep_concrete_000.ogg" id="8_step"]
+[ext_resource type="AudioStream" uid="uid://dlf25i83tik0e" path="res://assets/audio/footsteps/footstep_concrete_001.ogg" id="9_step"]
+[ext_resource type="AudioStream" uid="uid://c6yg3pwm866d2" path="res://assets/audio/footsteps/footstep_concrete_002.ogg" id="10_step"]
+[ext_resource type="AudioStream" uid="uid://bdfp34k3aa7v4" path="res://assets/audio/footsteps/footstep_concrete_003.ogg" id="11_step"]
+[ext_resource type="AudioStream" uid="uid://rpfsvbas23g0" path="res://assets/audio/footsteps/footstep_concrete_004.ogg" id="12_step"]
+[ext_resource type="AudioStream" uid="uid://c2mlk4mhx1715" path="res://assets/audio/footsteps/footstep_wood_000.ogg" id="13_step"]
+[ext_resource type="AudioStream" uid="uid://dqgixj0xlagfb" path="res://assets/audio/footsteps/footstep_wood_001.ogg" id="14_step"]
+[ext_resource type="AudioStream" uid="uid://vo0ut0mv6j4i" path="res://assets/audio/footsteps/footstep_wood_002.ogg" id="15_step"]
+[ext_resource type="AudioStream" uid="uid://yx4xskji56tb" path="res://assets/audio/footsteps/footstep_wood_003.ogg" id="16_step"]
+[ext_resource type="AudioStream" uid="uid://bwmaipceelqcp" path="res://assets/audio/footsteps/footstep_wood_004.ogg" id="17_step"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
 radius = 0.35
 height = 1.7
 
-[node name="Player" type="CharacterBody3D"]
+[node name="Player" type="CharacterBody3D" unique_id=945633641]
 script = ExtResource("1_player")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=571265571]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
 shape = SubResource("CapsuleShape3D_body")
 
-[node name="Head" type="Node3D" parent="."]
+[node name="Head" type="Node3D" parent="." unique_id=1801426951]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
 
-[node name="Camera3D" type="Camera3D" parent="Head"]
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=2007479604]
 fov = 75.0
 current = true
 
-[node name="InteractRay" type="RayCast3D" parent="Head/Camera3D"]
+[node name="InteractRay" type="RayCast3D" parent="Head/Camera3D" unique_id=1979843354]
 target_position = Vector3(0, 0, -2.5)
-[node name="FootRay" type="RayCast3D" parent="."]
+
+[node name="FootRay" type="RayCast3D" parent="." unique_id=2051006930]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
 target_position = Vector3(0, -0.6, 0)
 
-[node name="Footsteps" type="AudioStreamPlayer" parent="."]
+[node name="Footsteps" type="AudioStreamPlayer" parent="." unique_id=1039893303]
 volume_db = -8.0
 bus = &"SFX"
 script = ExtResource("2_footsteps")

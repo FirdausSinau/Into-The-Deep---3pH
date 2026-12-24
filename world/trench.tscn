@@ -1,0 +1,347 @@
+[gd_scene format=3 uid="uid://bed0kdplo633e"]
+
+[ext_resource type="Script" uid="uid://dtfm4x2llpla" path="res://scripts/PropScatter.cs" id="1_scatter"]
+[ext_resource type="PackedScene" path="res://props/rock_large.tscn" id="2_rock_large"]
+[ext_resource type="PackedScene" path="res://props/rock_small.tscn" id="3_rock_small"]
+[ext_resource type="PackedScene" path="res://props/rock_tall.tscn" id="4_rock_tall"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_g"]
+albedo_color = Color(0, 1, 0.3, 1)
+emission_enabled = true
+emission = Color(0, 1, 0.3, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="StandardMaterial3D" id="Mat_y"]
+albedo_color = Color(1, 0.9, 0, 1)
+emission_enabled = true
+emission = Color(1, 0.9, 0, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="StandardMaterial3D" id="Mat_r"]
+albedo_color = Color(1, 0.1, 0.1, 1)
+emission_enabled = true
+emission = Color(1, 0.1, 0.1, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="SphereMesh" id="Sphere_marker"]
+radius = 1.5
+height = 3.0
+
+[node name="Trench" type="Node3D"]
+
+[node name="Walls" type="Node3D" parent="."]
+
+[node name="Z1_Left" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 0, 200)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 15
+AreaSize = Vector2(12, 130)
+Seed = 1
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z1_Right" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, 200)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 15
+AreaSize = Vector2(12, 130)
+Seed = 2
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z1_BlokA" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 160)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 6
+AreaSize = Vector2(50, 12)
+Seed = 3
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z1_BlokB" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25, 0, 127)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 6
+AreaSize = Vector2(50, 12)
+Seed = 4
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Gate1_L" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, 100)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 6
+AreaSize = Vector2(40, 12)
+Seed = 5
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Gate1_R" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 100)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 6
+AreaSize = Vector2(40, 12)
+Seed = 6
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z2_Left" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 0, 20)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 14
+AreaSize = Vector2(12, 150)
+Seed = 7
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z2_Right" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, 20)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 14
+AreaSize = Vector2(12, 150)
+Seed = 8
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z2_Pulau1" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, 65)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 4
+AreaSize = Vector2(20, 20)
+Seed = 9
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z2_Pulau2" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 0)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 5
+AreaSize = Vector2(24, 24)
+Seed = 10
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Gate2_L" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -62)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 6
+AreaSize = Vector2(40, 12)
+Seed = 11
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Gate2_R" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -62)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 6
+AreaSize = Vector2(40, 12)
+Seed = 12
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z3_Left" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 0, -160)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 17
+AreaSize = Vector2(12, 190)
+Seed = 13
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z3_Right" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, -160)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 17
+AreaSize = Vector2(12, 190)
+Seed = 14
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z3_Tengah" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -110)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 5
+AreaSize = Vector2(24, 24)
+Seed = 15
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Z3_Dasar" type="Node3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -258)
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Count = 10
+AreaSize = Vector2(100, 12)
+Seed = 16
+MinScale = 3.0
+MaxScale = 4.5
+
+[node name="Debris" type="Node3D" parent="."]
+script = ExtResource("1_scatter")
+Props = Array[PackedScene]([ExtResource("3_rock_small"), ExtResource("3_rock_small"), ExtResource("4_rock_tall")])
+Count = 120
+AreaSize = Vector2(130, 520)
+Seed = 20
+MinScale = 0.6
+MaxScale = 1.6
+
+[node name="Markers" type="Node3D" parent="."]
+
+[node name="SpawnSub" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 250)
+
+[node name="Mesh" type="MeshInstance3D" parent="Markers/SpawnSub"]
+mesh = SubResource("Sphere_marker")
+material_override = SubResource("Mat_g")
+
+[node name="Label" type="Label3D" parent="Markers/SpawnSub"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+billboard = 1
+no_depth_test = true
+pixel_size = 0.04
+text = "SpawnSub"
+font_size = 48
+outline_size = 8
+
+[node name="PhotoS1" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3, 205)
+
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS1"]
+mesh = SubResource("Sphere_marker")
+material_override = SubResource("Mat_g")
+
+[node name="Label" type="Label3D" parent="Markers/PhotoS1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+billboard = 1
+no_depth_test = true
+pixel_size = 0.04
+text = "PhotoS1"
+font_size = 48
+outline_size = 8
+
+[node name="PhotoS2" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 3, 135)
+
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS2"]
+mesh = SubResource("Sphere_marker")
+material_override = SubResource("Mat_g")
+
+[node name="Label" type="Label3D" parent="Markers/PhotoS2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+billboard = 1
+no_depth_test = true
+pixel_size = 0.04
+text = "PhotoS2"
+font_size = 48
+outline_size = 8
+
+[node name="WaypointA" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 100)
+
+[node name="Mesh" type="MeshInstance3D" parent="Markers/WaypointA"]
+mesh = SubResource("Sphere_marker")
+material_override = SubResource("Mat_y")
+
+[node name="Label" type="Label3D" parent="Markers/WaypointA"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+billboard = 1
+no_depth_test = true
+pixel_size = 0.04
+text = "WaypointA"
+font_size = 48
+outline_size = 8
+
+[node name="PhotoS3" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 3, 45)
+
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS3"]
+mesh = SubResource("Sphere_marker")
+material_override = SubResource("Mat_g")
+
+[node name="Label" type="Label3D" parent="Markers/PhotoS3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+billboard = 1
+no_depth_test = true
+pixel_size = 0.04
+text = "PhotoS3"
+font_size = 48
+outline_size = 8
+
+[node name="PhotoS4" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 3, -20)
+
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS4"]
+mesh = SubResource("Sphere_marker")
+material_override = SubResource("Mat_g")
+
+[node name="Label" type="Label3D" parent="Markers/PhotoS4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+billboard = 1
+no_depth_test = true
+pixel_size = 0.04
+text = "PhotoS4"
+font_size = 48
+outline_size = 8
+
+[node name="WaypointB" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -62)
+
+[node name="Mesh" type="MeshInstance3D" parent="Markers/WaypointB"]
+mesh = SubResource("Sphere_marker")
+material_override = SubResource("Mat_y")
+
+[node name="Label" type="Label3D" parent="Markers/WaypointB"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+billboard = 1
+no_depth_test = true
+pixel_size = 0.04
+text = "WaypointB"
+font_size = 48
+outline_size = 8
+
+[node name="PhotoS5" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 3, -130)
+
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS5"]
+mesh = SubResource("Sphere_marker")
+material_override = SubResource("Mat_g")
+
+[node name="Label" type="Label3D" parent="Markers/PhotoS5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+billboard = 1
+no_depth_test = true
+pixel_size = 0.04
+text = "PhotoS5"
+font_size = 48
+outline_size = 8
+
+[node name="MonsterSpot" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -230)
+
+[node name="Mesh" type="MeshInstance3D" parent="Markers/MonsterSpot"]
+mesh = SubResource("Sphere_marker")
+material_override = SubResource("Mat_r")
+
+[node name="Label" type="Label3D" parent="Markers/MonsterSpot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
+billboard = 1
+no_depth_test = true
+pixel_size = 0.04
+text = "MonsterSpot"
+font_size = 48
+outline_size = 8
