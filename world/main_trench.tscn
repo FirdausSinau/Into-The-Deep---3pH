@@ -4,8 +4,13 @@
 [ext_resource type="PackedScene" uid="uid://bed0kdplo633e" path="res://world/trench.tscn" id="2_trench"]
 [ext_resource type="PackedScene" uid="uid://dlchxe8svqj7s" path="res://player/player.tscn" id="3_player"]
 [ext_resource type="PackedScene" uid="uid://b51nexpotf8qi" path="res://world/monster.tscn" id="3_vh7cq"]
+[ext_resource type="PackedScene" uid="uid://d3frumjgxfq57" path="res://props/Spesimen/spesimen_1.glb" id="4_ifh8l"]
+[ext_resource type="PackedScene" uid="uid://cqoo270gxol0o" path="res://props/Spesimen/spesimen_4.glb" id="4_jklqd"]
 [ext_resource type="AudioStream" uid="uid://uaivx5b0aw8t" path="res://assets/audio/ambient/wind_loop.ogg" id="4_wind"]
 [ext_resource type="PackedScene" path="res://ui/hud.tscn" id="5_hud"]
+[ext_resource type="PackedScene" uid="uid://cbylrgig12ag8" path="res://props/Spesimen/spesimen_2.glb" id="5_ign60"]
+[ext_resource type="PackedScene" uid="uid://csxrvneolpuek" path="res://props/Spesimen/spesimen_3.glb" id="7_qcrt1"]
+[ext_resource type="PackedScene" uid="uid://1mtu1swe7ylc" path="res://props/Spesimen/spesimen_5.glb" id="8_kjlsf"]
 
 [sub_resource type="Environment" id="Environment_deep"]
 background_mode = 1
@@ -42,7 +47,24 @@ size = Vector3(140, 40, 1)
 [node name="Monster" type="Node3D" parent="Trench" unique_id=514660021]
 
 [node name="monster" parent="Trench/Monster" unique_id=1926748878 instance=ExtResource("3_vh7cq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -230)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 5, -230)
+
+[node name="Spesimen" type="Node3D" parent="Trench" unique_id=1018643205]
+
+[node name="spesimen_4" parent="Trench/Spesimen" unique_id=718255694 instance=ExtResource("4_jklqd")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -22, 3, -36)
+
+[node name="spesimen_1" parent="Trench/Spesimen" unique_id=1418466860 instance=ExtResource("4_ifh8l")]
+transform = Transform3D(0.5795555, 0, 0.15529144, 0, 0.6, 0, -0.15529144, 0, 0.5795555, -15, 5, 190)
+
+[node name="spesimen_2" parent="Trench/Spesimen" unique_id=268319069 instance=ExtResource("5_ign60")]
+transform = Transform3D(0.4698463, 0, -0.17101006, 0, 0.5, 0, 0.17101006, 0, 0.4698463, 20, 6, 120)
+
+[node name="spesimen_3" parent="Trench/Spesimen" unique_id=113513785 instance=ExtResource("7_qcrt1")]
+transform = Transform3D(0.67614806, 0, -0.18117332, 0, 0.7, 0, 0.18117332, 0, 0.67614806, 25, 5, 30)
+
+[node name="spesimen_5" parent="Trench/Spesimen" unique_id=1582023770 instance=ExtResource("8_kjlsf")]
+transform = Transform3D(0.5638156, 0, 0.20521209, 0, 0.6, 0, -0.20521209, 0, 0.5638156, 22, 5, -146)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1992938883]
 environment = SubResource("Environment_deep")
