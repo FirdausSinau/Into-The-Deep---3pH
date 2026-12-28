@@ -1,30 +1,17 @@
 [gd_scene load_steps=9 format=3]
 
 [ext_resource type="Script" path="res://base/Hatch.cs" id="1_hatch"]
-
-[sub_resource type="StandardMaterial3D" id="Mat_kulit"]
-albedo_color = Color(0.2, 0.24, 0.28, 1)
-metallic = 0.45
-roughness = 0.5
-
-[sub_resource type="StandardMaterial3D" id="Mat_menara"]
-albedo_color = Color(0.26, 0.3, 0.35, 1)
-metallic = 0.4
-roughness = 0.55
+[ext_resource type="PackedScene" path="res://sub/assets/KapalSelam_Hitam.glb" id="2_hitam"]
 
 [sub_resource type="StandardMaterial3D" id="Mat_pintu"]
-albedo_color = Color(0.62, 0.5, 0.22, 1)
-metallic = 0.3
-roughness = 0.5
+albedo_color = Color(0.028, 0.03, 0.034, 1)
+metallic = 0.0
+roughness = 0.8
 
 [sub_resource type="StandardMaterial3D" id="Mat_roda"]
-albedo_color = Color(0.11, 0.12, 0.14, 1)
-metallic = 0.5
-roughness = 0.4
-
-[sub_resource type="BoxMesh" id="Box_menara"]
-material = SubResource("Mat_menara")
-size = Vector3(1, 0.8, 1.4)
+albedo_color = Color(0.055, 0.06, 0.07, 1)
+metallic = 0.25
+roughness = 0.55
 
 [sub_resource type="BoxMesh" id="Box_palang"]
 material = SubResource("Mat_roda")
@@ -34,24 +21,31 @@ size = Vector3(0.46, 0.035, 0.06)
 height = 0.2
 radius = 0.5
 
+[sub_resource type="CapsuleShape3D" id="Shape_lambung"]
+radius = 1.12
+height = 5.8
+
+[sub_resource type="BoxShape3D" id="Shape_menara"]
+size = Vector3(0.805, 0.763, 1.207)
+
 [node name="KapalSelam" type="Node3D"]
-editor_description = "GREYBOX lambung kapal selam sementara. Origin di tengah lantai tapak lambung, haluan = -Z. Lambung 6 x 3 m, tinggi 3,2 m; menara sampai 4,0 m. PintuMasuk = pintu bundar di bahu atas kiri lambung, diputar 45 derajat menghadap atas-kiri. Kapal digantung di Hanggar (tanpa penyangga)."
+editor_description = "Kapal selam polos hitam dari model manual pengguna (sub/KapalSelam_Hitam.blend): lambung kubus, menara, 4 sayap, baling-baling. Model GLB sudah dinormalkan (skala 0.69, diputar 180 derajat, digeser z +0.20) agar muat di Hanggar; haluan = -Z. Origin tetap di tengah tapak lambung; pusat lambung di y = 1.2045. Baling-baling = Model/BalingBaling (poros di sekitar z = +3.22 root-local, putar sumbu Z lokal). PintuMasuk = pintu bundar hitam di bahu atas kiri lambung (-0.8339, 2.0384, 0.80), rotasi 45 derajat; CollisionShape3D & script Hatch dipertahankan. Rantai Hanggar sudah diperpanjang agar menyentuh lug."
 
-[node name="Lambung" type="CSGCylinder3D" parent="."]
-position = Vector3(0, 1.7, 0)
-rotation_degrees = Vector3(90, 0, 0)
-radius = 1.5
-height = 6.0
-sides = 16
-use_collision = true
-material = SubResource("Mat_kulit")
+[node name="Model" parent="." instance=ExtResource("2_hitam")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2045, 0.2)
 
-[node name="Menara" type="MeshInstance3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0.3)
-mesh = SubResource("Box_menara")
+[node name="Tabrakan" type="StaticBody3D" parent="."]
+
+[node name="Lambung" type="CollisionShape3D" parent="Tabrakan"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 1.2045, 0.2)
+shape = SubResource("Shape_lambung")
+
+[node name="Menara" type="CollisionShape3D" parent="Tabrakan"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0105, 2.743, 0.1355)
+shape = SubResource("Shape_menara")
 
 [node name="PintuMasuk" type="StaticBody3D" parent="."]
-position = Vector3(-1.075, 2.775, 0.8)
+position = Vector3(-0.8339, 2.0384, 0.8)
 rotation_degrees = Vector3(0, 0, 45)
 script = ExtResource("1_hatch")
 Prompt = "Naik ke kapal selam"
@@ -59,7 +53,7 @@ Prompt = "Naik ke kapal selam"
 [node name="Tutup" type="CSGCylinder3D" parent="PintuMasuk"]
 radius = 0.5
 height = 0.12
-sides = 20
+sides = 16
 material = SubResource("Mat_pintu")
 
 [node name="Roda" type="CSGCylinder3D" parent="PintuMasuk"]
@@ -74,8 +68,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
 mesh = SubResource("Box_palang")
 
 [node name="Palang2" type="MeshInstance3D" parent="PintuMasuk"]
-position = Vector3(0, 0.15, 0)
-rotation_degrees = Vector3(0, 90, 0)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.15, 0)
 mesh = SubResource("Box_palang")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="PintuMasuk"]

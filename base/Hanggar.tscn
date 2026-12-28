@@ -76,30 +76,30 @@ size = Vector3(1.4, 0.12, 4.4)
 material = SubResource("Mat_rel")
 
 [node name="Rantai1" type="CSGCylinder3D" parent="Penggantung"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 5.868, 2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 5.5331, 2)
 radius = 0.035
-height = 1.244
+height = 1.9139
 sides = 6
 material = SubResource("Mat_rel")
 
 [node name="Rantai2" type="CSGCylinder3D" parent="Penggantung"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 5.868, -2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 5.4437, -2)
 radius = 0.035
-height = 1.244
+height = 2.0926
 sides = 6
 material = SubResource("Mat_rel")
 
 [node name="Rantai3" type="CSGCylinder3D" parent="Penggantung"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2, 5.868, 2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2, 5.5331, 2)
 radius = 0.035
-height = 1.244
+height = 1.9139
 sides = 6
 material = SubResource("Mat_rel")
 
 [node name="Rantai4" type="CSGCylinder3D" parent="Penggantung"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2, 5.868, -2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2, 5.4437, -2)
 radius = 0.035
-height = 1.244
+height = 2.0926
 sides = 6
 material = SubResource("Mat_rel")
 

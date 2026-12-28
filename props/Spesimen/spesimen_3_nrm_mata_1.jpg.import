@@ -9,7 +9,7 @@ metadata={
 "vram_texture": true
 }
 generator_parameters={
-"md5": "5877f87960398d999e934162b63d2704"
+"md5": "22ec0d0da6be24d815b4536a08dc08ba"
 }
 
 [deps]
@@ -22,8 +22,6 @@ dest_files=["res://.godot/imported/spesimen_3_nrm_mata_1.jpg-828346624cbaa9ff387
 compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
-compress/uastc_level=0
-compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=1
 compress/channel_pack=0
@@ -31,10 +29,6 @@ mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=1
 roughness/src_normal="res://props/Spesimen/spesimen_3_nrm_mata_1.jpg"
-process/channel_remap/red=0
-process/channel_remap/green=1
-process/channel_remap/blue=2
-process/channel_remap/alpha=3
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false
