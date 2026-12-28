@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://hiwppq3fiusd"]
+
+[ext_resource type="PackedScene" path="res://sub/CabinShell.tscn" id="1_cabin"]
+[ext_resource type="Script" uid="uid://c6ma5b72hbi6e" path="res://sub/SeatCamera.cs" id="2_seat"]
+
+[sub_resource type="Environment" id="Env_kabin"]
+background_mode = 1
+background_color = Color(0.008, 0.012, 0.02, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.1, 0.16, 0.24, 1)
+ambient_light_energy = 0.35
+tonemap_mode = 2
+
+[node name="Dive" type="Node3D" unique_id=2078822469]
+editor_description = "Kabin kapal selam. Pemain duduk di Kursi, tanpa jalan/WASD. Meja, monitor, dan tombol menyusul."
+
+[node name="CabinShell" parent="." unique_id=829947700 instance=ExtResource("1_cabin")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1713177682]
+environment = SubResource("Env_kabin")
+
+[node name="LampuDarurat" type="OmniLight3D" parent="." unique_id=42742913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0.3)
+light_color = Color(1, 0.5, 0.3, 1)
+light_energy = 0.7
+omni_range = 4.5
+
+[node name="Kursi" type="Node3D" parent="." unique_id=1078118903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0.95)
+script = ExtResource("2_seat")
+
+[node name="Camera3D" type="Camera3D" parent="Kursi" unique_id=711763021]
+current = true

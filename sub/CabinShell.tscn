@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="Material_lantai"]
+albedo_color = Color(0.25, 0.27, 0.31, 1)
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="Material_dinding"]
+albedo_color = Color(0.42, 0.45, 0.5, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Material_langit"]
+albedo_color = Color(0.3, 0.32, 0.36, 1)
+roughness = 0.9
+
+[node name="CabinShell" type="Node3D"]
+editor_description = "GREYBOX sementara. Interior 4 x 3 x 2,4 m, origin di tengah lantai, depan (haluan) = -Z. Tanpa jendela dan tanpa pintu."
+
+[node name="Lantai" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+size = Vector3(4.4, 0.2, 3.4)
+use_collision = true
+material = SubResource("Material_lantai")
+
+[node name="LangitLangit" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+size = Vector3(4.4, 0.2, 3.4)
+use_collision = true
+material = SubResource("Material_langit")
+
+[node name="DindingDepan" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -1.6)
+size = Vector3(4.4, 2.4, 0.2)
+use_collision = true
+material = SubResource("Material_dinding")
+
+[node name="DindingBelakang" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 1.6)
+size = Vector3(4.4, 2.4, 0.2)
+use_collision = true
+material = SubResource("Material_dinding")
+
+[node name="DindingKiri" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1, 1.2, 0)
+size = Vector3(0.2, 2.4, 3)
+use_collision = true
+material = SubResource("Material_dinding")
+
+[node name="DindingKanan" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1, 1.2, 0)
+size = Vector3(0.2, 2.4, 3)
+use_collision = true
+material = SubResource("Material_dinding")

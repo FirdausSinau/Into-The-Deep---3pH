@@ -1,8 +1,8 @@
 using Godot;
 
 /// <summary>
-/// Tampilan di layar (HUD): crosshair, prompt interaksi, penghitung pecahan cahaya,
-/// pesan singkat, dan panel catatan. HUD hanya menampilkan; pemain yang mengaturnya.
+/// Tampilan di layar (HUD): crosshair, prompt interaksi, pesan singkat, dan panel catatan.
+/// HUD hanya menampilkan; pemain yang mengaturnya.
 /// </summary>
 public partial class Hud : CanvasLayer
 {
@@ -14,7 +14,6 @@ public partial class Hud : CanvasLayer
 
     private PanelContainer _promptPanel = null!;
     private Label _promptLabel = null!;
-    private Label _shardLabel = null!;
     private Label _messageLabel = null!;
     private PanelContainer _notePanel = null!;
     private Label _noteTitle = null!;
@@ -25,7 +24,6 @@ public partial class Hud : CanvasLayer
     {
         _promptPanel = GetNode<PanelContainer>("Prompt");
         _promptLabel = GetNode<Label>("Prompt/Margin/PromptLabel");
-        _shardLabel = GetNode<Label>("ShardCounter");
         _messageLabel = GetNode<Label>("Message");
         _notePanel = GetNode<PanelContainer>("NotePanel");
         _noteTitle = GetNode<Label>("NotePanel/Margin/VBox/Title");
@@ -37,9 +35,6 @@ public partial class Hud : CanvasLayer
 
         GetNode<Button>("NotePanel/Margin/VBox/CloseButton").Pressed += () =>
             EmitSignal(SignalName.CloseNoteRequested);
-
-        GameState.Current.ShardsChanged += OnShardsChanged;
-        OnShardsChanged(GameState.Current.CollectedShards, GameState.Current.TotalShards);
     }
 
     /// <summary>Menampilkan prompt interaksi. String kosong berarti tidak ada yang ditunjuk.</summary>
@@ -69,7 +64,4 @@ public partial class Hud : CanvasLayer
         if (id == _messageId) // hanya pesan terbaru yang boleh menyembunyikan label
             _messageLabel.Visible = false;
     }
-
-    private void OnShardsChanged(int collected, int total) =>
-        _shardLabel.Text = $"Pecahan cahaya   {collected} / {total}";
 }

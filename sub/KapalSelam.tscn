@@ -1,0 +1,82 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://base/Hatch.cs" id="1_hatch"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_kulit"]
+albedo_color = Color(0.2, 0.24, 0.28, 1)
+metallic = 0.45
+roughness = 0.5
+
+[sub_resource type="StandardMaterial3D" id="Mat_menara"]
+albedo_color = Color(0.26, 0.3, 0.35, 1)
+metallic = 0.4
+roughness = 0.55
+
+[sub_resource type="StandardMaterial3D" id="Mat_pintu"]
+albedo_color = Color(0.62, 0.5, 0.22, 1)
+metallic = 0.3
+roughness = 0.5
+
+[sub_resource type="StandardMaterial3D" id="Mat_roda"]
+albedo_color = Color(0.11, 0.12, 0.14, 1)
+metallic = 0.5
+roughness = 0.4
+
+[sub_resource type="BoxMesh" id="Box_menara"]
+material = SubResource("Mat_menara")
+size = Vector3(1, 0.8, 1.4)
+
+[sub_resource type="BoxMesh" id="Box_palang"]
+material = SubResource("Mat_roda")
+size = Vector3(0.46, 0.035, 0.06)
+
+[sub_resource type="CylinderShape3D" id="Shape_pintu"]
+height = 0.2
+radius = 0.5
+
+[node name="KapalSelam" type="Node3D"]
+editor_description = "GREYBOX lambung kapal selam sementara. Origin di tengah lantai tapak lambung, haluan = -Z. Lambung 6 x 3 m, tinggi 3,2 m; menara sampai 4,0 m. PintuMasuk = pintu bundar di bahu atas kiri lambung, diputar 45 derajat menghadap atas-kiri. Kapal digantung di Hanggar (tanpa penyangga)."
+
+[node name="Lambung" type="CSGCylinder3D" parent="."]
+position = Vector3(0, 1.7, 0)
+rotation_degrees = Vector3(90, 0, 0)
+radius = 1.5
+height = 6.0
+sides = 16
+use_collision = true
+material = SubResource("Mat_kulit")
+
+[node name="Menara" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 0.3)
+mesh = SubResource("Box_menara")
+
+[node name="PintuMasuk" type="StaticBody3D" parent="."]
+position = Vector3(-1.075, 2.775, 0.8)
+rotation_degrees = Vector3(0, 0, 45)
+script = ExtResource("1_hatch")
+Prompt = "Naik ke kapal selam"
+
+[node name="Tutup" type="CSGCylinder3D" parent="PintuMasuk"]
+radius = 0.5
+height = 0.12
+sides = 20
+material = SubResource("Mat_pintu")
+
+[node name="Roda" type="CSGCylinder3D" parent="PintuMasuk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, 0)
+radius = 0.18
+height = 0.08
+sides = 12
+material = SubResource("Mat_roda")
+
+[node name="Palang1" type="MeshInstance3D" parent="PintuMasuk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+mesh = SubResource("Box_palang")
+
+[node name="Palang2" type="MeshInstance3D" parent="PintuMasuk"]
+position = Vector3(0, 0.15, 0)
+rotation_degrees = Vector3(0, 90, 0)
+mesh = SubResource("Box_palang")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PintuMasuk"]
+shape = SubResource("Shape_pintu")
