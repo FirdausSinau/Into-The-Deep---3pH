@@ -1,0 +1,108 @@
+[gd_scene load_steps=14 format=3 uid="uid://d0cv6i6ryjcw5"]
+
+[ext_resource type="PackedScene" uid="uid://yjpbegxyjq8f" path="res://world/seabed.tscn" id="1_l7thu"]
+[ext_resource type="PackedScene" uid="uid://bed0kdplo633e" path="res://world/trench.tscn" id="2_3d3ix"]
+[ext_resource type="PackedScene" uid="uid://b51nexpotf8qi" path="res://world/monster.tscn" id="3_pn00v"]
+[ext_resource type="PackedScene" uid="uid://cqoo270gxol0o" path="res://props/Spesimen/spesimen_4.glb" id="4_m8n8j"]
+[ext_resource type="PackedScene" uid="uid://d3frumjgxfq57" path="res://props/Spesimen/spesimen_1.glb" id="5_i7v1d"]
+[ext_resource type="PackedScene" uid="uid://cbylrgig12ag8" path="res://props/Spesimen/spesimen_2.glb" id="6_7t7x1"]
+[ext_resource type="PackedScene" uid="uid://csxrvneolpuek" path="res://props/Spesimen/spesimen_3.glb" id="7_yid8d"]
+[ext_resource type="PackedScene" uid="uid://1mtu1swe7ylc" path="res://props/Spesimen/spesimen_5.glb" id="8_pnvgo"]
+[ext_resource type="AudioStream" uid="uid://uaivx5b0aw8t" path="res://assets/audio/ambient/wind_loop.ogg" id="9_ydtko"]
+[ext_resource type="PackedScene" uid="uid://dt2ldsifunyg8" path="res://dive/KapalSelamRig.tscn" id="10_stj5y"]
+
+[sub_resource type="Environment" id="Environment_deep"]
+background_mode = 1
+background_color = Color(0.00784314, 0, 0.0470588, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.0504623, 0.109564, 0.185531, 1)
+ambient_light_energy = 0.5
+tonemap_mode = 3
+tonemap_white = 6.0
+ssao_enabled = true
+glow_enabled = true
+glow_intensity = 0.5
+glow_bloom = 0.05
+fog_enabled = true
+fog_light_color = Color(0.01, 0.05, 0.09, 1)
+fog_density = 0.035
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.04
+volumetric_fog_albedo = Color(0.08, 0.2, 0.3, 1)
+volumetric_fog_length = 80.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_samping"]
+size = Vector3(1, 40, 537.989)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_utara_selatan"]
+size = Vector3(140, 40, 1)
+
+[node name="Main" type="Node3D"]
+
+[node name="Seabed" parent="." instance=ExtResource("1_l7thu")]
+
+[node name="Trench" parent="." instance=ExtResource("2_3d3ix")]
+
+[node name="Monster" type="Node3D" parent="Trench"]
+
+[node name="monster" parent="Trench/Monster" instance=ExtResource("3_pn00v")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 5, -230)
+
+[node name="Spesimen" type="Node3D" parent="Trench"]
+
+[node name="spesimen_4" parent="Trench/Spesimen" instance=ExtResource("4_m8n8j")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -22, 3, -36)
+
+[node name="spesimen_1" parent="Trench/Spesimen" instance=ExtResource("5_i7v1d")]
+transform = Transform3D(0.579556, 0, 0.155291, 0, 0.6, 0, -0.155291, 0, 0.579556, -15, 5, 190)
+
+[node name="spesimen_2" parent="Trench/Spesimen" instance=ExtResource("6_7t7x1")]
+transform = Transform3D(0.469846, 0, -0.17101, 0, 0.5, 0, 0.17101, 0, 0.469846, 20, 6, 120)
+
+[node name="spesimen_3" parent="Trench/Spesimen" instance=ExtResource("7_yid8d")]
+transform = Transform3D(0.676148, 0, -0.181173, 0, 0.7, 0, 0.181173, 0, 0.676148, 25, 5, 30)
+
+[node name="spesimen_5" parent="Trench/Spesimen" instance=ExtResource("8_pnvgo")]
+transform = Transform3D(0.563816, 0, 0.205212, 0, 0.6, 0, -0.205212, 0, 0.563816, 22, 5, -146)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_deep")
+
+[node name="BatasDunia" type="Node3D" parent="."]
+
+[node name="Barat" type="StaticBody3D" parent="BatasDunia"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 20, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Barat"]
+shape = SubResource("BoxShape3D_samping")
+
+[node name="Timur" type="StaticBody3D" parent="BatasDunia"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 20, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Timur"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.00531)
+shape = SubResource("BoxShape3D_samping")
+
+[node name="Selatan" type="StaticBody3D" parent="BatasDunia"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 20, 268)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Selatan"]
+shape = SubResource("BoxShape3D_utara_selatan")
+
+[node name="Utara" type="StaticBody3D" parent="BatasDunia"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 20, -268)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Utara"]
+shape = SubResource("BoxShape3D_utara_selatan")
+
+[node name="AmbientWind" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_ydtko")
+volume_db = -12.0
+pitch_scale = 0.35
+autoplay = true
+bus = &"Ambient"
+
+[node name="KapalSelamRig" parent="." instance=ExtResource("10_stj5y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 250)
+
+[editable path="KapalSelamRig"]

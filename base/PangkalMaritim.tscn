@@ -1,9 +1,9 @@
-[gd_scene format=3 uid="uid://dqe1frjxqito7"]
+[gd_scene load_steps=19 format=3 uid="uid://dqe1frjxqito7"]
 
-[ext_resource type="PackedScene" uid="uid://btlrim5o36usd" path="res://base/BaseRoom.tscn" id="1_base"]
-[ext_resource type="Script" uid="uid://bcwm3438l4gtl" path="res://objects/Readable.cs" id="2_readable"]
-[ext_resource type="Script" uid="uid://d35om2lo6q0do" path="res://base/Pintu.cs" id="3_pintu"]
-[ext_resource type="PackedScene" path="res://player/player.tscn" id="4_player"]
+[ext_resource type="PackedScene" uid="uid://b6y5185wcdmv2" path="res://base/BaseRoom.tscn" id="1_base"]
+[ext_resource type="Script" path="res://objects/Readable.cs" id="2_readable"]
+[ext_resource type="Script" path="res://base/Pintu.cs" id="3_pintu"]
+[ext_resource type="PackedScene" uid="uid://dlchxe8svqj7s" path="res://player/player.tscn" id="4_player"]
 [ext_resource type="PackedScene" path="res://ui/hud.tscn" id="5_hud"]
 
 [sub_resource type="ProceduralSkyMaterial" id="SkyMat_hari"]
@@ -63,67 +63,67 @@ size = Vector3(0.12, 2.24, 1.26)
 [sub_resource type="BoxShape3D" id="Shape_pintu"]
 size = Vector3(0.12, 2.24, 1.26)
 
-[node name="PangkalMaritim" type="Node3D" unique_id=87922214]
+[node name="PangkalMaritim" type="Node3D"]
 
-[node name="BaseRoom" parent="." unique_id=381027710 instance=ExtResource("1_base")]
+[node name="BaseRoom" parent="." instance=ExtResource("1_base")]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1503555796]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Env_hari")
 
-[node name="Matahari" type="DirectionalLight3D" parent="." unique_id=1356984825]
-transform = Transform3D(-1, 5.0143647e-08, -7.161255e-08, 0, 0.81915206, 0.57357645, 8.742278e-08, 0.57357645, -0.81915206, 0, 5, -5)
+[node name="Matahari" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-1, 5.01436e-08, -7.16125e-08, 0, 0.819152, 0.573576, 8.74228e-08, 0.573576, -0.819152, 0, 5, -5)
 light_color = Color(1, 0.96, 0.88, 1)
 light_energy = 1.2
 shadow_enabled = true
 directional_shadow_max_distance = 30.0
 
-[node name="LampuAtas1" type="OmniLight3D" parent="." unique_id=117998234]
+[node name="LampuAtas1" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2.7, 0)
 light_color = Color(1, 0.97, 0.92, 1)
 light_energy = 0.8
 omni_range = 8.0
 
-[node name="LampuAtas2" type="OmniLight3D" parent="." unique_id=223533060]
+[node name="LampuAtas2" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2.7, 0)
 light_color = Color(1, 0.97, 0.92, 1)
 light_energy = 0.8
 omni_range = 8.0
 
-[node name="Laut" type="MeshInstance3D" parent="." unique_id=494701898]
+[node name="Laut" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, -500)
 mesh = SubResource("Plane_laut")
 
-[node name="PapanBriefing" type="StaticBody3D" parent="." unique_id=1660274883]
+[node name="PapanBriefing" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 1.7, -2.5)
 script = ExtResource("2_readable")
 Title = "Papan Briefing"
 Text = ""
 
-[node name="Bingkai" type="MeshInstance3D" parent="PapanBriefing" unique_id=1187742017]
+[node name="Bingkai" type="MeshInstance3D" parent="PapanBriefing"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.04)
 mesh = SubResource("Box_bingkai")
 
-[node name="Panel" type="MeshInstance3D" parent="PapanBriefing" unique_id=574878485]
+[node name="Panel" type="MeshInstance3D" parent="PapanBriefing"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.09)
 mesh = SubResource("Box_papan")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PapanBriefing" unique_id=1095609394]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0070135593, 0, 0.059999943)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PapanBriefing"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00701356, 0, 0.0599999)
 shape = SubResource("Shape_papan")
 
-[node name="PintuKapal" type="StaticBody3D" parent="." unique_id=1649810948]
+[node name="PintuKapal" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.02, 1.1, 0)
 script = ExtResource("3_pintu")
 Prompt = "Buka pintu"
 
-[node name="Mesh" type="MeshInstance3D" parent="PintuKapal" unique_id=978244602]
+[node name="Mesh" type="MeshInstance3D" parent="PintuKapal"]
 mesh = SubResource("Box_pintu")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PintuKapal" unique_id=450723331]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PintuKapal"]
 shape = SubResource("Shape_pintu")
 
-[node name="Player" parent="." unique_id=180411624 instance=ExtResource("4_player")]
+[node name="Player" parent="." instance=ExtResource("4_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4, 0, 1.4)
 HudPath = NodePath("../HUD")
 
-[node name="HUD" parent="." unique_id=287663516 instance=ExtResource("5_hud")]
+[node name="HUD" parent="." instance=ExtResource("5_hud")]

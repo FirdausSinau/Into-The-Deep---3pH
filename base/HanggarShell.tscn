@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://cnqd5t4mnw0jk"]
+[gd_scene load_steps=11 format=3 uid="uid://cnqd5t4mnw0jk"]
 
 [sub_resource type="StandardMaterial3D" id="Material_lantai"]
 albedo_color = Color(0.3, 0.32, 0.35, 1)
@@ -42,227 +42,227 @@ albedo_color = Color(0.72, 0.58, 0.2, 1)
 metallic = 0.2
 roughness = 0.6
 
-[node name="HanggarShell" type="Node3D" unique_id=98008857]
+[node name="HanggarShell" type="Node3D"]
 editor_description = "GREYBOX sementara. Hanggar kapal: interior 12 x 9 x 7,5 m, origin di tengah lantai, depan = -Z. Lantai berlubang laut x 1,6..6,0 z -3,3..3,3 dengan air di y -2,3. Tangga dari x -3,4 ke platform y 3,1 (x 1,2..2,3, z 0..1,6) di kiri lambung kapal. Pagar mencegah jatuh ke laut. Pertahankan nama Marker3D."
 
-[node name="Lantai" type="CSGCombiner3D" parent="." unique_id=145451167]
+[node name="Lantai" type="CSGCombiner3D" parent="."]
 use_collision = true
 
-[node name="Bidang" type="CSGBox3D" parent="Lantai" unique_id=1986172036]
+[node name="Bidang" type="CSGBox3D" parent="Lantai"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
 size = Vector3(12.4, 0.3, 9.4)
 material = SubResource("Material_lantai")
 
-[node name="LubangLaut" type="CSGBox3D" parent="Lantai" unique_id=1108763695]
+[node name="LubangLaut" type="CSGBox3D" parent="Lantai"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -1.5, 0)
 operation = 2
 size = Vector3(4.4, 3.2, 6.6)
 material = SubResource("Material_lantai")
 
-[node name="DindingLubangBarat" type="CSGBox3D" parent="." unique_id=882244129]
+[node name="DindingLubangBarat" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, -1.5, 0)
 size = Vector3(0.2, 3, 6.8)
 material = SubResource("Material_beton")
 
-[node name="DindingLubangTimur" type="CSGBox3D" parent="." unique_id=2137642487]
+[node name="DindingLubangTimur" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1, -1.5, 0)
 size = Vector3(0.2, 3, 6.8)
 material = SubResource("Material_beton")
 
-[node name="DindingLubangDepan" type="CSGBox3D" parent="." unique_id=1097744213]
+[node name="DindingLubangDepan" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -1.5, -3.4)
 size = Vector3(4.8, 3, 0.2)
 material = SubResource("Material_beton")
 
-[node name="DindingLubangBelakang" type="CSGBox3D" parent="." unique_id=221745878]
+[node name="DindingLubangBelakang" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -1.5, 3.4)
 size = Vector3(4.8, 3, 0.2)
 material = SubResource("Material_beton")
 
-[node name="Laut" type="MeshInstance3D" parent="." unique_id=1261312628]
+[node name="Laut" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -2.3, 0)
 mesh = SubResource("Plane_laut")
 
-[node name="LangitLangit" type="CSGBox3D" parent="." unique_id=904390510]
+[node name="LangitLangit" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.6, 0)
 use_collision = true
 size = Vector3(12.4, 0.2, 9.4)
 material = SubResource("Material_langit")
 
-[node name="DindingBelakang" type="CSGBox3D" parent="." unique_id=44249469]
+[node name="DindingBelakang" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.75, 4.6)
 use_collision = true
 size = Vector3(12.4, 7.5, 0.2)
 material = SubResource("Material_dinding")
 
-[node name="DindingDepan" type="CSGBox3D" parent="." unique_id=1111190876]
+[node name="DindingDepan" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.75, -4.6)
 use_collision = true
 size = Vector3(12.4, 7.5, 0.2)
 material = SubResource("Material_dinding")
 
-[node name="DindingKiri" type="CSGBox3D" parent="." unique_id=148262027]
+[node name="DindingKiri" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1, 3.75, 0)
 use_collision = true
 size = Vector3(0.2, 7.5, 9)
 material = SubResource("Material_dinding")
 
-[node name="DindingKanan" type="CSGBox3D" parent="." unique_id=2028484265]
+[node name="DindingKanan" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1, 3.75, 0)
 use_collision = true
 size = Vector3(0.2, 7.5, 9)
 material = SubResource("Material_dinding")
 
-[node name="PintuMasukRuang" type="MeshInstance3D" parent="." unique_id=873499446]
+[node name="PintuMasukRuang" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.97, 1.15, 0.8)
 mesh = SubResource("Box_pintu_ruang")
 
-[node name="Platform" type="CSGBox3D" parent="." unique_id=938647105]
+[node name="Platform" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 3.025, 0.8)
 use_collision = true
 size = Vector3(1.1, 0.15, 1.6)
 material = SubResource("Material_baja")
 
-[node name="Tangga" type="Node3D" parent="." unique_id=2059969286]
+[node name="Tangga" type="Node3D" parent="."]
 
-[node name="Anak01" type="CSGBox3D" parent="Tangga" unique_id=145377289]
+[node name="Anak01" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0.0912, 0.8)
 size = Vector3(4.6, 0.1824, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak02" type="CSGBox3D" parent="Tangga" unique_id=765744771]
+[node name="Anak02" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9647, 0.1824, 0.8)
 size = Vector3(4.3294, 0.3647, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak03" type="CSGBox3D" parent="Tangga" unique_id=1900593983]
+[node name="Anak03" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8294, 0.2735, 0.8)
 size = Vector3(4.0588, 0.5471, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak04" type="CSGBox3D" parent="Tangga" unique_id=1961329265]
+[node name="Anak04" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6941, 0.3647, 0.8)
 size = Vector3(3.7882, 0.7294, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak05" type="CSGBox3D" parent="Tangga" unique_id=1016354300]
+[node name="Anak05" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5588, 0.4559, 0.8)
 size = Vector3(3.5176, 0.9118, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak06" type="CSGBox3D" parent="Tangga" unique_id=283743257]
+[node name="Anak06" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4235, 0.5471, 0.8)
 size = Vector3(3.2471, 1.0941, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak07" type="CSGBox3D" parent="Tangga" unique_id=1664304936]
+[node name="Anak07" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2882, 0.6382, 0.8)
 size = Vector3(2.9765, 1.2765, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak08" type="CSGBox3D" parent="Tangga" unique_id=150108123]
+[node name="Anak08" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1529, 0.7294, 0.8)
 size = Vector3(2.7059, 1.4588, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak09" type="CSGBox3D" parent="Tangga" unique_id=1888764461]
+[node name="Anak09" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0176, 0.8206, 0.8)
 size = Vector3(2.4353, 1.6412, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak10" type="CSGBox3D" parent="Tangga" unique_id=404792056]
+[node name="Anak10" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1176, 0.9118, 0.8)
 size = Vector3(2.1647, 1.8235, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak11" type="CSGBox3D" parent="Tangga" unique_id=1366929946]
+[node name="Anak11" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2529, 1.0029, 0.8)
 size = Vector3(1.8941, 2.0059, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak12" type="CSGBox3D" parent="Tangga" unique_id=764484215]
+[node name="Anak12" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3882, 1.0941, 0.8)
 size = Vector3(1.6235, 2.1882, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak13" type="CSGBox3D" parent="Tangga" unique_id=765883391]
+[node name="Anak13" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5235, 1.1853, 0.8)
 size = Vector3(1.3529, 2.3706, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak14" type="CSGBox3D" parent="Tangga" unique_id=1089456885]
+[node name="Anak14" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6588, 1.2765, 0.8)
 size = Vector3(1.0824, 2.5529, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak15" type="CSGBox3D" parent="Tangga" unique_id=579724856]
+[node name="Anak15" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7941, 1.3676, 0.8)
 size = Vector3(0.8118, 2.7353, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak16" type="CSGBox3D" parent="Tangga" unique_id=887249636]
+[node name="Anak16" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9294, 1.4588, 0.8)
 size = Vector3(0.5412, 2.9176, 1.2)
 material = SubResource("Material_baja")
 
-[node name="Anak17" type="CSGBox3D" parent="Tangga" unique_id=987419654]
+[node name="Anak17" type="CSGBox3D" parent="Tangga"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0647, 1.55, 0.8)
 size = Vector3(0.2706, 3.1, 1.2)
 material = SubResource("Material_baja")
 
-[node name="RampTangga" type="StaticBody3D" parent="." unique_id=1800191260]
-transform = Transform3D(0.8292327, -0.55890346, 0, 0.55890346, 0.8292327, 0, 0, 0, 1, -1.0301, 1.4463, 0.8)
+[node name="RampTangga" type="StaticBody3D" parent="."]
+transform = Transform3D(0.829233, -0.558903, 0, 0.558903, 0.829233, 0, 0, 0, 1, -1.0301, 1.4463, 0.8)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="RampTangga" unique_id=1292863745]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RampTangga"]
 shape = SubResource("Shape_ramp")
 
-[node name="SisiTanggaKiri" type="CSGBox3D" parent="." unique_id=1468120987]
-transform = Transform3D(0.8292327, -0.55890346, 0, 0.55890346, 0.8292327, 0, 0, 0, 1, -1.4633, 2.089, 0.16)
+[node name="SisiTanggaKiri" type="CSGBox3D" parent="."]
+transform = Transform3D(0.829233, -0.558903, 0, 0.558903, 0.829233, 0, 0, 0, 1, -1.4633, 2.089, 0.16)
 use_collision = true
 size = Vector3(5.5471, 1.3, 0.08)
 material = SubResource("Material_baja")
 
-[node name="SisiTanggaKanan" type="CSGBox3D" parent="." unique_id=267572385]
-transform = Transform3D(0.8292327, -0.55890346, 0, 0.55890346, 0.8292327, 0, 0, 0, 1, -1.4633, 2.089, 1.44)
+[node name="SisiTanggaKanan" type="CSGBox3D" parent="."]
+transform = Transform3D(0.829233, -0.558903, 0, 0.558903, 0.829233, 0, 0, 0, 1, -1.4633, 2.089, 1.44)
 use_collision = true
 size = Vector3(5.5471, 1.3, 0.08)
 material = SubResource("Material_baja")
 
-[node name="PagarLubangBarat" type="CSGBox3D" parent="." unique_id=1446176173]
+[node name="PagarLubangBarat" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.56, 0.65, 0)
 use_collision = true
 size = Vector3(0.08, 1.3, 6.6)
 material = SubResource("Material_pagar")
 
-[node name="PagarLubangDepan" type="CSGBox3D" parent="." unique_id=1919753872]
+[node name="PagarLubangDepan" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0.65, -3.34)
 use_collision = true
 size = Vector3(4.4, 1.3, 0.08)
 material = SubResource("Material_pagar")
 
-[node name="PagarLubangBelakang" type="CSGBox3D" parent="." unique_id=812100760]
+[node name="PagarLubangBelakang" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0.65, 3.34)
 use_collision = true
 size = Vector3(4.4, 1.3, 0.08)
 material = SubResource("Material_pagar")
 
-[node name="PagarPlatformDepan" type="CSGBox3D" parent="." unique_id=1379911119]
+[node name="PagarPlatformDepan" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 3.75, 0.04)
 use_collision = true
 size = Vector3(1.1, 1.3, 0.08)
 material = SubResource("Material_pagar")
 
-[node name="PagarPlatformBelakang" type="CSGBox3D" parent="." unique_id=1455369207]
+[node name="PagarPlatformBelakang" type="CSGBox3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 3.75, 1.56)
 use_collision = true
 size = Vector3(1.1, 1.3, 0.08)
 material = SubResource("Material_pagar")
 
-[node name="PlayerSpawn" type="Marker3D" parent="." unique_id=1921918429]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.2, 0, 0.8)
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -5.2, 0, 0.8)
 
-[node name="KapalAnchor" type="Marker3D" parent="." unique_id=224911407]
+[node name="KapalAnchor" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 2.1, 0)
 
-[node name="PintuKapalAnchor" type="Marker3D" parent="." unique_id=1596418160]
+[node name="PintuKapalAnchor" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.725, 4.875, 0.8)

@@ -1,8 +1,9 @@
 using Godot;
 
 /// <summary>
-/// Kamera duduk di kursi kabin: posisi tetap, mouse menoleh terbatas ke kiri-kanan
-/// (yaw pada node ini) dan menunduk-dongak (pitch pada Camera3D anaknya).
+/// Kamera duduk di kursi kabin: posisi tetap, mouse terkunci untuk menoleh
+/// ke kiri-kanan (yaw pada node ini) dan menunduk-dongak (pitch pada Camera3D
+/// anaknya). Interaksi tombol panel memakai crosshair di tengah layar.
 /// </summary>
 public partial class SeatCamera : Node3D
 {
@@ -39,7 +40,7 @@ public partial class SeatCamera : Node3D
 		// Esc melepas kursor; klik di jendela game menguncinya lagi.
 		if (@event.IsActionPressed("ui_cancel"))
 			Input.MouseMode = Input.MouseModeEnum.Visible;
-		else if (@event is InputEventMouseButton { Pressed: true } && Input.MouseMode != Input.MouseModeEnum.Captured)
+		else if (@event is InputEventMouseButton mb && mb.Pressed && Input.MouseMode != Input.MouseModeEnum.Captured)
 			CaptureMouse();
 
 		if (@event is InputEventMouseMotion motion && Input.MouseMode == Input.MouseModeEnum.Captured)

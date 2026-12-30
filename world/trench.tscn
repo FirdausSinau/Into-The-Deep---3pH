@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://bed0kdplo633e"]
+[gd_scene load_steps=9 format=3 uid="uid://bed0kdplo633e"]
 
-[ext_resource type="Script" uid="uid://dtfm4x2llpla" path="res://scripts/PropScatter.cs" id="1_scatter"]
+[ext_resource type="Script" path="res://scripts/PropScatter.cs" id="1_scatter"]
 [ext_resource type="PackedScene" path="res://props/rock_large.tscn" id="2_rock_large"]
 [ext_resource type="PackedScene" path="res://props/rock_small.tscn" id="3_rock_small"]
 [ext_resource type="PackedScene" path="res://props/rock_tall.tscn" id="4_rock_tall"]
@@ -27,1055 +27,1055 @@ emission_enabled = true
 emission = Color(1, 0.1, 0.1, 1)
 emission_energy_multiplier = 2.0
 
-[node name="Trench" type="Node3D" unique_id=2120744975]
+[node name="Trench" type="Node3D"]
 
-[node name="Walls" type="Node3D" parent="." unique_id=2065629911]
+[node name="Walls" type="Node3D" parent="."]
 
-[node name="Z1_Left" type="Node3D" parent="Walls" unique_id=1675312681]
+[node name="Z1_Left" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 0, 200)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 15
 AreaSize = Vector2(12, 130)
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z1_Left" unique_id=1459736917]
+[node name="Instances" type="Node3D" parent="Walls/Z1_Left"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||15|(12, 130)|1|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Z1_Left/Instances" unique_id=480523709 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.79331434, 0, -3.1101866, 0, 3.2097676, 0, 3.1101866, 0, 0.79331434, -3.0796895, 0, 21.96959)
+[node name="RockTall" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.793314, 0, -3.11019, 0, 3.20977, 0, 3.11019, 0, 0.793314, -3.07969, 0, 21.9696)
 
-[node name="RockLarge" parent="Walls/Z1_Left/Instances" unique_id=1812375504 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-0.2991165, 0, -3.097328, 0, 3.1117375, 0, 3.097328, 0, -0.2991165, -5.430557, 0, 22.50283)
+[node name="RockLarge" parent="Walls/Z1_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-0.299116, 0, -3.09733, 0, 3.11174, 0, 3.09733, 0, -0.299116, -5.43056, 0, 22.5028)
 
-[node name="@Node3D@26313" parent="Walls/Z1_Left/Instances" unique_id=217761085 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-1.0341458, 0, 4.3775816, 0, 4.498075, 0, -4.3775816, 0, -1.0341458, -2.4471323, 0, 31.546028)
+[node name="@Node3D@26313" parent="Walls/Z1_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-1.03415, 0, 4.37758, 0, 4.49808, 0, -4.37758, 0, -1.03415, -2.44713, 0, 31.546)
 
-[node name="@Node3D@26314" parent="Walls/Z1_Left/Instances" unique_id=986424256 instance=ExtResource("2_rock_large")]
-transform = Transform3D(2.2274802, 0, -3.3690155, 0, 4.0388036, 0, 3.3690155, 0, 2.2274802, 3.0226698, 0, 30.907745)
+[node name="@Node3D@26314" parent="Walls/Z1_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(2.22748, 0, -3.36902, 0, 4.0388, 0, 3.36902, 0, 2.22748, 3.02267, 0, 30.9077)
 
-[node name="@Node3D@26315" parent="Walls/Z1_Left/Instances" unique_id=762071571 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.727306, 0, 2.505283, 0, 3.0430295, 0, -2.505283, 0, -1.727306, 0.4323187, 0, 1.0387573)
+[node name="@Node3D@26315" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.72731, 0, 2.50528, 0, 3.04303, 0, -2.50528, 0, -1.72731, 0.432319, 0, 1.03876)
 
-[node name="@Node3D@26316" parent="Walls/Z1_Left/Instances" unique_id=1928431352 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.8164697, 0, -1.7622634, 0, 3.3223596, 0, 1.7622634, 0, -2.8164697, -2.96129, 0, 35.253838)
+[node name="@Node3D@26316" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.81647, 0, -1.76226, 0, 3.32236, 0, 1.76226, 0, -2.81647, -2.96129, 0, 35.2538)
 
-[node name="@Node3D@26317" parent="Walls/Z1_Left/Instances" unique_id=2029441004 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.1794589, 0, 3.3969765, 0, 4.036024, 0, -3.3969765, 0, 2.1794589, 4.935007, 0, 19.249939)
+[node name="@Node3D@26317" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.17946, 0, 3.39698, 0, 4.03602, 0, -3.39698, 0, 2.17946, 4.93501, 0, 19.2499)
 
-[node name="@Node3D@26318" parent="Walls/Z1_Left/Instances" unique_id=1096862762 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.465955, 0, -2.7504077, 0, 3.6940055, 0, 2.7504077, 0, -2.465955, 5.571884, 0, -52.181194)
+[node name="@Node3D@26318" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.46596, 0, -2.75041, 0, 3.69401, 0, 2.75041, 0, -2.46596, 5.57188, 0, -52.1812)
 
-[node name="@Node3D@26319" parent="Walls/Z1_Left/Instances" unique_id=971008358 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.0379763, 0, 3.3293731, 0, 3.9035974, 0, -3.3293731, 0, 2.0379763, -3.5951998, 0, -55.570984)
+[node name="@Node3D@26319" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.03798, 0, 3.32937, 0, 3.9036, 0, -3.32937, 0, 2.03798, -3.5952, 0, -55.571)
 
-[node name="@Node3D@26320" parent="Walls/Z1_Left/Instances" unique_id=1861965188 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.579258, 0, 1.9345944, 0, 4.0686293, 0, -1.9345944, 0, -3.579258, -2.9843366, 0, -16.350483)
+[node name="@Node3D@26320" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.57926, 0, 1.93459, 0, 4.06863, 0, -1.93459, 0, -3.57926, -2.98434, 0, -16.3505)
 
-[node name="@Node3D@26321" parent="Walls/Z1_Left/Instances" unique_id=1041901219 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.269242, 0, 2.8468728, 0, 3.1169953, 0, -2.8468728, 0, 1.269242, -3.375707, 0, -59.442585)
+[node name="@Node3D@26321" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.26924, 0, 2.84687, 0, 3.117, 0, -2.84687, 0, 1.26924, -3.37571, 0, -59.4426)
 
-[node name="@Node3D@26322" parent="Walls/Z1_Left/Instances" unique_id=128198931 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.4476507, 0, 2.9028716, 0, 3.797059, 0, -2.9028716, 0, -2.4476507, 3.408455, 0, 19.925415)
+[node name="@Node3D@26322" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.44765, 0, 2.90287, 0, 3.79706, 0, -2.90287, 0, -2.44765, 3.40845, 0, 19.9254)
 
-[node name="@Node3D@26323" parent="Walls/Z1_Left/Instances" unique_id=2072815235 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.31098613, 0, 3.0438313, 0, 3.0596766, 0, -3.0438313, 0, 0.31098613, -3.4621365, 0, 48.14338)
+[node name="@Node3D@26323" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.310986, 0, 3.04383, 0, 3.05968, 0, -3.04383, 0, 0.310986, -3.46214, 0, 48.1434)
 
-[node name="@Node3D@26324" parent="Walls/Z1_Left/Instances" unique_id=759739878 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.4872496, 0, 2.5012398, 0, 3.5274086, 0, -2.5012398, 0, -2.4872496, 3.3169088, 0, 55.945778)
+[node name="@Node3D@26324" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.48725, 0, 2.50124, 0, 3.52741, 0, -2.50124, 0, -2.48725, 3.31691, 0, 55.9458)
 
-[node name="@Node3D@26325" parent="Walls/Z1_Left/Instances" unique_id=482685204 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.9747646, 0, 2.5106356, 0, 3.8926232, 0, -2.5106356, 0, 2.9747646, 1.7888165, 0, 63.521606)
+[node name="@Node3D@26325" parent="Walls/Z1_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.97476, 0, 2.51064, 0, 3.89262, 0, -2.51064, 0, 2.97476, 1.78882, 0, 63.5216)
 
-[node name="Z1_Right" type="Node3D" parent="Walls" unique_id=410275524]
+[node name="Z1_Right" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, 200)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 15
 AreaSize = Vector2(12, 130)
 Seed = 2
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z1_Right" unique_id=1925996120]
+[node name="Instances" type="Node3D" parent="Walls/Z1_Right"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||15|(12, 130)|2|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Z1_Right/Instances" unique_id=1185539171 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-4.3197255, 0, -0.803125, 0, 4.39375, 0, 0.803125, 0, -4.3197255, 3.97515, 0, -62.12922)
+[node name="RockTall" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-4.31973, 0, -0.803125, 0, 4.39375, 0, 0.803125, 0, -4.31973, 3.97515, 0, -62.1292)
 
-[node name="@Node3D@26326" parent="Walls/Z1_Right/Instances" unique_id=108000454 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.2982507, 0, -0.9675245, 0, 3.4372318, 0, 0.9675245, 0, -3.2982507, 0.4407034, 0, -57.868748)
+[node name="@Node3D@26326" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.29825, 0, -0.967525, 0, 3.43723, 0, 0.967525, 0, -3.29825, 0.440703, 0, -57.8687)
 
-[node name="@Node3D@26327" parent="Walls/Z1_Right/Instances" unique_id=228785737 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.3890774, 0, 2.667476, 0, 4.3129196, 0, -2.667476, 0, 3.3890774, -1.5284424, 0, 54.89559)
+[node name="@Node3D@26327" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.38908, 0, 2.66748, 0, 4.31292, 0, -2.66748, 0, 3.38908, -1.52844, 0, 54.8956)
 
-[node name="@Node3D@26328" parent="Walls/Z1_Right/Instances" unique_id=505630051 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.034156, 0, 3.986745, 0, 4.118691, 0, -3.986745, 0, -1.034156, 1.4946394, 0, 7.492653)
+[node name="@Node3D@26328" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.03416, 0, 3.98675, 0, 4.11869, 0, -3.98675, 0, -1.03416, 1.49464, 0, 7.49265)
 
-[node name="@Node3D@26329" parent="Walls/Z1_Right/Instances" unique_id=710714793 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.6478946, 0, -3.5452876, 0, 4.424976, 0, 3.5452876, 0, 2.6478946, -4.0424185, 0, -44.035152)
+[node name="@Node3D@26329" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.64789, 0, -3.54529, 0, 4.42498, 0, 3.54529, 0, 2.64789, -4.04242, 0, -44.0352)
 
-[node name="@Node3D@26330" parent="Walls/Z1_Right/Instances" unique_id=1867691183 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.09693724, 0, -4.0160594, 0, 4.017229, 0, 4.0160594, 0, -0.09693724, -4.2626114, 0, -37.51144)
+[node name="@Node3D@26330" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.0969372, 0, -4.01606, 0, 4.01723, 0, 4.01606, 0, -0.0969372, -4.26261, 0, -37.5114)
 
-[node name="@Node3D@26331" parent="Walls/Z1_Right/Instances" unique_id=1289732565 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.2316812, 0, -3.8292747, 0, 4.022485, 0, 3.8292747, 0, 1.2316812, -0.03447342, 0, -18.032848)
+[node name="@Node3D@26331" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.23168, 0, -3.82927, 0, 4.02248, 0, 3.82927, 0, 1.23168, -0.0344734, 0, -18.0328)
 
-[node name="@Node3D@26332" parent="Walls/Z1_Right/Instances" unique_id=1370330958 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.5916768, 0, -4.1548567, 0, 4.4493, 0, 4.1548567, 0, 1.5916768, 1.1912861, 0, 51.701546)
+[node name="@Node3D@26332" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.59168, 0, -4.15486, 0, 4.4493, 0, 4.15486, 0, 1.59168, 1.19129, 0, 51.7015)
 
-[node name="RockLarge" parent="Walls/Z1_Right/Instances" unique_id=1991441171 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-0.89173114, 0, -3.0507627, 0, 3.1784174, 0, 3.0507627, 0, -0.89173114, -1.6353097, 0, -57.005814)
+[node name="RockLarge" parent="Walls/Z1_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-0.891731, 0, -3.05076, 0, 3.17842, 0, 3.05076, 0, -0.891731, -1.63531, 0, -57.0058)
 
-[node name="@Node3D@26333" parent="Walls/Z1_Right/Instances" unique_id=1378190818 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.1356761, 0, -1.4739906, 0, 3.4648395, 0, 1.4739906, 0, 3.1356761, -0.5371289, 0, -59.89223)
+[node name="@Node3D@26333" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.13568, 0, -1.47399, 0, 3.46484, 0, 1.47399, 0, 3.13568, -0.537129, 0, -59.8922)
 
-[node name="@Node3D@26334" parent="Walls/Z1_Right/Instances" unique_id=183313432 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-1.1062505, 0, -4.033076, 0, 4.182044, 0, 4.033076, 0, -1.1062505, 3.025591, 0, -36.634155)
+[node name="@Node3D@26334" parent="Walls/Z1_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-1.10625, 0, -4.03308, 0, 4.18204, 0, 4.03308, 0, -1.10625, 3.02559, 0, -36.6342)
 
-[node name="@Node3D@26335" parent="Walls/Z1_Right/Instances" unique_id=1590438805 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.68922526, 0, 3.0311046, 0, 3.1084766, 0, -3.0311046, 0, 0.68922526, -0.042057037, 0, -28.000168)
+[node name="@Node3D@26335" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.689225, 0, 3.0311, 0, 3.10848, 0, -3.0311, 0, 0.689225, -0.042057, 0, -28.0002)
 
-[node name="@Node3D@26336" parent="Walls/Z1_Right/Instances" unique_id=1568516594 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.8508317, 0, -0.11372751, 0, 3.8525107, 0, 0.11372751, 0, -3.8508317, 4.0134296, 0, -7.553215)
+[node name="@Node3D@26336" parent="Walls/Z1_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.85083, 0, -0.113728, 0, 3.85251, 0, 0.113728, 0, -3.85083, 4.01343, 0, -7.55322)
 
-[node name="@Node3D@26337" parent="Walls/Z1_Right/Instances" unique_id=442556254 instance=ExtResource("2_rock_large")]
-transform = Transform3D(0.36205703, 0, 3.2033331, 0, 3.223729, 0, -3.2033331, 0, 0.36205703, 4.830879, 0, 63.632156)
+[node name="@Node3D@26337" parent="Walls/Z1_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(0.362057, 0, 3.20333, 0, 3.22373, 0, -3.20333, 0, 0.362057, 4.83088, 0, 63.6322)
 
-[node name="@Node3D@26338" parent="Walls/Z1_Right/Instances" unique_id=121602355 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-1.5318834, 0, 4.1426606, 0, 4.4168205, 0, -4.1426606, 0, -1.5318834, 3.733221, 0, -15.299282)
+[node name="@Node3D@26338" parent="Walls/Z1_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-1.53188, 0, 4.14266, 0, 4.41682, 0, -4.14266, 0, -1.53188, 3.73322, 0, -15.2993)
 
-[node name="Z1_BlokA" type="Node3D" parent="Walls" unique_id=1344323300]
+[node name="Z1_BlokA" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 160)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 6
 AreaSize = Vector2(50, 12)
 Seed = 3
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z1_BlokA" unique_id=1229835232]
+[node name="Instances" type="Node3D" parent="Walls/Z1_BlokA"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||6|(50, 12)|3|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Z1_BlokA/Instances" unique_id=1988592391 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.069194324, 0, -3.456952, 0, 3.4576445, 0, 3.456952, 0, -0.069194324, 15.964851, 0, -3.3801389)
+[node name="RockTall" parent="Walls/Z1_BlokA/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.0691943, 0, -3.45695, 0, 3.45764, 0, 3.45695, 0, -0.0691943, 15.9649, 0, -3.38014)
 
-[node name="@Node3D@26339" parent="Walls/Z1_BlokA/Instances" unique_id=204011466 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.9943402, 0, 0.57054347, 0, 4.034882, 0, -0.57054347, 0, -3.9943402, -3.099472, 0, 5.7310762)
+[node name="@Node3D@26339" parent="Walls/Z1_BlokA/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.99434, 0, 0.570543, 0, 4.03488, 0, -0.570543, 0, -3.99434, -3.09947, 0, 5.73108)
 
-[node name="RockLarge" parent="Walls/Z1_BlokA/Instances" unique_id=737634432 instance=ExtResource("2_rock_large")]
-transform = Transform3D(2.9051144, 0, -2.3582332, 0, 3.7417846, 0, 2.3582332, 0, 2.9051144, 2.7914562, 0, 5.904207)
+[node name="RockLarge" parent="Walls/Z1_BlokA/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(2.90511, 0, -2.35823, 0, 3.74178, 0, 2.35823, 0, 2.90511, 2.79146, 0, 5.90421)
 
-[node name="@Node3D@26340" parent="Walls/Z1_BlokA/Instances" unique_id=1133919478 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.1080709, 0, 3.947003, 0, 4.474684, 0, -3.947003, 0, 2.1080709, 9.955296, 0, -4.924838)
+[node name="@Node3D@26340" parent="Walls/Z1_BlokA/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.10807, 0, 3.947, 0, 4.47468, 0, -3.947, 0, 2.10807, 9.9553, 0, -4.92484)
 
-[node name="@Node3D@26341" parent="Walls/Z1_BlokA/Instances" unique_id=222042289 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.5855252, 0, 2.7946274, 0, 3.2130723, 0, -2.7946274, 0, 1.5855252, 12.746159, 0, -1.3519411)
+[node name="@Node3D@26341" parent="Walls/Z1_BlokA/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.58553, 0, 2.79463, 0, 3.21307, 0, -2.79463, 0, 1.58553, 12.7462, 0, -1.35194)
 
-[node name="@Node3D@26342" parent="Walls/Z1_BlokA/Instances" unique_id=1268464948 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-2.1144018, 0, 3.2561262, 0, 3.882403, 0, -3.2561262, 0, -2.1144018, 8.305733, 0, -1.5077157)
+[node name="@Node3D@26342" parent="Walls/Z1_BlokA/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-2.1144, 0, 3.25613, 0, 3.8824, 0, -3.25613, 0, -2.1144, 8.30573, 0, -1.50772)
 
-[node name="Z1_BlokB" type="Node3D" parent="Walls" unique_id=65676285]
+[node name="Z1_BlokB" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25, 0, 127)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 6
 AreaSize = Vector2(50, 12)
 Seed = 4
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z1_BlokB" unique_id=2043086081]
+[node name="Instances" type="Node3D" parent="Walls/Z1_BlokB"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||6|(50, 12)|4|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Z1_BlokB/Instances" unique_id=1590907194 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.76316124, 0, -3.610845, 0, 3.690612, 0, 3.610845, 0, -0.76316124, 24.236485, 0, -5.02078)
+[node name="RockTall" parent="Walls/Z1_BlokB/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.763161, 0, -3.61085, 0, 3.69061, 0, 3.61085, 0, -0.763161, 24.2365, 0, -5.02078)
 
-[node name="@Node3D@26343" parent="Walls/Z1_BlokB/Instances" unique_id=23874759 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.7764397, 0, 1.0593765, 0, 3.9222155, 0, -1.0593765, 0, -3.7764397, 4.4136105, 0, -2.9247856)
+[node name="@Node3D@26343" parent="Walls/Z1_BlokB/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.77644, 0, 1.05938, 0, 3.92222, 0, -1.05938, 0, -3.77644, 4.41361, 0, -2.92479)
 
-[node name="RockLarge" parent="Walls/Z1_BlokB/Instances" unique_id=1966509867 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-3.2901547, 0, -1.4840153, 0, 3.6093516, 0, 1.4840153, 0, -3.2901547, 12.7190895, 0, 4.7015495)
+[node name="RockLarge" parent="Walls/Z1_BlokB/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-3.29015, 0, -1.48402, 0, 3.60935, 0, 1.48402, 0, -3.29015, 12.7191, 0, 4.70155)
 
-[node name="@Node3D@26344" parent="Walls/Z1_BlokB/Instances" unique_id=1446142318 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.9593213, 0, 1.3644166, 0, 3.2587137, 0, -1.3644166, 0, 2.9593213, 21.053062, 0, 4.442168)
+[node name="@Node3D@26344" parent="Walls/Z1_BlokB/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.95932, 0, 1.36442, 0, 3.25871, 0, -1.36442, 0, 2.95932, 21.0531, 0, 4.44217)
 
-[node name="@Node3D@26345" parent="Walls/Z1_BlokB/Instances" unique_id=9151715 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.7995127, 0, -3.6071713, 0, 3.694713, 0, 3.6071713, 0, -0.7995127, 12.199799, 0, -0.6211319)
+[node name="@Node3D@26345" parent="Walls/Z1_BlokB/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.799513, 0, -3.60717, 0, 3.69471, 0, 3.60717, 0, -0.799513, 12.1998, 0, -0.621132)
 
-[node name="@Node3D@26346" parent="Walls/Z1_BlokB/Instances" unique_id=194041752 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.0170238, 0, 3.2402883, 0, 3.8167856, 0, -3.2402883, 0, -2.0170238, -2.1491013, 0, -3.9626143)
+[node name="@Node3D@26346" parent="Walls/Z1_BlokB/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.01702, 0, 3.24029, 0, 3.81679, 0, -3.24029, 0, -2.01702, -2.1491, 0, -3.96261)
 
-[node name="Gate1_L" type="Node3D" parent="Walls" unique_id=1778287531]
+[node name="Gate1_L" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, 100)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 6
 AreaSize = Vector2(40, 12)
 Seed = 5
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Gate1_L" unique_id=1344005107]
+[node name="Instances" type="Node3D" parent="Walls/Gate1_L"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||6|(40, 12)|5|True|3|4,5"
 
-[node name="RockLarge" parent="Walls/Gate1_L/Instances" unique_id=1542830736 instance=ExtResource("2_rock_large")]
-transform = Transform3D(3.3792462, 0, 0.8334839, 0, 3.4805171, 0, -0.8334839, 0, 3.3792462, -18.1203, 0, 5.1963367)
+[node name="RockLarge" parent="Walls/Gate1_L/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(3.37925, 0, 0.833484, 0, 3.48052, 0, -0.833484, 0, 3.37925, -18.1203, 0, 5.19634)
 
-[node name="RockTall" parent="Walls/Gate1_L/Instances" unique_id=286389244 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.494974, 0, 1.6482831, 0, 3.8641531, 0, -1.6482831, 0, 3.494974, 8.89633, 0, 3.7339191)
+[node name="RockTall" parent="Walls/Gate1_L/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.49497, 0, 1.64828, 0, 3.86415, 0, -1.64828, 0, 3.49497, 8.89633, 0, 3.73392)
 
-[node name="@Node3D@26347" parent="Walls/Gate1_L/Instances" unique_id=482444854 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.3457608, 0, -3.2049503, 0, 3.9716873, 0, 3.2049503, 0, -2.3457608, 2.8563156, 0, 2.892416)
+[node name="@Node3D@26347" parent="Walls/Gate1_L/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.34576, 0, -3.20495, 0, 3.97169, 0, 3.20495, 0, -2.34576, 2.85632, 0, 2.89242)
 
-[node name="@Node3D@26348" parent="Walls/Gate1_L/Instances" unique_id=393980853 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.144809, 0, 3.5739205, 0, 4.1681066, 0, -3.5739205, 0, -2.144809, 18.948547, 0, -3.2023504)
+[node name="@Node3D@26348" parent="Walls/Gate1_L/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.14481, 0, 3.57392, 0, 4.16811, 0, -3.57392, 0, -2.14481, 18.9485, 0, -3.20235)
 
-[node name="@Node3D@26349" parent="Walls/Gate1_L/Instances" unique_id=469171398 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-3.1702447, 0, -1.1701825, 0, 3.3793163, 0, 1.1701825, 0, -3.1702447, 14.048336, 0, 4.0392275)
+[node name="@Node3D@26349" parent="Walls/Gate1_L/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-3.17024, 0, -1.17018, 0, 3.37932, 0, 1.17018, 0, -3.17024, 14.0483, 0, 4.03923)
 
-[node name="@Node3D@26350" parent="Walls/Gate1_L/Instances" unique_id=1848529393 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-2.8598769, 0, 1.5286452, 0, 3.2427845, 0, -1.5286452, 0, -2.8598769, 12.762646, 0, -4.470643)
+[node name="@Node3D@26350" parent="Walls/Gate1_L/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-2.85988, 0, 1.52865, 0, 3.24278, 0, -1.52865, 0, -2.85988, 12.7626, 0, -4.47064)
 
-[node name="Gate1_R" type="Node3D" parent="Walls" unique_id=1342018347]
+[node name="Gate1_R" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 100)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 6
 AreaSize = Vector2(40, 12)
 Seed = 6
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Gate1_R" unique_id=1958731719]
+[node name="Instances" type="Node3D" parent="Walls/Gate1_R"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||6|(40, 12)|6|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Gate1_R/Instances" unique_id=412058773 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.5230029, 0, -3.377985, 0, 4.216198, 0, 3.377985, 0, 2.5230029, 17.85688, 0, 0.30035877)
+[node name="RockTall" parent="Walls/Gate1_R/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.523, 0, -3.37799, 0, 4.2162, 0, 3.37799, 0, 2.523, 17.8569, 0, 0.300359)
 
-[node name="RockLarge" parent="Walls/Gate1_R/Instances" unique_id=1217227310 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-0.6042695, 0, -2.9444175, 0, 3.0057838, 0, 2.9444175, 0, -0.6042695, -2.565792, 0, 3.6126108)
+[node name="RockLarge" parent="Walls/Gate1_R/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-0.60427, 0, -2.94442, 0, 3.00578, 0, 2.94442, 0, -0.60427, -2.56579, 0, 3.61261)
 
-[node name="@Node3D@26351" parent="Walls/Gate1_R/Instances" unique_id=1586098702 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.2343323, 0, 1.5688848, 0, 3.594761, 0, -1.5688848, 0, 3.2343323, -10.837908, 0, -0.9220648)
+[node name="@Node3D@26351" parent="Walls/Gate1_R/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.23433, 0, 1.56888, 0, 3.59476, 0, -1.56888, 0, 3.23433, -10.8379, 0, -0.922065)
 
-[node name="@Node3D@26352" parent="Walls/Gate1_R/Instances" unique_id=996988487 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-0.8121182, 0, -2.925106, 0, 3.0357506, 0, 2.925106, 0, -0.8121182, 8.619255, 0, 5.727249)
+[node name="@Node3D@26352" parent="Walls/Gate1_R/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-0.812118, 0, -2.92511, 0, 3.03575, 0, 2.92511, 0, -0.812118, 8.61926, 0, 5.72725)
 
-[node name="@Node3D@26353" parent="Walls/Gate1_R/Instances" unique_id=1843142674 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.5876404, 0, -3.0351307, 0, 3.4252913, 0, 3.0351307, 0, -1.5876404, -1.3905163, 0, -5.9219646)
+[node name="@Node3D@26353" parent="Walls/Gate1_R/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.58764, 0, -3.03513, 0, 3.42529, 0, 3.03513, 0, -1.58764, -1.39052, 0, -5.92196)
 
-[node name="@Node3D@26354" parent="Walls/Gate1_R/Instances" unique_id=1718739978 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.0817486, 0, 2.8204389, 0, 3.0207705, 0, -2.8204389, 0, -1.0817486, -2.9482212, 0, -2.7198865)
+[node name="@Node3D@26354" parent="Walls/Gate1_R/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.08175, 0, 2.82044, 0, 3.02077, 0, -2.82044, 0, -1.08175, -2.94822, 0, -2.71989)
 
-[node name="Z2_Left" type="Node3D" parent="Walls" unique_id=1126224150]
+[node name="Z2_Left" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 0, 20)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 14
 AreaSize = Vector2(12, 150)
 Seed = 7
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z2_Left" unique_id=1000656691]
+[node name="Instances" type="Node3D" parent="Walls/Z2_Left"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||14|(12, 150)|7|True|3|4,5"
 
-[node name="RockLarge" parent="Walls/Z2_Left/Instances" unique_id=694344865 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-3.1762648, 0, 1.1276008, 0, 3.3704808, 0, -1.1276008, 0, -3.1762648, 0.11417961, 0, 35.620247)
+[node name="RockLarge" parent="Walls/Z2_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-3.17626, 0, 1.1276, 0, 3.37048, 0, -1.1276, 0, -3.17626, 0.11418, 0, 35.6202)
 
-[node name="RockTall" parent="Walls/Z2_Left/Instances" unique_id=1530235368 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.4173014, 0, 4.0537353, 0, 4.2943583, 0, -4.0537353, 0, 1.4173014, 3.0682, 0, -67.794914)
+[node name="RockTall" parent="Walls/Z2_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.4173, 0, 4.05374, 0, 4.29436, 0, -4.05374, 0, 1.4173, 3.0682, 0, -67.7949)
 
-[node name="@Node3D@26355" parent="Walls/Z2_Left/Instances" unique_id=344061390 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.55330765, 0, -3.901409, 0, 3.9404492, 0, 3.901409, 0, 0.55330765, -2.7419963, 0, 46.135353)
+[node name="@Node3D@26355" parent="Walls/Z2_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.553308, 0, -3.90141, 0, 3.94045, 0, 3.90141, 0, 0.553308, -2.742, 0, 46.1354)
 
-[node name="@Node3D@26356" parent="Walls/Z2_Left/Instances" unique_id=1058301272 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-4.4352975, 0, -0.11651456, 0, 4.4368277, 0, 0.11651456, 0, -4.4352975, 0.3239975, 0, 49.729095)
+[node name="@Node3D@26356" parent="Walls/Z2_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-4.4353, 0, -0.116515, 0, 4.43683, 0, 0.116515, 0, -4.4353, 0.323997, 0, 49.7291)
 
-[node name="@Node3D@26357" parent="Walls/Z2_Left/Instances" unique_id=420759983 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-3.0913026, 0, 1.99357, 0, 3.6783793, 0, -1.99357, 0, -3.0913026, 2.005272, 0, 57.893127)
+[node name="@Node3D@26357" parent="Walls/Z2_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-3.0913, 0, 1.99357, 0, 3.67838, 0, -1.99357, 0, -3.0913, 2.00527, 0, 57.8931)
 
-[node name="@Node3D@26358" parent="Walls/Z2_Left/Instances" unique_id=381636715 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.1586657, 0, -2.8078094, 0, 3.0374825, 0, 2.8078094, 0, 1.1586657, -2.1070185, 0, 67.013306)
+[node name="@Node3D@26358" parent="Walls/Z2_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.15867, 0, -2.80781, 0, 3.03748, 0, 2.80781, 0, 1.15867, -2.10702, 0, 67.0133)
 
-[node name="@Node3D@26359" parent="Walls/Z2_Left/Instances" unique_id=1692925992 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.16691, 0, 2.8157973, 0, 4.237692, 0, -2.8157973, 0, -3.16691, 0.8673096, 0, -29.860397)
+[node name="@Node3D@26359" parent="Walls/Z2_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.16691, 0, 2.8158, 0, 4.23769, 0, -2.8158, 0, -3.16691, 0.86731, 0, -29.8604)
 
-[node name="@Node3D@26360" parent="Walls/Z2_Left/Instances" unique_id=93912149 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.484388, 0, 0.5024069, 0, 3.5204225, 0, -0.5024069, 0, -3.484388, -4.9617095, 0, -72.60404)
+[node name="@Node3D@26360" parent="Walls/Z2_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.48439, 0, 0.502407, 0, 3.52042, 0, -0.502407, 0, -3.48439, -4.96171, 0, -72.604)
 
-[node name="@Node3D@26361" parent="Walls/Z2_Left/Instances" unique_id=1200689426 instance=ExtResource("2_rock_large")]
-transform = Transform3D(1.9544818, 0, -2.5949376, 0, 3.248646, 0, 2.5949376, 0, 1.9544818, 0.40175724, 0, -40.872166)
+[node name="@Node3D@26361" parent="Walls/Z2_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(1.95448, 0, -2.59494, 0, 3.24865, 0, 2.59494, 0, 1.95448, 0.401757, 0, -40.8722)
 
-[node name="@Node3D@26362" parent="Walls/Z2_Left/Instances" unique_id=417186604 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.199314, 0, 2.5051498, 0, 3.3335803, 0, -2.5051498, 0, 2.199314, -0.36510754, 0, 69.80945)
+[node name="@Node3D@26362" parent="Walls/Z2_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.19931, 0, 2.50515, 0, 3.33358, 0, -2.50515, 0, 2.19931, -0.365108, 0, 69.8094)
 
-[node name="@Node3D@26363" parent="Walls/Z2_Left/Instances" unique_id=1261802020 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.1715631, 0, 3.00982, 0, 3.7114286, 0, -3.00982, 0, 2.1715631, -3.1205413, 0, 59.779892)
+[node name="@Node3D@26363" parent="Walls/Z2_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.17156, 0, 3.00982, 0, 3.71143, 0, -3.00982, 0, 2.17156, -3.12054, 0, 59.7799)
 
-[node name="@Node3D@26364" parent="Walls/Z2_Left/Instances" unique_id=470363726 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.176346, 0, 3.1854784, 0, 4.498494, 0, -3.1854784, 0, 3.176346, -5.364409, 0, 56.566376)
+[node name="@Node3D@26364" parent="Walls/Z2_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.17635, 0, 3.18548, 0, 4.49849, 0, -3.18548, 0, 3.17635, -5.36441, 0, 56.5664)
 
-[node name="@Node3D@26365" parent="Walls/Z2_Left/Instances" unique_id=1854015360 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-1.7658975, 0, -2.6925242, 0, 3.2199504, 0, 2.6925242, 0, -1.7658975, -1.2360172, 0, -48.91767)
+[node name="@Node3D@26365" parent="Walls/Z2_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-1.7659, 0, -2.69252, 0, 3.21995, 0, 2.69252, 0, -1.7659, -1.23602, 0, -48.9177)
 
-[node name="@Node3D@26366" parent="Walls/Z2_Left/Instances" unique_id=1531817804 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-2.546175, 0, 2.4736981, 0, 3.5499563, 0, -2.4736981, 0, -2.546175, 2.590991, 0, -15.119907)
+[node name="@Node3D@26366" parent="Walls/Z2_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-2.54618, 0, 2.4737, 0, 3.54996, 0, -2.4737, 0, -2.54618, 2.59099, 0, -15.1199)
 
-[node name="Z2_Right" type="Node3D" parent="Walls" unique_id=1235275645]
+[node name="Z2_Right" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, 20)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 14
 AreaSize = Vector2(12, 150)
 Seed = 8
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z2_Right" unique_id=1129278545]
+[node name="Instances" type="Node3D" parent="Walls/Z2_Right"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||14|(12, 150)|8|True|3|4,5"
 
-[node name="RockLarge" parent="Walls/Z2_Right/Instances" unique_id=1494756081 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-1.9504186, 0, 2.5640054, 0, 3.22153, 0, -2.5640054, 0, -1.9504186, -2.1879497, 0, -61.371433)
+[node name="RockLarge" parent="Walls/Z2_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-1.95042, 0, 2.56401, 0, 3.22153, 0, -2.56401, 0, -1.95042, -2.18795, 0, -61.3714)
 
-[node name="@Node3D@26367" parent="Walls/Z2_Right/Instances" unique_id=543640872 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-2.6279407, 0, -3.545633, 0, 4.413342, 0, 3.545633, 0, -2.6279407, 3.5009775, 0, 51.328476)
+[node name="@Node3D@26367" parent="Walls/Z2_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-2.62794, 0, -3.54563, 0, 4.41334, 0, 3.54563, 0, -2.62794, 3.50098, 0, 51.3285)
 
-[node name="RockTall" parent="Walls/Z2_Right/Instances" unique_id=771420495 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.4984621, 0, 3.6939054, 0, 3.986267, 0, -3.6939054, 0, 1.4984621, -1.3028498, 0, -69.6775)
+[node name="RockTall" parent="Walls/Z2_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.49846, 0, 3.69391, 0, 3.98627, 0, -3.69391, 0, 1.49846, -1.30285, 0, -69.6775)
 
-[node name="@Node3D@26368" parent="Walls/Z2_Right/Instances" unique_id=579079121 instance=ExtResource("2_rock_large")]
-transform = Transform3D(3.6185718, 0, 0.9084414, 0, 3.7308614, 0, -0.9084414, 0, 3.6185718, -1.4245939, 0, 19.685173)
+[node name="@Node3D@26368" parent="Walls/Z2_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(3.61857, 0, 0.908441, 0, 3.73086, 0, -0.908441, 0, 3.61857, -1.42459, 0, 19.6852)
 
-[node name="@Node3D@26369" parent="Walls/Z2_Right/Instances" unique_id=486074171 instance=ExtResource("2_rock_large")]
-transform = Transform3D(3.8179502, 0, 0.87935996, 0, 3.9179099, 0, -0.87935996, 0, 3.8179502, 5.9420977, 0, 30.034904)
+[node name="@Node3D@26369" parent="Walls/Z2_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(3.81795, 0, 0.87936, 0, 3.91791, 0, -0.87936, 0, 3.81795, 5.9421, 0, 30.0349)
 
-[node name="@Node3D@26370" parent="Walls/Z2_Right/Instances" unique_id=227100161 instance=ExtResource("2_rock_large")]
-transform = Transform3D(3.170315, 0, -0.33555433, 0, 3.1880236, 0, 0.33555433, 0, 3.170315, -4.3897743, 0, -53.537636)
+[node name="@Node3D@26370" parent="Walls/Z2_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(3.17032, 0, -0.335554, 0, 3.18802, 0, 0.335554, 0, 3.17032, -4.38977, 0, -53.5376)
 
-[node name="@Node3D@26371" parent="Walls/Z2_Right/Instances" unique_id=1883638315 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.5088542, 0, -0.112312905, 0, 3.510651, 0, 0.112312905, 0, 3.5088542, 5.083246, 0, 13.061752)
+[node name="@Node3D@26371" parent="Walls/Z2_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.50885, 0, -0.112313, 0, 3.51065, 0, 0.112313, 0, 3.50885, 5.08325, 0, 13.0618)
 
-[node name="@Node3D@26372" parent="Walls/Z2_Right/Instances" unique_id=943557036 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.58969, 0, 0.41478917, 0, 3.613575, 0, -0.41478917, 0, 3.58969, -0.36773682, 0, 34.337303)
+[node name="@Node3D@26372" parent="Walls/Z2_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.58969, 0, 0.414789, 0, 3.61357, 0, -0.414789, 0, 3.58969, -0.367737, 0, 34.3373)
 
-[node name="@Node3D@26373" parent="Walls/Z2_Right/Instances" unique_id=2076934057 instance=ExtResource("2_rock_large")]
-transform = Transform3D(3.8376927, 0, 0.5988253, 0, 3.8841317, 0, -0.5988253, 0, 3.8376927, -2.4552083, 0, 4.58506)
+[node name="@Node3D@26373" parent="Walls/Z2_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(3.83769, 0, 0.598825, 0, 3.88413, 0, -0.598825, 0, 3.83769, -2.45521, 0, 4.58506)
 
-[node name="@Node3D@26374" parent="Walls/Z2_Right/Instances" unique_id=2145107568 instance=ExtResource("2_rock_large")]
-transform = Transform3D(1.3431047, 0, 3.597794, 0, 3.8403194, 0, -3.597794, 0, 1.3431047, 5.103504, 0, 5.6853256)
+[node name="@Node3D@26374" parent="Walls/Z2_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(1.3431, 0, 3.59779, 0, 3.84032, 0, -3.59779, 0, 1.3431, 5.1035, 0, 5.68533)
 
-[node name="@Node3D@26375" parent="Walls/Z2_Right/Instances" unique_id=1403655459 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.5268795, 0, -1.4962984, 0, 3.8311603, 0, 1.4962984, 0, -3.5268795, 5.4825172, 0, 38.755455)
+[node name="@Node3D@26375" parent="Walls/Z2_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.52688, 0, -1.4963, 0, 3.83116, 0, 1.4963, 0, -3.52688, 5.48252, 0, 38.7555)
 
-[node name="@Node3D@26376" parent="Walls/Z2_Right/Instances" unique_id=1095539494 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.5486426, 0, -3.168423, 0, 4.066262, 0, 3.168423, 0, -2.5486426, -4.318579, 0, 65.242035)
+[node name="@Node3D@26376" parent="Walls/Z2_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.54864, 0, -3.16842, 0, 4.06626, 0, 3.16842, 0, -2.54864, -4.31858, 0, 65.242)
 
-[node name="@Node3D@26377" parent="Walls/Z2_Right/Instances" unique_id=967630497 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.7376155, 0, 3.9924433, 0, 4.354183, 0, -3.9924433, 0, 1.7376155, -4.7148848, 0, -0.9037247)
+[node name="@Node3D@26377" parent="Walls/Z2_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.73762, 0, 3.99244, 0, 4.35418, 0, -3.99244, 0, 1.73762, -4.71488, 0, -0.903725)
 
-[node name="@Node3D@26378" parent="Walls/Z2_Right/Instances" unique_id=281238622 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.9130125, 0, 1.0881863, 0, 4.0615044, 0, -1.0881863, 0, -3.9130125, -3.416913, 0, -18.689442)
+[node name="@Node3D@26378" parent="Walls/Z2_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.91301, 0, 1.08819, 0, 4.0615, 0, -1.08819, 0, -3.91301, -3.41691, 0, -18.6894)
 
-[node name="Z2_Pulau1" type="Node3D" parent="Walls" unique_id=228416163]
+[node name="Z2_Pulau1" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, 65)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 4
 AreaSize = Vector2(20, 20)
 Seed = 9
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z2_Pulau1" unique_id=15047158]
+[node name="Instances" type="Node3D" parent="Walls/Z2_Pulau1"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||4|(20, 20)|9|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Z2_Pulau1/Instances" unique_id=1934173883 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.8398476, 0, -3.0684037, 0, 4.180889, 0, 3.0684037, 0, 2.8398476, 1.4427433, 0, -7.2269917)
+[node name="RockTall" parent="Walls/Z2_Pulau1/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.83985, 0, -3.0684, 0, 4.18089, 0, 3.0684, 0, 2.83985, 1.44274, 0, -7.22699)
 
-[node name="@Node3D@26379" parent="Walls/Z2_Pulau1/Instances" unique_id=59460368 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.3853415, 0, -3.7435548, 0, 3.7633352, 0, 3.7435548, 0, -0.3853415, -9.745546, 0, 1.1777735)
+[node name="@Node3D@26379" parent="Walls/Z2_Pulau1/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.385341, 0, -3.74355, 0, 3.76334, 0, 3.74355, 0, -0.385341, -9.74555, 0, 1.17777)
 
-[node name="@Node3D@26380" parent="Walls/Z2_Pulau1/Instances" unique_id=1987800413 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.2961738, 0, 2.5491126, 0, 3.4308002, 0, -2.5491126, 0, -2.2961738, -5.4525294, 0, -9.961386)
+[node name="@Node3D@26380" parent="Walls/Z2_Pulau1/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.29617, 0, 2.54911, 0, 3.4308, 0, -2.54911, 0, -2.29617, -5.45253, 0, -9.96139)
 
-[node name="RockLarge" parent="Walls/Z2_Pulau1/Instances" unique_id=769878603 instance=ExtResource("2_rock_large")]
-transform = Transform3D(0.13875027, 0, 3.4389958, 0, 3.4417937, 0, -3.4389958, 0, 0.13875027, 9.84988, 0, 7.8491364)
+[node name="RockLarge" parent="Walls/Z2_Pulau1/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(0.13875, 0, 3.439, 0, 3.44179, 0, -3.439, 0, 0.13875, 9.84988, 0, 7.84914)
 
-[node name="Z2_Pulau2" type="Node3D" parent="Walls" unique_id=443751786]
+[node name="Z2_Pulau2" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 0)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 5
 AreaSize = Vector2(24, 24)
 Seed = 10
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z2_Pulau2" unique_id=772724842]
+[node name="Instances" type="Node3D" parent="Walls/Z2_Pulau2"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||5|(24, 24)|10|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Z2_Pulau2/Instances" unique_id=973400032 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.7632904, 0, -0.26531503, 0, 3.7726314, 0, 0.26531503, 0, -3.7632904, -6.5206213, 0, -5.3397465)
+[node name="RockTall" parent="Walls/Z2_Pulau2/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.76329, 0, -0.265315, 0, 3.77263, 0, 0.265315, 0, -3.76329, -6.52062, 0, -5.33975)
 
-[node name="@Node3D@26381" parent="Walls/Z2_Pulau2/Instances" unique_id=1492789009 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.58985835, 0, -4.4594603, 0, 4.4983015, 0, 4.4594603, 0, -0.58985835, 7.0972614, 0, -11.140046)
+[node name="@Node3D@26381" parent="Walls/Z2_Pulau2/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.589858, 0, -4.45946, 0, 4.4983, 0, 4.45946, 0, -0.589858, 7.09726, 0, -11.14)
 
-[node name="RockLarge" parent="Walls/Z2_Pulau2/Instances" unique_id=301336361 instance=ExtResource("2_rock_large")]
-transform = Transform3D(2.9587343, 0, 2.2149613, 0, 3.6959655, 0, -2.2149613, 0, 2.9587343, -9.224528, 0, 9.273069)
+[node name="RockLarge" parent="Walls/Z2_Pulau2/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(2.95873, 0, 2.21496, 0, 3.69597, 0, -2.21496, 0, 2.95873, -9.22453, 0, 9.27307)
 
-[node name="@Node3D@26382" parent="Walls/Z2_Pulau2/Instances" unique_id=1043566809 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.4760604, 0, -3.367909, 0, 3.677168, 0, 3.367909, 0, 1.4760604, -11.450485, 0, -5.0153503)
+[node name="@Node3D@26382" parent="Walls/Z2_Pulau2/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.47606, 0, -3.36791, 0, 3.67717, 0, 3.36791, 0, 1.47606, -11.4505, 0, -5.01535)
 
-[node name="@Node3D@26383" parent="Walls/Z2_Pulau2/Instances" unique_id=1822294262 instance=ExtResource("2_rock_large")]
-transform = Transform3D(3.0622487, 0, 2.3424053, 0, 3.8554156, 0, -2.3424053, 0, 3.0622487, 0.643795, 0, 1.8903084)
+[node name="@Node3D@26383" parent="Walls/Z2_Pulau2/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(3.06225, 0, 2.34241, 0, 3.85542, 0, -2.34241, 0, 3.06225, 0.643795, 0, 1.89031)
 
-[node name="Gate2_L" type="Node3D" parent="Walls" unique_id=434672827]
+[node name="Gate2_L" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -62)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 6
 AreaSize = Vector2(40, 12)
 Seed = 11
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Gate2_L" unique_id=766911472]
+[node name="Instances" type="Node3D" parent="Walls/Gate2_L"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||6|(40, 12)|11|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Gate2_L/Instances" unique_id=1327461792 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.5582008, 0, 1.5660621, 0, 3.8875885, 0, -1.5660621, 0, 3.5582008, -3.5481205, 0, -1.1132784)
+[node name="RockTall" parent="Walls/Gate2_L/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.5582, 0, 1.56606, 0, 3.88759, 0, -1.56606, 0, 3.5582, -3.54812, 0, -1.11328)
 
-[node name="@Node3D@26384" parent="Walls/Gate2_L/Instances" unique_id=1270511373 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.2614608, 0, -3.5076437, 0, 4.17346, 0, 3.5076437, 0, -2.2614608, -0.90104294, 0, 3.9810648)
+[node name="@Node3D@26384" parent="Walls/Gate2_L/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.26146, 0, -3.50764, 0, 4.17346, 0, 3.50764, 0, -2.26146, -0.901043, 0, 3.98106)
 
-[node name="RockLarge" parent="Walls/Gate2_L/Instances" unique_id=431082087 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-4.0829115, 0, -0.44029713, 0, 4.1065836, 0, 0.44029713, 0, -4.0829115, 15.248573, 0, 4.38875)
+[node name="RockLarge" parent="Walls/Gate2_L/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-4.08291, 0, -0.440297, 0, 4.10658, 0, 0.440297, 0, -4.08291, 15.2486, 0, 4.38875)
 
-[node name="@Node3D@26385" parent="Walls/Gate2_L/Instances" unique_id=1466963263 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-3.1771822, 0, -0.53059673, 0, 3.221183, 0, 0.53059673, 0, -3.1771822, 10.517475, 0, -3.8641367)
+[node name="@Node3D@26385" parent="Walls/Gate2_L/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-3.17718, 0, -0.530597, 0, 3.22118, 0, 0.530597, 0, -3.17718, 10.5175, 0, -3.86414)
 
-[node name="@Node3D@26386" parent="Walls/Gate2_L/Instances" unique_id=1403336852 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.1316307, 0, 3.3799129, 0, 3.9959555, 0, -3.3799129, 0, -2.1316307, -18.596542, 0, 5.8514204)
+[node name="@Node3D@26386" parent="Walls/Gate2_L/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.13163, 0, 3.37991, 0, 3.99596, 0, -3.37991, 0, -2.13163, -18.5965, 0, 5.85142)
 
-[node name="@Node3D@26387" parent="Walls/Gate2_L/Instances" unique_id=1654451539 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.34672955, 0, -3.0690222, 0, 3.0885463, 0, 3.0690222, 0, -0.34672955, 18.706287, 0, -2.211135)
+[node name="@Node3D@26387" parent="Walls/Gate2_L/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.34673, 0, -3.06902, 0, 3.08855, 0, 3.06902, 0, -0.34673, 18.7063, 0, -2.21113)
 
-[node name="Gate2_R" type="Node3D" parent="Walls" unique_id=30719424]
+[node name="Gate2_R" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -62)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 6
 AreaSize = Vector2(40, 12)
 Seed = 12
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Gate2_R" unique_id=1559560679]
+[node name="Instances" type="Node3D" parent="Walls/Gate2_R"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||6|(40, 12)|12|True|3|4,5"
 
-[node name="RockLarge" parent="Walls/Gate2_R/Instances" unique_id=607757010 instance=ExtResource("2_rock_large")]
-transform = Transform3D(2.9832222, 0, 0.5530689, 0, 3.0340567, 0, -0.5530689, 0, 2.9832222, -0.8311691, 0, -2.9979014)
+[node name="RockLarge" parent="Walls/Gate2_R/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(2.98322, 0, 0.553069, 0, 3.03406, 0, -0.553069, 0, 2.98322, -0.831169, 0, -2.9979)
 
-[node name="@Node3D@26388" parent="Walls/Gate2_R/Instances" unique_id=576754969 instance=ExtResource("2_rock_large")]
-transform = Transform3D(1.4093416, 0, 2.6773765, 0, 3.025655, 0, -2.6773765, 0, 1.4093416, -15.601488, 0, -5.444303)
+[node name="@Node3D@26388" parent="Walls/Gate2_R/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(1.40934, 0, 2.67738, 0, 3.02566, 0, -2.67738, 0, 1.40934, -15.6015, 0, -5.4443)
 
-[node name="RockTall" parent="Walls/Gate2_R/Instances" unique_id=271225964 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.2885227, 0, 3.1880164, 0, 3.2010458, 0, -3.1880164, 0, -0.2885227, -16.293095, 0, 5.3753147)
+[node name="RockTall" parent="Walls/Gate2_R/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.288523, 0, 3.18802, 0, 3.20105, 0, -3.18802, 0, -0.288523, -16.2931, 0, 5.37531)
 
-[node name="@Node3D@26389" parent="Walls/Gate2_R/Instances" unique_id=1496469752 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.8011625, 0, -1.1791577, 0, 3.0392308, 0, 1.1791577, 0, 2.8011625, -6.762372, 0, 2.7605724)
+[node name="@Node3D@26389" parent="Walls/Gate2_R/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.80116, 0, -1.17916, 0, 3.03923, 0, 1.17916, 0, 2.80116, -6.76237, 0, 2.76057)
 
-[node name="@Node3D@26390" parent="Walls/Gate2_R/Instances" unique_id=2136151482 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.5044618, 0, 0.3845724, 0, 3.5254998, 0, -0.3845724, 0, 3.5044618, 11.120642, 0, -0.73079777)
+[node name="@Node3D@26390" parent="Walls/Gate2_R/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.50446, 0, 0.384572, 0, 3.5255, 0, -0.384572, 0, 3.50446, 11.1206, 0, -0.730798)
 
-[node name="@Node3D@26391" parent="Walls/Gate2_R/Instances" unique_id=1385593472 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.4926236, 0, 1.0667994, 0, 3.6519146, 0, -1.0667994, 0, -3.4926236, 15.244118, 0, -1.585002)
+[node name="@Node3D@26391" parent="Walls/Gate2_R/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.49262, 0, 1.0668, 0, 3.65191, 0, -1.0668, 0, -3.49262, 15.2441, 0, -1.585)
 
-[node name="Z3_Left" type="Node3D" parent="Walls" unique_id=1213297173]
+[node name="Z3_Left" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 0, -160)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 17
 AreaSize = Vector2(12, 190)
 Seed = 13
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z3_Left" unique_id=1608399896]
+[node name="Instances" type="Node3D" parent="Walls/Z3_Left"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||17|(12, 190)|13|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Z3_Left/Instances" unique_id=617852812 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.861451, 0, -2.9030876, 0, 3.0282032, 0, 2.9030876, 0, -0.861451, -0.55411816, 0, 61.605026)
+[node name="RockTall" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.861451, 0, -2.90309, 0, 3.0282, 0, 2.90309, 0, -0.861451, -0.554118, 0, 61.605)
 
-[node name="RockLarge" parent="Walls/Z3_Left/Instances" unique_id=990588820 instance=ExtResource("2_rock_large")]
-transform = Transform3D(1.4326446, 0, -4.0899444, 0, 4.333603, 0, 4.0899444, 0, 1.4326446, 1.515172, 0, 8.898674)
+[node name="RockLarge" parent="Walls/Z3_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(1.43264, 0, -4.08994, 0, 4.3336, 0, 4.08994, 0, 1.43264, 1.51517, 0, 8.89867)
 
-[node name="@Node3D@26392" parent="Walls/Z3_Left/Instances" unique_id=1549988354 instance=ExtResource("2_rock_large")]
-transform = Transform3D(2.7542613, 0, 1.6314658, 0, 3.2011929, 0, -1.6314658, 0, 2.7542613, -2.4285128, 0, 86.91261)
+[node name="@Node3D@26392" parent="Walls/Z3_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(2.75426, 0, 1.63147, 0, 3.20119, 0, -1.63147, 0, 2.75426, -2.42851, 0, 86.9126)
 
-[node name="@Node3D@26393" parent="Walls/Z3_Left/Instances" unique_id=1600922037 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.0018584422, 0, -4.022225, 0, 4.0222254, 0, 4.022225, 0, -0.0018584422, 1.2335587, 0, 16.95295)
+[node name="@Node3D@26393" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.00185844, 0, -4.02222, 0, 4.02223, 0, 4.02222, 0, -0.00185844, 1.23356, 0, 16.9529)
 
-[node name="@Node3D@26394" parent="Walls/Z3_Left/Instances" unique_id=1252196337 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-3.364162, 0, 2.0876827, 0, 3.9592934, 0, -2.0876827, 0, -3.364162, 4.0107727, 0, -21.179245)
+[node name="@Node3D@26394" parent="Walls/Z3_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-3.36416, 0, 2.08768, 0, 3.95929, 0, -2.08768, 0, -3.36416, 4.01077, 0, -21.1792)
 
-[node name="@Node3D@26395" parent="Walls/Z3_Left/Instances" unique_id=1730304746 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.649514, 0, 4.1428895, 0, 4.459196, 0, -4.1428895, 0, -1.649514, 4.150284, 0, 38.434525)
+[node name="@Node3D@26395" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.64951, 0, 4.14289, 0, 4.4592, 0, -4.14289, 0, -1.64951, 4.15028, 0, 38.4345)
 
-[node name="@Node3D@26396" parent="Walls/Z3_Left/Instances" unique_id=689375620 instance=ExtResource("2_rock_large")]
-transform = Transform3D(2.1385515, 0, 2.6106274, 0, 3.3747263, 0, -2.6106274, 0, 2.1385515, 3.0971603, 0, 93.45355)
+[node name="@Node3D@26396" parent="Walls/Z3_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(2.13855, 0, 2.61063, 0, 3.37473, 0, -2.61063, 0, 2.13855, 3.09716, 0, 93.4536)
 
-[node name="@Node3D@26397" parent="Walls/Z3_Left/Instances" unique_id=1260372840 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.3092566, 0, 2.7528186, 0, 4.3045545, 0, -2.7528186, 0, 3.3092566, 4.637188, 0, -21.455261)
+[node name="@Node3D@26397" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.30926, 0, 2.75282, 0, 4.30455, 0, -2.75282, 0, 3.30926, 4.63719, 0, -21.4553)
 
-[node name="@Node3D@26398" parent="Walls/Z3_Left/Instances" unique_id=1557836613 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.9123063, 0, -2.6231902, 0, 3.246235, 0, 2.6231902, 0, 1.9123063, 2.3326292, 0, -7.9471436)
+[node name="@Node3D@26398" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.91231, 0, -2.62319, 0, 3.24623, 0, 2.62319, 0, 1.91231, 2.33263, 0, -7.94714)
 
-[node name="@Node3D@26399" parent="Walls/Z3_Left/Instances" unique_id=482620903 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.7177799, 0, -1.9931415, 0, 3.370303, 0, 1.9931415, 0, -2.7177799, -3.3906534, 0, 65.88832)
+[node name="@Node3D@26399" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.71778, 0, -1.99314, 0, 3.3703, 0, 1.99314, 0, -2.71778, -3.39065, 0, 65.8883)
 
-[node name="@Node3D@26400" parent="Walls/Z3_Left/Instances" unique_id=1339816163 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.6454968, 0, -0.33696225, 0, 3.6610367, 0, 0.33696225, 0, -3.6454968, -1.1288557, 0, 53.75682)
+[node name="@Node3D@26400" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.6455, 0, -0.336962, 0, 3.66104, 0, 0.336962, 0, -3.6455, -1.12886, 0, 53.7568)
 
-[node name="@Node3D@26401" parent="Walls/Z3_Left/Instances" unique_id=2020136698 instance=ExtResource("2_rock_large")]
-transform = Transform3D(3.2219746, 0, 0.9979444, 0, 3.3729827, 0, -0.9979444, 0, 3.2219746, -0.20759678, 0, 88.49364)
+[node name="@Node3D@26401" parent="Walls/Z3_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(3.22197, 0, 0.997944, 0, 3.37298, 0, -0.997944, 0, 3.22197, -0.207597, 0, 88.4936)
 
-[node name="@Node3D@26402" parent="Walls/Z3_Left/Instances" unique_id=1395712079 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.78514594, 0, 2.9214807, 0, 3.025145, 0, -2.9214807, 0, 0.78514594, 0.93853474, 0, 34.59401)
+[node name="@Node3D@26402" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.785146, 0, 2.92148, 0, 3.02515, 0, -2.92148, 0, 0.785146, 0.938535, 0, 34.594)
 
-[node name="@Node3D@26403" parent="Walls/Z3_Left/Instances" unique_id=2036982631 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.666841, 0, 3.062597, 0, 4.060978, 0, -3.062597, 0, 2.666841, 3.4492626, 0, 25.045456)
+[node name="@Node3D@26403" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.66684, 0, 3.0626, 0, 4.06098, 0, -3.0626, 0, 2.66684, 3.44926, 0, 25.0455)
 
-[node name="@Node3D@26404" parent="Walls/Z3_Left/Instances" unique_id=1782123323 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-2.8320084, 0, -2.9603324, 0, 4.0968084, 0, 2.9603324, 0, -2.8320084, 4.3541718, 0, -80.04826)
+[node name="@Node3D@26404" parent="Walls/Z3_Left/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-2.83201, 0, -2.96033, 0, 4.09681, 0, 2.96033, 0, -2.83201, 4.35417, 0, -80.0483)
 
-[node name="@Node3D@26405" parent="Walls/Z3_Left/Instances" unique_id=1771499647 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.7089283, 0, 0.31561774, 0, 3.7223332, 0, -0.31561774, 0, 3.7089283, 2.7874422, 0, -94.65829)
+[node name="@Node3D@26405" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.70893, 0, 0.315618, 0, 3.72233, 0, -0.315618, 0, 3.70893, 2.78744, 0, -94.6583)
 
-[node name="@Node3D@26406" parent="Walls/Z3_Left/Instances" unique_id=218367419 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.193289, 0, 2.549949, 0, 4.086482, 0, -2.549949, 0, 3.193289, -5.4838753, 0, -22.217178)
+[node name="@Node3D@26406" parent="Walls/Z3_Left/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.19329, 0, 2.54995, 0, 4.08648, 0, -2.54995, 0, 3.19329, -5.48388, 0, -22.2172)
 
-[node name="Z3_Right" type="Node3D" parent="Walls" unique_id=1875922964]
+[node name="Z3_Right" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, -160)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 17
 AreaSize = Vector2(12, 190)
 Seed = 14
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z3_Right" unique_id=1707149132]
+[node name="Instances" type="Node3D" parent="Walls/Z3_Right"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||17|(12, 190)|14|True|3|4,5"
 
-[node name="RockLarge" parent="Walls/Z3_Right/Instances" unique_id=425256215 instance=ExtResource("2_rock_large")]
-transform = Transform3D(1.3698258, 0, 4.0009446, 0, 4.2289457, 0, -4.0009446, 0, 1.3698258, 3.0790997, 0, 68.69072)
+[node name="RockLarge" parent="Walls/Z3_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(1.36983, 0, 4.00094, 0, 4.22895, 0, -4.00094, 0, 1.36983, 3.0791, 0, 68.6907)
 
-[node name="RockTall" parent="Walls/Z3_Right/Instances" unique_id=1953824485 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.1160004, 0, 2.8381302, 0, 4.2147884, 0, -2.8381302, 0, -3.1160004, 1.8908157, 0, 41.033386)
+[node name="RockTall" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.116, 0, 2.83813, 0, 4.21479, 0, -2.83813, 0, -3.116, 1.89082, 0, 41.0334)
 
-[node name="@Node3D@26407" parent="Walls/Z3_Right/Instances" unique_id=301479311 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.5847166, 0, 0.88754696, 0, 3.6929572, 0, -0.88754696, 0, -3.5847166, -1.3695183, 0, 36.583633)
+[node name="@Node3D@26407" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.58472, 0, 0.887547, 0, 3.69296, 0, -0.887547, 0, -3.58472, -1.36952, 0, 36.5836)
 
-[node name="@Node3D@26408" parent="Walls/Z3_Right/Instances" unique_id=657867487 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.143944, 0, -2.9554787, 0, 3.6512122, 0, 2.9554787, 0, -2.143944, -3.0577357, 0, 46.745193)
+[node name="@Node3D@26408" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.14394, 0, -2.95548, 0, 3.65121, 0, 2.95548, 0, -2.14394, -3.05774, 0, 46.7452)
 
-[node name="@Node3D@26409" parent="Walls/Z3_Right/Instances" unique_id=550761783 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.3805327, 0, -3.0715082, 0, 3.8860133, 0, 3.0715082, 0, 2.3805327, 0.6061907, 0, -21.908058)
+[node name="@Node3D@26409" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.38053, 0, -3.07151, 0, 3.88601, 0, 3.07151, 0, 2.38053, 0.606191, 0, -21.9081)
 
-[node name="@Node3D@26410" parent="Walls/Z3_Right/Instances" unique_id=24042829 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.057252, 0, 0.33133602, 0, 3.0751543, 0, -0.33133602, 0, 3.057252, -4.837534, 0, -51.946655)
+[node name="@Node3D@26410" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.05725, 0, 0.331336, 0, 3.07515, 0, -0.331336, 0, 3.05725, -4.83753, 0, -51.9467)
 
-[node name="@Node3D@26411" parent="Walls/Z3_Right/Instances" unique_id=2011628805 instance=ExtResource("2_rock_large")]
-transform = Transform3D(2.9655619, 0, -2.0333486, 0, 3.5957007, 0, 2.0333486, 0, 2.9655619, -1.9714241, 0, 34.230164)
+[node name="@Node3D@26411" parent="Walls/Z3_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(2.96556, 0, -2.03335, 0, 3.5957, 0, 2.03335, 0, 2.96556, -1.97142, 0, 34.2302)
 
-[node name="@Node3D@26412" parent="Walls/Z3_Right/Instances" unique_id=1296207959 instance=ExtResource("2_rock_large")]
-transform = Transform3D(2.8442552, 0, -1.0130877, 0, 3.0192938, 0, 1.0130877, 0, 2.8442552, 3.5769491, 0, 19.21479)
+[node name="@Node3D@26412" parent="Walls/Z3_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(2.84426, 0, -1.01309, 0, 3.01929, 0, 1.01309, 0, 2.84426, 3.57695, 0, 19.2148)
 
-[node name="@Node3D@26413" parent="Walls/Z3_Right/Instances" unique_id=1822673091 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.7645788, 0, 0.63323903, 0, 3.8174658, 0, -0.63323903, 0, -3.7645788, 5.6418533, 0, 86.17622)
+[node name="@Node3D@26413" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.76458, 0, 0.633239, 0, 3.81747, 0, -0.633239, 0, -3.76458, 5.64185, 0, 86.1762)
 
-[node name="@Node3D@26414" parent="Walls/Z3_Right/Instances" unique_id=1522770990 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.7982407, 0, -0.03739701, 0, 3.7984247, 0, 0.03739701, 0, 3.7982407, -0.7622218, 0, 62.408478)
+[node name="@Node3D@26414" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.79824, 0, -0.037397, 0, 3.79842, 0, 0.037397, 0, 3.79824, -0.762222, 0, 62.4085)
 
-[node name="@Node3D@26415" parent="Walls/Z3_Right/Instances" unique_id=474980501 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.8268745, 0, 3.5166564, 0, 3.9628706, 0, -3.5166564, 0, -1.8268745, -1.1179209, 0, 15.17897)
+[node name="@Node3D@26415" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.82687, 0, 3.51666, 0, 3.96287, 0, -3.51666, 0, -1.82687, -1.11792, 0, 15.179)
 
-[node name="@Node3D@26416" parent="Walls/Z3_Right/Instances" unique_id=895530639 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-3.036378, 0, -2.0810418, 0, 3.6810768, 0, 2.0810418, 0, -3.036378, 4.1066713, 0, 3.6749039)
+[node name="@Node3D@26416" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-3.03638, 0, -2.08104, 0, 3.68108, 0, 2.08104, 0, -3.03638, 4.10667, 0, 3.6749)
 
-[node name="@Node3D@26417" parent="Walls/Z3_Right/Instances" unique_id=1050678139 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(4.0952682, 0, -0.16097523, 0, 4.0984306, 0, 0.16097523, 0, 4.0952682, 0.5033932, 0, 27.32795)
+[node name="@Node3D@26417" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(4.09527, 0, -0.160975, 0, 4.09843, 0, 0.160975, 0, 4.09527, 0.503393, 0, 27.3279)
 
-[node name="@Node3D@26418" parent="Walls/Z3_Right/Instances" unique_id=964094809 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.9376419, 0, 3.990376, 0, 4.4359393, 0, -3.990376, 0, 1.9376419, 3.9918165, 0, 81.85106)
+[node name="@Node3D@26418" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.93764, 0, 3.99038, 0, 4.43594, 0, -3.99038, 0, 1.93764, 3.99182, 0, 81.8511)
 
-[node name="@Node3D@26419" parent="Walls/Z3_Right/Instances" unique_id=11990969 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-1.2355865, 0, 4.0382113, 0, 4.2230115, 0, -4.0382113, 0, -1.2355865, -5.2547317, 0, -32.321198)
+[node name="@Node3D@26419" parent="Walls/Z3_Right/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-1.23559, 0, 4.03821, 0, 4.22301, 0, -4.03821, 0, -1.23559, -5.25473, 0, -32.3212)
 
-[node name="@Node3D@26420" parent="Walls/Z3_Right/Instances" unique_id=409747460 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-2.0536819, 0, -3.3604028, 0, 3.938263, 0, 3.3604028, 0, -2.0536819, -1.2005382, 0, 60.860214)
+[node name="@Node3D@26420" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-2.05368, 0, -3.3604, 0, 3.93826, 0, 3.3604, 0, -2.05368, -1.20054, 0, 60.8602)
 
-[node name="@Node3D@26421" parent="Walls/Z3_Right/Instances" unique_id=661864816 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.99311715, 0, 3.8558064, 0, 3.9816484, 0, -3.8558064, 0, -0.99311715, -2.6860385, 0, 28.909523)
+[node name="@Node3D@26421" parent="Walls/Z3_Right/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.993117, 0, 3.85581, 0, 3.98165, 0, -3.85581, 0, -0.993117, -2.68604, 0, 28.9095)
 
-[node name="Z3_Tengah" type="Node3D" parent="Walls" unique_id=362104545]
+[node name="Z3_Tengah" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -110)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 5
 AreaSize = Vector2(24, 24)
 Seed = 15
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z3_Tengah" unique_id=1385515360]
+[node name="Instances" type="Node3D" parent="Walls/Z3_Tengah"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||5|(24, 24)|15|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Z3_Tengah/Instances" unique_id=1435921532 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.8053122, 0, 3.1366475, 0, 4.208127, 0, -3.1366475, 0, 2.8053122, 2.9623108, 0, -8.979927)
+[node name="RockTall" parent="Walls/Z3_Tengah/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.80531, 0, 3.13665, 0, 4.20813, 0, -3.13665, 0, 2.80531, 2.96231, 0, -8.97993)
 
-[node name="@Node3D@26422" parent="Walls/Z3_Tengah/Instances" unique_id=2010813521 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.9218332, 0, -3.8267202, 0, 4.2821994, 0, 3.8267202, 0, -1.9218332, 3.0415115, 0, -6.5326643)
+[node name="@Node3D@26422" parent="Walls/Z3_Tengah/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.92183, 0, -3.82672, 0, 4.2822, 0, 3.82672, 0, -1.92183, 3.04151, 0, -6.53266)
 
-[node name="@Node3D@26423" parent="Walls/Z3_Tengah/Instances" unique_id=1994033815 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.2022377, 0, 2.9330976, 0, 3.1699271, 0, -2.9330976, 0, -1.2022377, 4.357916, 0, -11.880289)
+[node name="@Node3D@26423" parent="Walls/Z3_Tengah/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.20224, 0, 2.9331, 0, 3.16993, 0, -2.9331, 0, -1.20224, 4.35792, 0, -11.8803)
 
-[node name="@Node3D@26424" parent="Walls/Z3_Tengah/Instances" unique_id=1386529577 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.2991514, 0, 3.4314363, 0, 3.6691346, 0, -3.4314363, 0, 1.2991514, 9.557932, 0, 5.672817)
+[node name="@Node3D@26424" parent="Walls/Z3_Tengah/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.29915, 0, 3.43144, 0, 3.66913, 0, -3.43144, 0, 1.29915, 9.55793, 0, 5.67282)
 
-[node name="RockLarge" parent="Walls/Z3_Tengah/Instances" unique_id=1995529728 instance=ExtResource("2_rock_large")]
-transform = Transform3D(3.1024086, 0, -2.2053738, 0, 3.8063912, 0, 2.2053738, 0, 3.1024086, -2.155799, 0, 9.4193325)
+[node name="RockLarge" parent="Walls/Z3_Tengah/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(3.10241, 0, -2.20537, 0, 3.80639, 0, 2.20537, 0, 3.10241, -2.1558, 0, 9.41933)
 
-[node name="Z3_Dasar" type="Node3D" parent="Walls" unique_id=1752543701]
+[node name="Z3_Dasar" type="Node3D" parent="Walls"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -258)
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")])
+Props = [ExtResource("4_rock_tall"), ExtResource("4_rock_tall"), ExtResource("2_rock_large")]
 Count = 10
 AreaSize = Vector2(100, 12)
 Seed = 16
 MinScale = 3.0
 MaxScale = 4.5
 
-[node name="Instances" type="Node3D" parent="Walls/Z3_Dasar" unique_id=124957763]
+[node name="Instances" type="Node3D" parent="Walls/Z3_Dasar"]
 metadata/scatter_signature = "res://props/rock_tall.tscn|res://props/rock_tall.tscn|res://props/rock_large.tscn||10|(100, 12)|16|True|3|4,5"
 
-[node name="RockTall" parent="Walls/Z3_Dasar/Instances" unique_id=560599417 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.5377702, 0, 2.9065084, 0, 3.288241, 0, -2.9065084, 0, 1.5377702, -47.984764, 0, 4.1068926)
+[node name="RockTall" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.53777, 0, 2.90651, 0, 3.28824, 0, -2.90651, 0, 1.53777, -47.9848, 0, 4.10689)
 
-[node name="RockLarge" parent="Walls/Z3_Dasar/Instances" unique_id=1090196443 instance=ExtResource("2_rock_large")]
-transform = Transform3D(1.0269847, 0, 3.7274, 0, 3.8662915, 0, -3.7274, 0, 1.0269847, 39.791107, 0, -2.6726532)
+[node name="RockLarge" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(1.02698, 0, 3.7274, 0, 3.86629, 0, -3.7274, 0, 1.02698, 39.7911, 0, -2.67265)
 
-[node name="@Node3D@26425" parent="Walls/Z3_Dasar/Instances" unique_id=1392215230 instance=ExtResource("2_rock_large")]
-transform = Transform3D(0.6095699, 0, 2.9452567, 0, 3.0076756, 0, -2.9452567, 0, 0.6095699, -49.39005, 0, -4.467046)
+[node name="@Node3D@26425" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(0.60957, 0, 2.94526, 0, 3.00768, 0, -2.94526, 0, 0.60957, -49.39, 0, -4.46705)
 
-[node name="@Node3D@26426" parent="Walls/Z3_Dasar/Instances" unique_id=2070663861 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.525504, 0, 3.1698995, 0, 4.0529537, 0, -3.1698995, 0, 2.525504, 9.627468, 0, 3.7707834)
+[node name="@Node3D@26426" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.5255, 0, 3.1699, 0, 4.05295, 0, -3.1699, 0, 2.5255, 9.62747, 0, 3.77078)
 
-[node name="@Node3D@26427" parent="Walls/Z3_Dasar/Instances" unique_id=66362979 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-3.2598772, 0, -1.07175, 0, 3.4315372, 0, 1.07175, 0, -3.2598772, 15.729652, 0, -1.367691)
+[node name="@Node3D@26427" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-3.25988, 0, -1.07175, 0, 3.43154, 0, 1.07175, 0, -3.25988, 15.7297, 0, -1.36769)
 
-[node name="@Node3D@26428" parent="Walls/Z3_Dasar/Instances" unique_id=963599471 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.5407143, 0, -2.559733, 0, 4.3690834, 0, 2.559733, 0, 3.5407143, 25.950714, 0, -5.8872995)
+[node name="@Node3D@26428" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.54071, 0, -2.55973, 0, 4.36908, 0, 2.55973, 0, 3.54071, 25.9507, 0, -5.8873)
 
-[node name="@Node3D@26429" parent="Walls/Z3_Dasar/Instances" unique_id=274674539 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(2.1009877, 0, 3.8538542, 0, 4.389344, 0, -3.8538542, 0, 2.1009877, -49.057064, 0, -1.5192356)
+[node name="@Node3D@26429" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(2.10099, 0, 3.85385, 0, 4.38934, 0, -3.85385, 0, 2.10099, -49.0571, 0, -1.51924)
 
-[node name="@Node3D@26430" parent="Walls/Z3_Dasar/Instances" unique_id=334742113 instance=ExtResource("2_rock_large")]
-transform = Transform3D(-1.0018436, 0, -3.9467363, 0, 4.071906, 0, 3.9467363, 0, -1.0018436, -43.225334, 0, 4.691683)
+[node name="@Node3D@26430" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(-1.00184, 0, -3.94674, 0, 4.07191, 0, 3.94674, 0, -1.00184, -43.2253, 0, 4.69168)
 
-[node name="@Node3D@26431" parent="Walls/Z3_Dasar/Instances" unique_id=552926061 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(3.0187604, 0, -0.5482492, 0, 3.0681415, 0, 0.5482492, 0, 3.0187604, -44.327126, 0, -4.93637)
+[node name="@Node3D@26431" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(3.01876, 0, -0.548249, 0, 3.06814, 0, 0.548249, 0, 3.01876, -44.3271, 0, -4.93637)
 
-[node name="@Node3D@26432" parent="Walls/Z3_Dasar/Instances" unique_id=1247548984 instance=ExtResource("2_rock_large")]
-transform = Transform3D(2.8138402, 0, 2.2623808, 0, 3.610549, 0, -2.2623808, 0, 2.8138402, -19.340796, 0, 1.6646366)
+[node name="@Node3D@26432" parent="Walls/Z3_Dasar/Instances" instance=ExtResource("2_rock_large")]
+transform = Transform3D(2.81384, 0, 2.26238, 0, 3.61055, 0, -2.26238, 0, 2.81384, -19.3408, 0, 1.66464)
 
-[node name="Debris" type="Node3D" parent="." unique_id=1467662546]
+[node name="Debris" type="Node3D" parent="."]
 script = ExtResource("1_scatter")
-Props = Array[PackedScene]([ExtResource("3_rock_small"), ExtResource("3_rock_small"), ExtResource("4_rock_tall")])
+Props = [ExtResource("3_rock_small"), ExtResource("3_rock_small"), ExtResource("4_rock_tall")]
 Count = 120
 AreaSize = Vector2(130, 520)
 Seed = 20
 MinScale = 0.6
 MaxScale = 1.6
 
-[node name="Instances" type="Node3D" parent="Debris" unique_id=866433966]
+[node name="Instances" type="Node3D" parent="Debris"]
 metadata/scatter_signature = "res://props/rock_small.tscn|res://props/rock_small.tscn|res://props/rock_tall.tscn||120|(130, 520)|20|True|0,6|1,6"
 
-[node name="RockSmall" parent="Debris/Instances" unique_id=1687295939 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-1.2517298, 0, -0.59683675, 0, 1.3867378, 0, 0.59683675, 0, -1.2517298, -25.046722, 0, 179.85098)
+[node name="RockSmall" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-1.25173, 0, -0.596837, 0, 1.38674, 0, 0.596837, 0, -1.25173, -25.0467, 0, 179.851)
 
-[node name="@Node3D@26433" parent="Debris/Instances" unique_id=402494099 instance=ExtResource("3_rock_small")]
-transform = Transform3D(1.0430425, 0, -0.26373258, 0, 1.0758684, 0, 0.26373258, 0, 1.0430425, 64.66011, 0, -24.030457)
+[node name="@Node3D@26433" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(1.04304, 0, -0.263733, 0, 1.07587, 0, 0.263733, 0, 1.04304, 64.6601, 0, -24.0305)
 
-[node name="@Node3D@26434" parent="Debris/Instances" unique_id=369859003 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.9536646, 0, -0.29189277, 0, 0.9973352, 0, 0.29189277, 0, 0.9536646, -16.751457, 0, 92.99274)
+[node name="@Node3D@26434" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.953665, 0, -0.291893, 0, 0.997335, 0, 0.291893, 0, 0.953665, -16.7515, 0, 92.9927)
 
-[node name="@Node3D@26435" parent="Debris/Instances" unique_id=1628888832 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-1.0967821, 0, -0.46694538, 0, 1.192044, 0, 0.46694538, 0, -1.0967821, -31.618309, 0, 41.096497)
+[node name="@Node3D@26435" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-1.09678, 0, -0.466945, 0, 1.19204, 0, 0.466945, 0, -1.09678, -31.6183, 0, 41.0965)
 
-[node name="@Node3D@26436" parent="Debris/Instances" unique_id=1626655482 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.017239612, 0, 0.97615623, 0, 0.97630847, 0, -0.97615623, 0, -0.017239612, -41.892708, 0, 81.793335)
+[node name="@Node3D@26436" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.0172396, 0, 0.976156, 0, 0.976308, 0, -0.976156, 0, -0.0172396, -41.8927, 0, 81.7933)
 
-[node name="RockTall" parent="Debris/Instances" unique_id=1045144488 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.60337603, 0, -0.8820887, 0, 1.0687109, 0, 0.8820887, 0, 0.60337603, -1.0503502, 0, 174.83566)
+[node name="RockTall" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.603376, 0, -0.882089, 0, 1.06871, 0, 0.882089, 0, 0.603376, -1.05035, 0, 174.836)
 
-[node name="@Node3D@26437" parent="Debris/Instances" unique_id=416267967 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.5326853, 0, 0.44093412, 0, 0.6915031, 0, -0.44093412, 0, 0.5326853, 46.01317, 0, -18.39534)
+[node name="@Node3D@26437" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.532685, 0, 0.440934, 0, 0.691503, 0, -0.440934, 0, 0.532685, 46.0132, 0, -18.3953)
 
-[node name="@Node3D@26438" parent="Debris/Instances" unique_id=1571435484 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.5714764, 0, -0.35773876, 0, 0.67421234, 0, 0.35773876, 0, -0.5714764, -23.335766, 0, -41.498352)
+[node name="@Node3D@26438" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.571476, 0, -0.357739, 0, 0.674212, 0, 0.357739, 0, -0.571476, -23.3358, 0, -41.4984)
 
-[node name="@Node3D@26439" parent="Debris/Instances" unique_id=1852911118 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.45572883, 0, -0.8346118, 0, 0.9509288, 0, 0.8346118, 0, -0.45572883, -9.867916, 0, -169.53603)
+[node name="@Node3D@26439" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.455729, 0, -0.834612, 0, 0.950929, 0, 0.834612, 0, -0.455729, -9.86792, 0, -169.536)
 
-[node name="@Node3D@26440" parent="Debris/Instances" unique_id=922703213 instance=ExtResource("3_rock_small")]
-transform = Transform3D(1.2492872, 0, -0.6602521, 0, 1.4130292, 0, 0.6602521, 0, 1.2492872, 47.292458, 0, 41.11258)
+[node name="@Node3D@26440" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(1.24929, 0, -0.660252, 0, 1.41303, 0, 0.660252, 0, 1.24929, 47.2925, 0, 41.1126)
 
-[node name="@Node3D@26441" parent="Debris/Instances" unique_id=679474601 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.81987244, 0, 0.3460072, 0, 0.8898943, 0, -0.3460072, 0, -0.81987244, 11.4683, 0, -160.73956)
+[node name="@Node3D@26441" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.819872, 0, 0.346007, 0, 0.889894, 0, -0.346007, 0, -0.819872, 11.4683, 0, -160.74)
 
-[node name="@Node3D@26442" parent="Debris/Instances" unique_id=1253364629 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.8233008, 0, -0.6620924, 0, 1.0564991, 0, 0.6620924, 0, 0.8233008, -21.389343, 0, -43.381317)
+[node name="@Node3D@26442" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.823301, 0, -0.662092, 0, 1.0565, 0, 0.662092, 0, 0.823301, -21.3893, 0, -43.3813)
 
-[node name="@Node3D@26443" parent="Debris/Instances" unique_id=732797640 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-1.1506014, 0, 1.0588782, 0, 1.5636836, 0, -1.0588782, 0, -1.1506014, 52.031677, 0, -103.1221)
+[node name="@Node3D@26443" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-1.1506, 0, 1.05888, 0, 1.56368, 0, -1.05888, 0, -1.1506, 52.0317, 0, -103.122)
 
-[node name="@Node3D@26444" parent="Debris/Instances" unique_id=104725111 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.9583755, 0, -0.7007789, 0, 1.1872551, 0, 0.7007789, 0, -0.9583755, 36.716324, 0, 256.57056)
+[node name="@Node3D@26444" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.958376, 0, -0.700779, 0, 1.18726, 0, 0.700779, 0, -0.958376, 36.7163, 0, 256.571)
 
-[node name="@Node3D@26445" parent="Debris/Instances" unique_id=665518797 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.45933354, 0, 0.72638476, 0, 0.85943127, 0, -0.72638476, 0, -0.45933354, 52.761894, 0, -11.20961)
+[node name="@Node3D@26445" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.459334, 0, 0.726385, 0, 0.859431, 0, -0.726385, 0, -0.459334, 52.7619, 0, -11.2096)
 
-[node name="@Node3D@26446" parent="Debris/Instances" unique_id=207518598 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.9537792, 0, 1.1208016, 0, 1.4716966, 0, -1.1208016, 0, 0.9537792, 39.762352, 0, -254.36028)
+[node name="@Node3D@26446" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.953779, 0, 1.1208, 0, 1.4717, 0, -1.1208, 0, 0.953779, 39.7624, 0, -254.36)
 
-[node name="@Node3D@26447" parent="Debris/Instances" unique_id=1987641790 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.6891964, 0, 0.33465666, 0, 0.7661506, 0, -0.33465666, 0, 0.6891964, -27.796524, 0, 103.3685)
+[node name="@Node3D@26447" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.689196, 0, 0.334657, 0, 0.766151, 0, -0.334657, 0, 0.689196, -27.7965, 0, 103.368)
 
-[node name="@Node3D@26448" parent="Debris/Instances" unique_id=319854705 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.209722, 0, 0.89081293, 0, 0.9151672, 0, -0.89081293, 0, -0.209722, 46.748512, 0, -36.675858)
+[node name="@Node3D@26448" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.209722, 0, 0.890813, 0, 0.915167, 0, -0.890813, 0, -0.209722, 46.7485, 0, -36.6759)
 
-[node name="@Node3D@26449" parent="Debris/Instances" unique_id=820900444 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.2977255, 0, -0.5769056, 0, 0.64919996, 0, 0.5769056, 0, 0.2977255, -36.6783, 0, -231.48831)
+[node name="@Node3D@26449" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.297725, 0, -0.576906, 0, 0.6492, 0, 0.576906, 0, 0.297725, -36.6783, 0, -231.488)
 
-[node name="@Node3D@26450" parent="Debris/Instances" unique_id=1562524030 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.29132652, 0, 1.4964615, 0, 1.5245551, 0, -1.4964615, 0, 0.29132652, 41.172905, 0, -63.18181)
+[node name="@Node3D@26450" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.291327, 0, 1.49646, 0, 1.52456, 0, -1.49646, 0, 0.291327, 41.1729, 0, -63.1818)
 
-[node name="@Node3D@26451" parent="Debris/Instances" unique_id=784409180 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.50883675, 0, 1.1620436, 0, 1.2685661, 0, -1.1620436, 0, -0.50883675, -34.7592, 0, -180.95435)
+[node name="@Node3D@26451" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.508837, 0, 1.16204, 0, 1.26857, 0, -1.16204, 0, -0.508837, -34.7592, 0, -180.954)
 
-[node name="@Node3D@26452" parent="Debris/Instances" unique_id=1574430435 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-1.1484842, 0, -0.5731016, 0, 1.2835348, 0, 0.5731016, 0, -1.1484842, -42.40454, 0, -228.82487)
+[node name="@Node3D@26452" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-1.14848, 0, -0.573102, 0, 1.28353, 0, 0.573102, 0, -1.14848, -42.4045, 0, -228.825)
 
-[node name="@Node3D@26453" parent="Debris/Instances" unique_id=1126142114 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-1.1318963, 0, -0.06611707, 0, 1.1338257, 0, 0.06611707, 0, -1.1318963, -39.68869, 0, -117.53717)
+[node name="@Node3D@26453" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-1.1319, 0, -0.0661171, 0, 1.13383, 0, 0.0661171, 0, -1.1319, -39.6887, 0, -117.537)
 
-[node name="@Node3D@26454" parent="Debris/Instances" unique_id=491584200 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.66625357, 0, -0.6650412, 0, 0.941368, 0, 0.6650412, 0, 0.66625357, 23.459793, 0, 58.70395)
+[node name="@Node3D@26454" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.666254, 0, -0.665041, 0, 0.941368, 0, 0.665041, 0, 0.666254, 23.4598, 0, 58.7039)
 
-[node name="@Node3D@26455" parent="Debris/Instances" unique_id=1908408214 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.83345896, 0, -1.2678639, 0, 1.5172781, 0, 1.2678639, 0, 0.83345896, -32.026493, 0, 49.878326)
+[node name="@Node3D@26455" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.833459, 0, -1.26786, 0, 1.51728, 0, 1.26786, 0, 0.833459, -32.0265, 0, 49.8783)
 
-[node name="@Node3D@26456" parent="Debris/Instances" unique_id=1960431011 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.96037346, 0, 0.4744674, 0, 1.0711846, 0, -0.4744674, 0, -0.96037346, -20.880878, 0, -102.28688)
+[node name="@Node3D@26456" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.960373, 0, 0.474467, 0, 1.07118, 0, -0.474467, 0, -0.960373, -20.8809, 0, -102.287)
 
-[node name="@Node3D@26457" parent="Debris/Instances" unique_id=588387225 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.61821747, 0, 0.74438965, 0, 0.9676305, 0, -0.74438965, 0, -0.61821747, -36.451836, 0, 7.627228)
+[node name="@Node3D@26457" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.618217, 0, 0.74439, 0, 0.967631, 0, -0.74439, 0, -0.618217, -36.4518, 0, 7.62723)
 
-[node name="@Node3D@26458" parent="Debris/Instances" unique_id=712896660 instance=ExtResource("3_rock_small")]
-transform = Transform3D(1.449684, 0, 0.6637091, 0, 1.5943944, 0, -0.6637091, 0, 1.449684, 1.6674805, 0, -30.48497)
+[node name="@Node3D@26458" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(1.44968, 0, 0.663709, 0, 1.59439, 0, -0.663709, 0, 1.44968, 1.66748, 0, -30.485)
 
-[node name="@Node3D@26459" parent="Debris/Instances" unique_id=761709590 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.547463, 0, 0.6989559, 0, 0.8878373, 0, -0.6989559, 0, -0.547463, 42.9178, 0, 143.12769)
+[node name="@Node3D@26459" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.547463, 0, 0.698956, 0, 0.887837, 0, -0.698956, 0, -0.547463, 42.9178, 0, 143.128)
 
-[node name="@Node3D@26460" parent="Debris/Instances" unique_id=588864602 instance=ExtResource("3_rock_small")]
-transform = Transform3D(1.1082758, 0, -0.8196411, 0, 1.3784363, 0, 0.8196411, 0, 1.1082758, -51.08525, 0, -0.07852173)
+[node name="@Node3D@26460" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(1.10828, 0, -0.819641, 0, 1.37844, 0, 0.819641, 0, 1.10828, -51.0853, 0, -0.0785217)
 
-[node name="@Node3D@26461" parent="Debris/Instances" unique_id=1231695759 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.57488894, 0, -0.53282255, 0, 0.78383493, 0, 0.53282255, 0, -0.57488894, -56.579117, 0, 129.71985)
+[node name="@Node3D@26461" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.574889, 0, -0.532823, 0, 0.783835, 0, 0.532823, 0, -0.574889, -56.5791, 0, 129.72)
 
-[node name="@Node3D@26462" parent="Debris/Instances" unique_id=341856450 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.5662466, 0, 1.0417697, 0, 1.1857147, 0, -1.0417697, 0, -0.5662466, -59.93709, 0, -28.114487)
+[node name="@Node3D@26462" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.566247, 0, 1.04177, 0, 1.18571, 0, -1.04177, 0, -0.566247, -59.9371, 0, -28.1145)
 
-[node name="@Node3D@26463" parent="Debris/Instances" unique_id=636149021 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.82866716, 0, 0.28307143, 0, 0.8756819, 0, -0.28307143, 0, -0.82866716, -37.315086, 0, 205.0314)
+[node name="@Node3D@26463" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.828667, 0, 0.283071, 0, 0.875682, 0, -0.283071, 0, -0.828667, -37.3151, 0, 205.031)
 
-[node name="@Node3D@26464" parent="Debris/Instances" unique_id=1585475639 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.132531, 0, 0.60458535, 0, 1.283803, 0, -0.60458535, 0, -1.132531, -46.095985, 0, -207.73706)
+[node name="@Node3D@26464" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.13253, 0, 0.604585, 0, 1.2838, 0, -0.604585, 0, -1.13253, -46.096, 0, -207.737)
 
-[node name="@Node3D@26465" parent="Debris/Instances" unique_id=175713532 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.6240252, 0, -0.08348894, 0, 0.6295855, 0, 0.08348894, 0, 0.6240252, -51.9143, 0, 49.31546)
+[node name="@Node3D@26465" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.624025, 0, -0.0834889, 0, 0.629586, 0, 0.0834889, 0, 0.624025, -51.9143, 0, 49.3155)
 
-[node name="@Node3D@26466" parent="Debris/Instances" unique_id=536316945 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.8103951, 0, 0.36890343, 0, 0.89041, 0, -0.36890343, 0, -0.8103951, -35.071217, 0, 96.76019)
+[node name="@Node3D@26466" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.810395, 0, 0.368903, 0, 0.89041, 0, -0.368903, 0, -0.810395, -35.0712, 0, 96.7602)
 
-[node name="@Node3D@26467" parent="Debris/Instances" unique_id=1803025035 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.083471894, 0, 0.61767215, 0, 0.62328684, 0, -0.61767215, 0, 0.083471894, -59.95617, 0, -171.272)
+[node name="@Node3D@26467" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.0834719, 0, 0.617672, 0, 0.623287, 0, -0.617672, 0, 0.0834719, -59.9562, 0, -171.272)
 
-[node name="@Node3D@26468" parent="Debris/Instances" unique_id=165569008 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.58998096, 0, 0.8055711, 0, 0.99851006, 0, -0.8055711, 0, -0.58998096, 43.215202, 0, -18.03862)
+[node name="@Node3D@26468" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.589981, 0, 0.805571, 0, 0.99851, 0, -0.805571, 0, -0.589981, 43.2152, 0, -18.0386)
 
-[node name="@Node3D@26469" parent="Debris/Instances" unique_id=500429618 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.44824705, 0, 1.384587, 0, 1.4553373, 0, -1.384587, 0, -0.44824705, 56.93863, 0, -175.29211)
+[node name="@Node3D@26469" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.448247, 0, 1.38459, 0, 1.45534, 0, -1.38459, 0, -0.448247, 56.9386, 0, -175.292)
 
-[node name="@Node3D@26470" parent="Debris/Instances" unique_id=8047966 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.76569575, 0, 0.53900576, 0, 0.93638515, 0, -0.53900576, 0, 0.76569575, -61.695995, 0, -217.60251)
+[node name="@Node3D@26470" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.765696, 0, 0.539006, 0, 0.936385, 0, -0.539006, 0, 0.765696, -61.696, 0, -217.603)
 
-[node name="@Node3D@26471" parent="Debris/Instances" unique_id=982098572 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.0115967, 0, -0.5109679, 0, 1.1333208, 0, 0.5109679, 0, -1.0115967, -50.135952, 0, 217.93747)
+[node name="@Node3D@26471" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.0116, 0, -0.510968, 0, 1.13332, 0, 0.510968, 0, -1.0116, -50.136, 0, 217.937)
 
-[node name="@Node3D@26472" parent="Debris/Instances" unique_id=1912954491 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.027740441, 0, 1.0599097, 0, 1.0602727, 0, -1.0599097, 0, -0.027740441, 0.56246185, 0, 44.561676)
+[node name="@Node3D@26472" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.0277404, 0, 1.05991, 0, 1.06027, 0, -1.05991, 0, -0.0277404, 0.562462, 0, 44.5617)
 
-[node name="@Node3D@26473" parent="Debris/Instances" unique_id=344768359 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.84745014, 0, -1.2702942, 0, 1.5270295, 0, 1.2702942, 0, 0.84745014, 44.347397, 0, 190.91653)
+[node name="@Node3D@26473" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.84745, 0, -1.27029, 0, 1.52703, 0, 1.27029, 0, 0.84745, 44.3474, 0, 190.917)
 
-[node name="@Node3D@26474" parent="Debris/Instances" unique_id=155028676 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.71930355, 0, 0.8505231, 0, 1.1139063, 0, -0.8505231, 0, 0.71930355, 47.440407, 0, 241.294)
+[node name="@Node3D@26474" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.719304, 0, 0.850523, 0, 1.11391, 0, -0.850523, 0, 0.719304, 47.4404, 0, 241.294)
 
-[node name="@Node3D@26475" parent="Debris/Instances" unique_id=357287271 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.5761926, 0, 1.4028665, 0, 1.5165857, 0, -1.4028665, 0, 0.5761926, -10.774059, 0, -31.189056)
+[node name="@Node3D@26475" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.576193, 0, 1.40287, 0, 1.51659, 0, -1.40287, 0, 0.576193, -10.7741, 0, -31.1891)
 
-[node name="@Node3D@26476" parent="Debris/Instances" unique_id=1012312380 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.21013698, 0, -0.822026, 0, 0.84845996, 0, 0.822026, 0, 0.21013698, -6.863758, 0, -171.72955)
+[node name="@Node3D@26476" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.210137, 0, -0.822026, 0, 0.84846, 0, 0.822026, 0, 0.210137, -6.86376, 0, -171.73)
 
-[node name="@Node3D@26477" parent="Debris/Instances" unique_id=1417389242 instance=ExtResource("3_rock_small")]
-transform = Transform3D(1.0147958, 0, 0.140231, 0, 1.024439, 0, -0.140231, 0, 1.0147958, 57.859352, 0, -193.79578)
+[node name="@Node3D@26477" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(1.0148, 0, 0.140231, 0, 1.02444, 0, -0.140231, 0, 1.0148, 57.8594, 0, -193.796)
 
-[node name="@Node3D@26478" parent="Debris/Instances" unique_id=2059114295 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.81309456, 0, -1.1313664, 0, 1.3932382, 0, 1.1313664, 0, 0.81309456, -21.164585, 0, 257.5885)
+[node name="@Node3D@26478" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.813095, 0, -1.13137, 0, 1.39324, 0, 1.13137, 0, 0.813095, -21.1646, 0, 257.589)
 
-[node name="@Node3D@26479" parent="Debris/Instances" unique_id=649878331 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.91757894, 0, -0.6171998, 0, 1.1058421, 0, 0.6171998, 0, 0.91757894, 18.678741, 0, 28.936462)
+[node name="@Node3D@26479" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.917579, 0, -0.6172, 0, 1.10584, 0, 0.6172, 0, 0.917579, 18.6787, 0, 28.9365)
 
-[node name="@Node3D@26480" parent="Debris/Instances" unique_id=91445302 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.72321373, 0, -0.9506765, 0, 1.1944973, 0, 0.9506765, 0, 0.72321373, -57.83502, 0, -209.06784)
+[node name="@Node3D@26480" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.723214, 0, -0.950677, 0, 1.1945, 0, 0.950677, 0, 0.723214, -57.835, 0, -209.068)
 
-[node name="@Node3D@26481" parent="Debris/Instances" unique_id=1126276778 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.51184654, 0, 1.101967, 0, 1.2150383, 0, -1.101967, 0, 0.51184654, 27.135765, 0, 134.62933)
+[node name="@Node3D@26481" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.511847, 0, 1.10197, 0, 1.21504, 0, -1.10197, 0, 0.511847, 27.1358, 0, 134.629)
 
-[node name="@Node3D@26482" parent="Debris/Instances" unique_id=1885815645 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.7046974, 0, 0.40465546, 0, 0.81261575, 0, -0.40465546, 0, 0.7046974, 32.82566, 0, 178.54196)
+[node name="@Node3D@26482" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.704697, 0, 0.404655, 0, 0.812616, 0, -0.404655, 0, 0.704697, 32.8257, 0, 178.542)
 
-[node name="@Node3D@26483" parent="Debris/Instances" unique_id=276668466 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.0391607, 0, 0.2646086, 0, 1.0723212, 0, -0.2646086, 0, 1.0391607, 50.67295, 0, -76.73639)
+[node name="@Node3D@26483" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.03916, 0, 0.264609, 0, 1.07232, 0, -0.264609, 0, 1.03916, 50.673, 0, -76.7364)
 
-[node name="@Node3D@26484" parent="Debris/Instances" unique_id=568281353 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.8588963, 0, 0.7678834, 0, 1.1521058, 0, -0.7678834, 0, 0.8588963, -1.952671, 0, -42.159256)
+[node name="@Node3D@26484" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.858896, 0, 0.767883, 0, 1.15211, 0, -0.767883, 0, 0.858896, -1.95267, 0, -42.1593)
 
-[node name="@Node3D@26485" parent="Debris/Instances" unique_id=249379893 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-1.3155005, 0, 0.89428085, 0, 1.5906854, 0, -0.89428085, 0, -1.3155005, -35.990498, 0, 219.56775)
+[node name="@Node3D@26485" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-1.3155, 0, 0.894281, 0, 1.59069, 0, -0.894281, 0, -1.3155, -35.9905, 0, 219.568)
 
-[node name="@Node3D@26486" parent="Debris/Instances" unique_id=1185696893 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.5482806, 0, 0.48548135, 0, 0.73232764, 0, -0.48548135, 0, -0.5482806, 49.27247, 0, 11.524628)
+[node name="@Node3D@26486" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.548281, 0, 0.485481, 0, 0.732328, 0, -0.485481, 0, -0.548281, 49.2725, 0, 11.5246)
 
-[node name="@Node3D@26487" parent="Debris/Instances" unique_id=878387029 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.6650266, 0, -0.5111075, 0, 0.83874387, 0, 0.5111075, 0, -0.6650266, 10.020126, 0, -163.12964)
+[node name="@Node3D@26487" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.665027, 0, -0.511108, 0, 0.838744, 0, 0.511108, 0, -0.665027, 10.0201, 0, -163.13)
 
-[node name="@Node3D@26488" parent="Debris/Instances" unique_id=2059123374 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.49516186, 0, -0.43458024, 0, 0.6588211, 0, 0.43458024, 0, -0.49516186, 22.533257, 0, 114.791046)
+[node name="@Node3D@26488" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.495162, 0, -0.43458, 0, 0.658821, 0, 0.43458, 0, -0.495162, 22.5333, 0, 114.791)
 
-[node name="@Node3D@26489" parent="Debris/Instances" unique_id=503800587 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.008310877, 0, 0.669754, 0, 0.6698056, 0, -0.669754, 0, 0.008310877, 18.089172, 0, -87.63823)
+[node name="@Node3D@26489" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.00831088, 0, 0.669754, 0, 0.669806, 0, -0.669754, 0, 0.00831088, 18.0892, 0, -87.6382)
 
-[node name="@Node3D@26490" parent="Debris/Instances" unique_id=13824633 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.2164787, 0, 0.9822351, 0, 1.5635237, 0, -0.9822351, 0, -1.2164787, 56.84546, 0, 59.4599)
+[node name="@Node3D@26490" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.21648, 0, 0.982235, 0, 1.56352, 0, -0.982235, 0, -1.21648, 56.8455, 0, 59.4599)
 
-[node name="@Node3D@26491" parent="Debris/Instances" unique_id=1116595788 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.6099332, 0, 1.2314398, 0, 1.3742135, 0, -1.2314398, 0, -0.6099332, 56.738953, 0, -153.42545)
+[node name="@Node3D@26491" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.609933, 0, 1.23144, 0, 1.37421, 0, -1.23144, 0, -0.609933, 56.739, 0, -153.425)
 
-[node name="@Node3D@26492" parent="Debris/Instances" unique_id=735859892 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.84614736, 0, 0.65565616, 0, 1.070444, 0, -0.65565616, 0, 0.84614736, 34.97837, 0, -64.54556)
+[node name="@Node3D@26492" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.846147, 0, 0.655656, 0, 1.07044, 0, -0.655656, 0, 0.846147, 34.9784, 0, -64.5456)
 
-[node name="@Node3D@26493" parent="Debris/Instances" unique_id=1113338082 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.8466186, 0, 0.4016234, 0, 0.93705094, 0, -0.4016234, 0, 0.8466186, -64.899994, 0, 110.910034)
+[node name="@Node3D@26493" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.846619, 0, 0.401623, 0, 0.937051, 0, -0.401623, 0, 0.846619, -64.9, 0, 110.91)
 
-[node name="@Node3D@26494" parent="Debris/Instances" unique_id=116477575 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.8981943, 0, -0.40981734, 0, 0.9872706, 0, 0.40981734, 0, 0.8981943, -27.36763, 0, 75.73285)
+[node name="@Node3D@26494" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.898194, 0, -0.409817, 0, 0.987271, 0, 0.409817, 0, 0.898194, -27.3676, 0, 75.7328)
 
-[node name="@Node3D@26495" parent="Debris/Instances" unique_id=1722367138 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.050146613, 0, -0.7146072, 0, 0.7163645, 0, 0.7146072, 0, 0.050146613, -40.748077, 0, -93.25935)
+[node name="@Node3D@26495" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.0501466, 0, -0.714607, 0, 0.716365, 0, 0.714607, 0, 0.0501466, -40.7481, 0, -93.2594)
 
-[node name="@Node3D@26496" parent="Debris/Instances" unique_id=696524599 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.7198077, 0, 0.025744136, 0, 0.7202679, 0, -0.025744136, 0, -0.7198077, 15.399414, 0, -226.20804)
+[node name="@Node3D@26496" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.719808, 0, 0.0257441, 0, 0.720268, 0, -0.0257441, 0, -0.719808, 15.3994, 0, -226.208)
 
-[node name="@Node3D@26497" parent="Debris/Instances" unique_id=613097021 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.009751081, 0, 1.370142, 0, 1.3701767, 0, -1.370142, 0, -0.009751081, 12.9526825, 0, -27.58162)
+[node name="@Node3D@26497" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.00975108, 0, 1.37014, 0, 1.37018, 0, -1.37014, 0, -0.00975108, 12.9527, 0, -27.5816)
 
-[node name="@Node3D@26498" parent="Debris/Instances" unique_id=751107344 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.9302331, 0, 0.26840973, 0, 0.96818256, 0, -0.26840973, 0, 0.9302331, 39.824066, 0, 163.00867)
+[node name="@Node3D@26498" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.930233, 0, 0.26841, 0, 0.968183, 0, -0.26841, 0, 0.930233, 39.8241, 0, 163.009)
 
-[node name="@Node3D@26499" parent="Debris/Instances" unique_id=1015442456 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.639805, 0, 0.8011304, 0, 1.0252612, 0, -0.8011304, 0, 0.639805, -7.2593994, 0, 247.68515)
+[node name="@Node3D@26499" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.639805, 0, 0.80113, 0, 1.02526, 0, -0.80113, 0, 0.639805, -7.2594, 0, 247.685)
 
-[node name="@Node3D@26500" parent="Debris/Instances" unique_id=1008810755 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.5497108, 0, 0.39222082, 0, 1.5985745, 0, -0.39222082, 0, -1.5497108, 58.518288, 0, -251.09747)
+[node name="@Node3D@26500" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.54971, 0, 0.392221, 0, 1.59857, 0, -0.392221, 0, -1.54971, 58.5183, 0, -251.097)
 
-[node name="@Node3D@26501" parent="Debris/Instances" unique_id=317050049 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.012679587, 0, 0.7809213, 0, 0.7810242, 0, -0.7809213, 0, -0.012679587, -45.634388, 0, -26.290085)
+[node name="@Node3D@26501" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.0126796, 0, 0.780921, 0, 0.781024, 0, -0.780921, 0, -0.0126796, -45.6344, 0, -26.2901)
 
-[node name="@Node3D@26502" parent="Debris/Instances" unique_id=1203695759 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.5946614, 0, -1.0006323, 0, 1.1639962, 0, 1.0006323, 0, -0.5946614, -2.9711494, 0, 120.13977)
+[node name="@Node3D@26502" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.594661, 0, -1.00063, 0, 1.164, 0, 1.00063, 0, -0.594661, -2.97115, 0, 120.14)
 
-[node name="@Node3D@26503" parent="Debris/Instances" unique_id=1161523027 instance=ExtResource("3_rock_small")]
-transform = Transform3D(1.158525, 0, -0.27425355, 0, 1.1905441, 0, 0.27425355, 0, 1.158525, -31.904236, 0, -171.49603)
+[node name="@Node3D@26503" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(1.15852, 0, -0.274254, 0, 1.19054, 0, 0.274254, 0, 1.15852, -31.9042, 0, -171.496)
 
-[node name="@Node3D@26504" parent="Debris/Instances" unique_id=54591384 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.1132959, 0, 0.55890155, 0, 1.2457122, 0, -0.55890155, 0, -1.1132959, 63.49559, 0, -24.362213)
+[node name="@Node3D@26504" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.1133, 0, 0.558902, 0, 1.24571, 0, -0.558902, 0, -1.1133, 63.4956, 0, -24.3622)
 
-[node name="@Node3D@26505" parent="Debris/Instances" unique_id=519427503 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.7046545, 0, 0.9178346, 0, 1.1571337, 0, -0.9178346, 0, -0.7046545, -33.70716, 0, -180.63239)
+[node name="@Node3D@26505" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.704655, 0, 0.917835, 0, 1.15713, 0, -0.917835, 0, -0.704655, -33.7072, 0, -180.632)
 
-[node name="@Node3D@26506" parent="Debris/Instances" unique_id=106463047 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.12937836, 0, 1.3994437, 0, 1.4054115, 0, -1.3994437, 0, -0.12937836, -19.248535, 0, 141.25934)
+[node name="@Node3D@26506" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.129378, 0, 1.39944, 0, 1.40541, 0, -1.39944, 0, -0.129378, -19.2485, 0, 141.259)
 
-[node name="@Node3D@26507" parent="Debris/Instances" unique_id=1286650692 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.8959248, 0, -1.018628, 0, 1.3565707, 0, 1.018628, 0, -0.8959248, -58.40649, 0, 178.03323)
+[node name="@Node3D@26507" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.895925, 0, -1.01863, 0, 1.35657, 0, 1.01863, 0, -0.895925, -58.4065, 0, 178.033)
 
-[node name="@Node3D@26508" parent="Debris/Instances" unique_id=926473190 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.67720115, 0, -1.0246407, 0, 1.2282059, 0, 1.0246407, 0, 0.67720115, 28.091942, 0, 10.062683)
+[node name="@Node3D@26508" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.677201, 0, -1.02464, 0, 1.22821, 0, 1.02464, 0, 0.677201, 28.0919, 0, 10.0627)
 
-[node name="@Node3D@26509" parent="Debris/Instances" unique_id=649589250 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.17390482, 0, 0.81129855, 0, 0.82972777, 0, -0.81129855, 0, -0.17390482, -52.78911, 0, -102.86195)
+[node name="@Node3D@26509" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.173905, 0, 0.811299, 0, 0.829728, 0, -0.811299, 0, -0.173905, -52.7891, 0, -102.862)
 
-[node name="@Node3D@26510" parent="Debris/Instances" unique_id=1623753179 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.22825946, 0, -1.0186248, 0, 1.0438864, 0, 1.0186248, 0, 0.22825946, 62.32242, 0, -80.0681)
+[node name="@Node3D@26510" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.228259, 0, -1.01862, 0, 1.04389, 0, 1.01862, 0, 0.228259, 62.3224, 0, -80.0681)
 
-[node name="@Node3D@26511" parent="Debris/Instances" unique_id=1272888565 instance=ExtResource("3_rock_small")]
-transform = Transform3D(1.0177218, 0, 0.5896921, 0, 1.1762204, 0, -0.5896921, 0, 1.0177218, 50.497017, 0, 79.87424)
+[node name="@Node3D@26511" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(1.01772, 0, 0.589692, 0, 1.17622, 0, -0.589692, 0, 1.01772, 50.497, 0, 79.8742)
 
-[node name="@Node3D@26512" parent="Debris/Instances" unique_id=2075568581 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.8656152, 0, 0.3053252, 0, 0.9178852, 0, -0.3053252, 0, 0.8656152, -41.210075, 0, 17.631287)
+[node name="@Node3D@26512" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.865615, 0, 0.305325, 0, 0.917885, 0, -0.305325, 0, 0.865615, -41.2101, 0, 17.6313)
 
-[node name="@Node3D@26513" parent="Debris/Instances" unique_id=1240587402 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.5668642, 0, -0.73266894, 0, 0.9263578, 0, 0.73266894, 0, 0.5668642, -37.26863, 0, 121.30853)
+[node name="@Node3D@26513" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.566864, 0, -0.732669, 0, 0.926358, 0, 0.732669, 0, 0.566864, -37.2686, 0, 121.309)
 
-[node name="@Node3D@26514" parent="Debris/Instances" unique_id=1011164149 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.67441326, 0, -0.9277073, 0, 1.1469412, 0, 0.9277073, 0, -0.67441326, -33.999756, 0, 217.19217)
+[node name="@Node3D@26514" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.674413, 0, -0.927707, 0, 1.14694, 0, 0.927707, 0, -0.674413, -33.9998, 0, 217.192)
 
-[node name="@Node3D@26515" parent="Debris/Instances" unique_id=1938335056 instance=ExtResource("3_rock_small")]
-transform = Transform3D(1.5790397, 0, -0.25331935, 0, 1.5992302, 0, 0.25331935, 0, 1.5790397, 34.54425, 0, 153.11993)
+[node name="@Node3D@26515" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(1.57904, 0, -0.253319, 0, 1.59923, 0, 0.253319, 0, 1.57904, 34.5443, 0, 153.12)
 
-[node name="@Node3D@26516" parent="Debris/Instances" unique_id=814642261 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.1694475, 0, 0.16234069, 0, 1.1806617, 0, -0.16234069, 0, -1.1694475, -51.130222, 0, -234.14911)
+[node name="@Node3D@26516" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.16945, 0, 0.162341, 0, 1.18066, 0, -0.162341, 0, -1.16945, -51.1302, 0, -234.149)
 
-[node name="@Node3D@26517" parent="Debris/Instances" unique_id=1867659285 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.9559775, 0, -0.53995115, 0, 1.0979254, 0, 0.53995115, 0, -0.9559775, 46.859238, 0, 21.63742)
+[node name="@Node3D@26517" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.955977, 0, -0.539951, 0, 1.09793, 0, 0.539951, 0, -0.955977, 46.8592, 0, 21.6374)
 
-[node name="@Node3D@26518" parent="Debris/Instances" unique_id=641215452 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-9.958733e-05, 0, 1.2171322, 0, 1.2171322, 0, -1.2171322, 0, -9.958733e-05, -62.547874, 0, -205.00507)
+[node name="@Node3D@26518" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-9.95873e-05, 0, 1.21713, 0, 1.21713, 0, -1.21713, 0, -9.95873e-05, -62.5479, 0, -205.005)
 
-[node name="@Node3D@26519" parent="Debris/Instances" unique_id=606560468 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.8565566, 0, -0.64089537, 0, 1.0697832, 0, 0.64089537, 0, 0.8565566, -17.8835, 0, -15.348022)
+[node name="@Node3D@26519" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.856557, 0, -0.640895, 0, 1.06978, 0, 0.640895, 0, 0.856557, -17.8835, 0, -15.348)
 
-[node name="@Node3D@26520" parent="Debris/Instances" unique_id=582183460 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.71450734, 0, 0.2048802, 0, 0.74330115, 0, -0.2048802, 0, -0.71450734, 32.000305, 0, -140.91237)
+[node name="@Node3D@26520" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.714507, 0, 0.20488, 0, 0.743301, 0, -0.20488, 0, -0.714507, 32.0003, 0, -140.912)
 
-[node name="@Node3D@26521" parent="Debris/Instances" unique_id=1216958436 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.12429691, 0, -1.1049597, 0, 1.1119288, 0, 1.1049597, 0, 0.12429691, 18.603416, 0, -30.722641)
+[node name="@Node3D@26521" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.124297, 0, -1.10496, 0, 1.11193, 0, 1.10496, 0, 0.124297, 18.6034, 0, -30.7226)
 
-[node name="@Node3D@26522" parent="Debris/Instances" unique_id=128194479 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.55051994, 0, 0.84859425, 0, 1.0115258, 0, -0.84859425, 0, -0.55051994, 14.161392, 0, -189.29248)
+[node name="@Node3D@26522" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.55052, 0, 0.848594, 0, 1.01153, 0, -0.848594, 0, -0.55052, 14.1614, 0, -189.292)
 
-[node name="@Node3D@26523" parent="Debris/Instances" unique_id=183703085 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.5790914, 0, 0.24101567, 0, 1.5973785, 0, -0.24101567, 0, 1.5790914, -35.979637, 0, 121.22705)
+[node name="@Node3D@26523" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.57909, 0, 0.241016, 0, 1.59738, 0, -0.241016, 0, 1.57909, -35.9796, 0, 121.227)
 
-[node name="@Node3D@26524" parent="Debris/Instances" unique_id=403663803 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.59635174, 0, -0.29692578, 0, 0.6661834, 0, 0.29692578, 0, 0.59635174, -46.790737, 0, 2.3003845)
+[node name="@Node3D@26524" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.596352, 0, -0.296926, 0, 0.666183, 0, 0.296926, 0, 0.596352, -46.7907, 0, 2.30038)
 
-[node name="@Node3D@26525" parent="Debris/Instances" unique_id=1779939509 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-1.1185955, 0, -0.24555272, 0, 1.1452302, 0, 0.24555272, 0, -1.1185955, 47.03855, 0, 249.01303)
+[node name="@Node3D@26525" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-1.1186, 0, -0.245553, 0, 1.14523, 0, 0.245553, 0, -1.1186, 47.0386, 0, 249.013)
 
-[node name="@Node3D@26526" parent="Debris/Instances" unique_id=561326394 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-1.1573315, 0, -0.2753103, 0, 1.1896267, 0, 0.2753103, 0, -1.1573315, 60.27739, 0, -247.27164)
+[node name="@Node3D@26526" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-1.15733, 0, -0.27531, 0, 1.18963, 0, 0.27531, 0, -1.15733, 60.2774, 0, -247.272)
 
-[node name="@Node3D@26527" parent="Debris/Instances" unique_id=1299165176 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.20223396, 0, 1.0865571, 0, 1.1052172, 0, -1.0865571, 0, 0.20223396, -24.62202, 0, 200.55795)
+[node name="@Node3D@26527" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.202234, 0, 1.08656, 0, 1.10522, 0, -1.08656, 0, 0.202234, -24.622, 0, 200.558)
 
-[node name="@Node3D@26528" parent="Debris/Instances" unique_id=302991233 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.3228053, 0, -0.9586295, 0, 1.0115205, 0, 0.9586295, 0, 0.3228053, 26.787315, 0, -214.77258)
+[node name="@Node3D@26528" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.322805, 0, -0.958629, 0, 1.01152, 0, 0.958629, 0, 0.322805, 26.7873, 0, -214.773)
 
-[node name="@Node3D@26529" parent="Debris/Instances" unique_id=1631769962 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.62886214, 0, -0.7019344, 0, 0.94243276, 0, 0.7019344, 0, 0.62886214, 48.591705, 0, -102.97604)
+[node name="@Node3D@26529" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.628862, 0, -0.701934, 0, 0.942433, 0, 0.701934, 0, 0.628862, 48.5917, 0, -102.976)
 
-[node name="@Node3D@26530" parent="Debris/Instances" unique_id=989763691 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.66965365, 0, 0.7691833, 0, 1.0198426, 0, -0.7691833, 0, -0.66965365, -47.96215, 0, 166.06702)
+[node name="@Node3D@26530" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.669654, 0, 0.769183, 0, 1.01984, 0, -0.769183, 0, -0.669654, -47.9622, 0, 166.067)
 
-[node name="@Node3D@26531" parent="Debris/Instances" unique_id=1784791696 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.22266763, 0, 0.98541254, 0, 1.0102568, 0, -0.98541254, 0, -0.22266763, -39.866478, 0, -141.57275)
+[node name="@Node3D@26531" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.222668, 0, 0.985413, 0, 1.01026, 0, -0.985413, 0, -0.222668, -39.8665, 0, -141.573)
 
-[node name="@Node3D@26532" parent="Debris/Instances" unique_id=1533604198 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.72015566, 0, 0.6328299, 0, 0.9586959, 0, -0.6328299, 0, 0.72015566, 54.320404, 0, -259.5791)
+[node name="@Node3D@26532" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.720156, 0, 0.63283, 0, 0.958696, 0, -0.63283, 0, 0.720156, 54.3204, 0, -259.579)
 
-[node name="@Node3D@26533" parent="Debris/Instances" unique_id=190501802 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.6007195, 0, 1.2393857, 0, 1.3772948, 0, -1.2393857, 0, -0.6007195, -12.457054, 0, -182.73944)
+[node name="@Node3D@26533" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.60072, 0, 1.23939, 0, 1.37729, 0, -1.23939, 0, -0.60072, -12.4571, 0, -182.739)
 
-[node name="@Node3D@26534" parent="Debris/Instances" unique_id=149123989 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.020517657, 0, 1.1558294, 0, 1.1560116, 0, -1.1558294, 0, -0.020517657, -18.60225, 0, -229.29094)
+[node name="@Node3D@26534" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.0205177, 0, 1.15583, 0, 1.15601, 0, -1.15583, 0, -0.0205177, -18.6022, 0, -229.291)
 
-[node name="@Node3D@26535" parent="Debris/Instances" unique_id=1595377755 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.8987236, 0, 0.08460658, 0, 0.90269727, 0, -0.08460658, 0, 0.8987236, 13.27198, 0, 27.223541)
+[node name="@Node3D@26535" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.898724, 0, 0.0846066, 0, 0.902697, 0, -0.0846066, 0, 0.898724, 13.272, 0, 27.2235)
 
-[node name="@Node3D@26536" parent="Debris/Instances" unique_id=603481961 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.83661234, 0, 0.5528024, 0, 1.0027516, 0, -0.5528024, 0, -0.83661234, 44.664207, 0, -159.29572)
+[node name="@Node3D@26536" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.836612, 0, 0.552802, 0, 1.00275, 0, -0.552802, 0, -0.836612, 44.6642, 0, -159.296)
 
-[node name="@Node3D@26537" parent="Debris/Instances" unique_id=1618648933 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(1.3005356, 0, 0.83107114, 0, 1.5433962, 0, -0.83107114, 0, 1.3005356, 59.444183, 0, 239.71133)
+[node name="@Node3D@26537" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(1.30054, 0, 0.831071, 0, 1.5434, 0, -0.831071, 0, 1.30054, 59.4442, 0, 239.711)
 
-[node name="@Node3D@26538" parent="Debris/Instances" unique_id=1710654550 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.34108618, 0, 1.465395, 0, 1.5045671, 0, -1.465395, 0, 0.34108618, -0.026313782, 0, -70.863525)
+[node name="@Node3D@26538" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.341086, 0, 1.46539, 0, 1.50457, 0, -1.46539, 0, 0.341086, -0.0263138, 0, -70.8635)
 
-[node name="@Node3D@26539" parent="Debris/Instances" unique_id=1326861801 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.9192066, 0, -0.06933155, 0, 0.9218176, 0, 0.06933155, 0, 0.9192066, 24.96106, 0, -21.780838)
+[node name="@Node3D@26539" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.919207, 0, -0.0693315, 0, 0.921818, 0, 0.0693315, 0, 0.919207, 24.9611, 0, -21.7808)
 
-[node name="@Node3D@26540" parent="Debris/Instances" unique_id=953432822 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.2180716, 0, 0.3759492, 0, 1.2747691, 0, -0.3759492, 0, -1.2180716, 49.59188, 0, -61.840637)
+[node name="@Node3D@26540" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.21807, 0, 0.375949, 0, 1.27477, 0, -0.375949, 0, -1.21807, 49.5919, 0, -61.8406)
 
-[node name="@Node3D@26541" parent="Debris/Instances" unique_id=1308549777 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.06408825, 0, -0.88327485, 0, 0.8855969, 0, 0.88327485, 0, -0.06408825, 52.983536, 0, 122.233765)
+[node name="@Node3D@26541" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.0640882, 0, -0.883275, 0, 0.885597, 0, 0.883275, 0, -0.0640882, 52.9835, 0, 122.234)
 
-[node name="@Node3D@26542" parent="Debris/Instances" unique_id=1160283969 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.9653637, 0, 0.26871872, 0, 1.0020663, 0, -0.26871872, 0, -0.9653637, -12.544807, 0, 209.0028)
+[node name="@Node3D@26542" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.965364, 0, 0.268719, 0, 1.00207, 0, -0.268719, 0, -0.965364, -12.5448, 0, 209.003)
 
-[node name="@Node3D@26543" parent="Debris/Instances" unique_id=1735167018 instance=ExtResource("3_rock_small")]
-transform = Transform3D(0.80738986, 0, -0.359181, 0, 0.88367945, 0, 0.359181, 0, 0.80738986, -56.052498, 0, 51.15555)
+[node name="@Node3D@26543" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(0.80739, 0, -0.359181, 0, 0.883679, 0, 0.359181, 0, 0.80739, -56.0525, 0, 51.1555)
 
-[node name="@Node3D@26544" parent="Debris/Instances" unique_id=489528153 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.08161998, 0, 0.7512849, 0, 0.75570554, 0, -0.7512849, 0, -0.08161998, -19.283157, 0, -247.28561)
+[node name="@Node3D@26544" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.08162, 0, 0.751285, 0, 0.755706, 0, -0.751285, 0, -0.08162, -19.2832, 0, -247.286)
 
-[node name="@Node3D@26545" parent="Debris/Instances" unique_id=1500832307 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(0.11973637, 0, 0.90774006, 0, 0.915603, 0, -0.90774006, 0, 0.11973637, -17.530281, 0, -20.198807)
+[node name="@Node3D@26545" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(0.119736, 0, 0.90774, 0, 0.915603, 0, -0.90774, 0, 0.119736, -17.5303, 0, -20.1988)
 
-[node name="@Node3D@26546" parent="Debris/Instances" unique_id=34910441 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.59542644, 0, -0.8729669, 0, 1.0566947, 0, 0.8729669, 0, -0.59542644, -14.589653, 0, 212.05728)
+[node name="@Node3D@26546" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.595426, 0, -0.872967, 0, 1.05669, 0, 0.872967, 0, -0.595426, -14.5897, 0, 212.057)
 
-[node name="@Node3D@26547" parent="Debris/Instances" unique_id=637886192 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-0.73803455, 0, -0.24281116, 0, 0.7769506, 0, 0.24281116, 0, -0.73803455, -2.107998, 0, -186.49802)
+[node name="@Node3D@26547" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-0.738035, 0, -0.242811, 0, 0.776951, 0, 0.242811, 0, -0.738035, -2.108, 0, -186.498)
 
-[node name="@Node3D@26548" parent="Debris/Instances" unique_id=1217542279 instance=ExtResource("4_rock_tall")]
-transform = Transform3D(-1.2648253, 0, -0.011144771, 0, 1.2648745, 0, 0.011144771, 0, -1.2648253, -23.266815, 0, 142.77344)
+[node name="@Node3D@26548" parent="Debris/Instances" instance=ExtResource("4_rock_tall")]
+transform = Transform3D(-1.26483, 0, -0.0111448, 0, 1.26487, 0, 0.0111448, 0, -1.26483, -23.2668, 0, 142.773)
 
-[node name="@Node3D@26549" parent="Debris/Instances" unique_id=1764282923 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.0018692297, 0, -0.830876, 0, 0.8308781, 0, 0.830876, 0, -0.0018692297, 14.956398, 0, -209.92007)
+[node name="@Node3D@26549" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.00186923, 0, -0.830876, 0, 0.830878, 0, 0.830876, 0, -0.00186923, 14.9564, 0, -209.92)
 
-[node name="@Node3D@26550" parent="Debris/Instances" unique_id=663244841 instance=ExtResource("3_rock_small")]
-transform = Transform3D(-0.82906455, 0, -0.2561466, 0, 0.86773217, 0, 0.2561466, 0, -0.82906455, -10.188507, 0, 66.38107)
+[node name="@Node3D@26550" parent="Debris/Instances" instance=ExtResource("3_rock_small")]
+transform = Transform3D(-0.829065, 0, -0.256147, 0, 0.867732, 0, 0.256147, 0, -0.829065, -10.1885, 0, 66.3811)
 
-[node name="Markers" type="Node3D" parent="." unique_id=312447277]
+[node name="Markers" type="Node3D" parent="."]
 
-[node name="SpawnSub" type="Marker3D" parent="Markers" unique_id=1410580003]
+[node name="SpawnSub" type="Marker3D" parent="Markers"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 250)
 
-[node name="Mesh" type="MeshInstance3D" parent="Markers/SpawnSub" unique_id=1480609878]
+[node name="Mesh" type="MeshInstance3D" parent="Markers/SpawnSub"]
 material_override = SubResource("Mat_g")
 mesh = SubResource("Sphere_marker")
 
-[node name="Label" type="Label3D" parent="Markers/SpawnSub" unique_id=1687800861]
+[node name="Label" type="Label3D" parent="Markers/SpawnSub"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 pixel_size = 0.04
 billboard = 1
@@ -1084,15 +1084,15 @@ text = "SpawnSub"
 font_size = 48
 outline_size = 8
 
-[node name="PhotoS1" type="Marker3D" parent="Markers" unique_id=1502562741]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3, 205)
+[node name="PhotoS1" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 3, 204)
 visible = false
 
-[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS1" unique_id=1750545099]
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS1"]
 material_override = SubResource("Mat_g")
 mesh = SubResource("Sphere_marker")
 
-[node name="Label" type="Label3D" parent="Markers/PhotoS1" unique_id=816379611]
+[node name="Label" type="Label3D" parent="Markers/PhotoS1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 pixel_size = 0.04
 billboard = 1
@@ -1101,15 +1101,15 @@ text = "PhotoS1"
 font_size = 48
 outline_size = 8
 
-[node name="PhotoS2" type="Marker3D" parent="Markers" unique_id=1208783318]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 3, 135)
+[node name="PhotoS2" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 3, 134)
 visible = false
 
-[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS2" unique_id=880170708]
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS2"]
 material_override = SubResource("Mat_g")
 mesh = SubResource("Sphere_marker")
 
-[node name="Label" type="Label3D" parent="Markers/PhotoS2" unique_id=1607481115]
+[node name="Label" type="Label3D" parent="Markers/PhotoS2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 pixel_size = 0.04
 billboard = 1
@@ -1118,14 +1118,14 @@ text = "PhotoS2"
 font_size = 48
 outline_size = 8
 
-[node name="WaypointA" type="Marker3D" parent="Markers" unique_id=1216612178]
+[node name="WaypointA" type="Marker3D" parent="Markers"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 100)
 
-[node name="Mesh" type="MeshInstance3D" parent="Markers/WaypointA" unique_id=1890419410]
+[node name="Mesh" type="MeshInstance3D" parent="Markers/WaypointA"]
 material_override = SubResource("Mat_y")
 mesh = SubResource("Sphere_marker")
 
-[node name="Label" type="Label3D" parent="Markers/WaypointA" unique_id=800128172]
+[node name="Label" type="Label3D" parent="Markers/WaypointA"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 pixel_size = 0.04
 billboard = 1
@@ -1134,15 +1134,15 @@ text = "WaypointA"
 font_size = 48
 outline_size = 8
 
-[node name="PhotoS3" type="Marker3D" parent="Markers" unique_id=1063156602]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 3, 45)
+[node name="PhotoS3" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29, 3, 45)
 visible = false
 
-[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS3" unique_id=1989741254]
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS3"]
 material_override = SubResource("Mat_g")
 mesh = SubResource("Sphere_marker")
 
-[node name="Label" type="Label3D" parent="Markers/PhotoS3" unique_id=1091464523]
+[node name="Label" type="Label3D" parent="Markers/PhotoS3"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 pixel_size = 0.04
 billboard = 1
@@ -1151,15 +1151,15 @@ text = "PhotoS3"
 font_size = 48
 outline_size = 8
 
-[node name="PhotoS4" type="Marker3D" parent="Markers" unique_id=891036035]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 3, -20)
+[node name="PhotoS4" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 3, -21)
 visible = false
 
-[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS4" unique_id=467877248]
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS4"]
 material_override = SubResource("Mat_g")
 mesh = SubResource("Sphere_marker")
 
-[node name="Label" type="Label3D" parent="Markers/PhotoS4" unique_id=1359967997]
+[node name="Label" type="Label3D" parent="Markers/PhotoS4"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 pixel_size = 0.04
 billboard = 1
@@ -1168,14 +1168,14 @@ text = "PhotoS4"
 font_size = 48
 outline_size = 8
 
-[node name="WaypointB" type="Marker3D" parent="Markers" unique_id=913155247]
+[node name="WaypointB" type="Marker3D" parent="Markers"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -62)
 
-[node name="Mesh" type="MeshInstance3D" parent="Markers/WaypointB" unique_id=1519871499]
+[node name="Mesh" type="MeshInstance3D" parent="Markers/WaypointB"]
 material_override = SubResource("Mat_y")
 mesh = SubResource("Sphere_marker")
 
-[node name="Label" type="Label3D" parent="Markers/WaypointB" unique_id=618127849]
+[node name="Label" type="Label3D" parent="Markers/WaypointB"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 pixel_size = 0.04
 billboard = 1
@@ -1184,15 +1184,15 @@ text = "WaypointB"
 font_size = 48
 outline_size = 8
 
-[node name="PhotoS5" type="Marker3D" parent="Markers" unique_id=1495870366]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 3, -130)
+[node name="PhotoS5" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 3, -132)
 visible = false
 
-[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS5" unique_id=2052803874]
+[node name="Mesh" type="MeshInstance3D" parent="Markers/PhotoS5"]
 material_override = SubResource("Mat_g")
 mesh = SubResource("Sphere_marker")
 
-[node name="Label" type="Label3D" parent="Markers/PhotoS5" unique_id=454687055]
+[node name="Label" type="Label3D" parent="Markers/PhotoS5"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 pixel_size = 0.04
 billboard = 1
@@ -1201,15 +1201,19 @@ text = "PhotoS5"
 font_size = 48
 outline_size = 8
 
-[node name="MonsterSpot" type="Marker3D" parent="Markers" unique_id=54452494]
+[node name="PhotoS6" type="Marker3D" parent="Markers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -204)
+visible = false
+
+[node name="MonsterSpot" type="Marker3D" parent="Markers"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -230)
 visible = false
 
-[node name="Mesh" type="MeshInstance3D" parent="Markers/MonsterSpot" unique_id=1860818550]
+[node name="Mesh" type="MeshInstance3D" parent="Markers/MonsterSpot"]
 material_override = SubResource("Mat_r")
 mesh = SubResource("Sphere_marker")
 
-[node name="Label" type="Label3D" parent="Markers/MonsterSpot" unique_id=1364161713]
+[node name="Label" type="Label3D" parent="Markers/MonsterSpot"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 0)
 pixel_size = 0.04
 billboard = 1

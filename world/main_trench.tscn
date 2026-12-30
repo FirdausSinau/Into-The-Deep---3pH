@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://fpdk5x4kioc8"]
+[gd_scene load_steps=15 format=3 uid="uid://fpdk5x4kioc8"]
 
 [ext_resource type="PackedScene" uid="uid://yjpbegxyjq8f" path="res://world/seabed.tscn" id="1_seabed"]
 [ext_resource type="PackedScene" uid="uid://bed0kdplo633e" path="res://world/trench.tscn" id="2_trench"]
@@ -14,9 +14,9 @@
 
 [sub_resource type="Environment" id="Environment_deep"]
 background_mode = 1
-background_color = Color(0.007843138, 0, 0.047058824, 1)
+background_color = Color(0.00784314, 0, 0.0470588, 1)
 ambient_light_source = 2
-ambient_light_color = Color(0.05046226, 0.10956358, 0.18553105, 1)
+ambient_light_color = Color(0.0504623, 0.109564, 0.185531, 1)
 ambient_light_energy = 0.5
 tonemap_mode = 3
 tonemap_white = 6.0
@@ -33,78 +33,79 @@ volumetric_fog_albedo = Color(0.08, 0.2, 0.3, 1)
 volumetric_fog_length = 80.0
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_samping"]
-size = Vector3(1, 40, 537.9894)
+size = Vector3(1, 40, 537.989)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_utara_selatan"]
 size = Vector3(140, 40, 1)
 
-[node name="Main" type="Node3D" unique_id=515503647]
+[node name="Main" type="Node3D"]
 
-[node name="Seabed" parent="." unique_id=1953568053 instance=ExtResource("1_seabed")]
+[node name="Seabed" parent="." instance=ExtResource("1_seabed")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.00795537)
 
-[node name="Trench" parent="." unique_id=335353316 instance=ExtResource("2_trench")]
+[node name="Trench" parent="." instance=ExtResource("2_trench")]
 
-[node name="Monster" type="Node3D" parent="Trench" unique_id=514660021]
+[node name="Monster" type="Node3D" parent="Trench"]
 
-[node name="monster" parent="Trench/Monster" unique_id=1926748878 instance=ExtResource("3_vh7cq")]
+[node name="monster" parent="Trench/Monster" instance=ExtResource("3_vh7cq")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 5, -230)
 
-[node name="Spesimen" type="Node3D" parent="Trench" unique_id=1018643205]
+[node name="Spesimen" type="Node3D" parent="Trench"]
 
-[node name="spesimen_4" parent="Trench/Spesimen" unique_id=718255694 instance=ExtResource("4_jklqd")]
+[node name="spesimen_4" parent="Trench/Spesimen" instance=ExtResource("4_jklqd")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -22, 3, -36)
 
-[node name="spesimen_1" parent="Trench/Spesimen" unique_id=1418466860 instance=ExtResource("4_ifh8l")]
-transform = Transform3D(0.5795555, 0, 0.15529144, 0, 0.6, 0, -0.15529144, 0, 0.5795555, -15, 5, 190)
+[node name="spesimen_1" parent="Trench/Spesimen" instance=ExtResource("4_ifh8l")]
+transform = Transform3D(0.579556, 0, 0.155291, 0, 0.6, 0, -0.155291, 0, 0.579556, -15, 5, 190)
 
-[node name="spesimen_2" parent="Trench/Spesimen" unique_id=268319069 instance=ExtResource("5_ign60")]
-transform = Transform3D(0.4698463, 0, -0.17101006, 0, 0.5, 0, 0.17101006, 0, 0.4698463, 20, 6, 120)
+[node name="spesimen_2" parent="Trench/Spesimen" instance=ExtResource("5_ign60")]
+transform = Transform3D(0.469846, 0, -0.17101, 0, 0.5, 0, 0.17101, 0, 0.469846, 20, 6, 120)
 
-[node name="spesimen_3" parent="Trench/Spesimen" unique_id=113513785 instance=ExtResource("7_qcrt1")]
-transform = Transform3D(0.67614806, 0, -0.18117332, 0, 0.7, 0, 0.18117332, 0, 0.67614806, 25, 5, 30)
+[node name="spesimen_3" parent="Trench/Spesimen" instance=ExtResource("7_qcrt1")]
+transform = Transform3D(0.676148, 0, -0.181173, 0, 0.7, 0, 0.181173, 0, 0.676148, 25, 5, 30)
 
-[node name="spesimen_5" parent="Trench/Spesimen" unique_id=1582023770 instance=ExtResource("8_kjlsf")]
-transform = Transform3D(0.5638156, 0, 0.20521209, 0, 0.6, 0, -0.20521209, 0, 0.5638156, 22, 5, -146)
+[node name="spesimen_5" parent="Trench/Spesimen" instance=ExtResource("8_kjlsf")]
+transform = Transform3D(0.563816, 0, 0.205212, 0, 0.6, 0, -0.205212, 0, 0.563816, 22, 5, -146)
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1992938883]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_deep")
 
-[node name="BatasDunia" type="Node3D" parent="." unique_id=80361310]
+[node name="BatasDunia" type="Node3D" parent="."]
 
-[node name="Barat" type="StaticBody3D" parent="BatasDunia" unique_id=1162404398]
+[node name="Barat" type="StaticBody3D" parent="BatasDunia"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -68, 20, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Barat" unique_id=1445123533]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Barat"]
 shape = SubResource("BoxShape3D_samping")
 
-[node name="Timur" type="StaticBody3D" parent="BatasDunia" unique_id=274677495]
+[node name="Timur" type="StaticBody3D" parent="BatasDunia"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 20, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Timur" unique_id=936768121]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Timur"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.00531)
 shape = SubResource("BoxShape3D_samping")
 
-[node name="Selatan" type="StaticBody3D" parent="BatasDunia" unique_id=1969206381]
+[node name="Selatan" type="StaticBody3D" parent="BatasDunia"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 20, 268)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Selatan" unique_id=2076479421]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Selatan"]
 shape = SubResource("BoxShape3D_utara_selatan")
 
-[node name="Utara" type="StaticBody3D" parent="BatasDunia" unique_id=1134490147]
+[node name="Utara" type="StaticBody3D" parent="BatasDunia"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 20, -268)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Utara" unique_id=497208993]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BatasDunia/Utara"]
 shape = SubResource("BoxShape3D_utara_selatan")
 
-[node name="Player" parent="." unique_id=2076011398 instance=ExtResource("3_player")]
+[node name="Player" parent="." instance=ExtResource("3_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 250)
 HudPath = NodePath("../HUD")
 
-[node name="AmbientWind" type="AudioStreamPlayer" parent="." unique_id=1035341824]
+[node name="AmbientWind" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("4_wind")
 volume_db = -12.0
 pitch_scale = 0.35
 autoplay = true
 bus = &"Ambient"
 
-[node name="HUD" parent="." unique_id=1549268053 instance=ExtResource("5_hud")]
+[node name="HUD" parent="." instance=ExtResource("5_hud")]
