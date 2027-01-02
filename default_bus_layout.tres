@@ -1,4 +1,12 @@
-[gd_resource type="AudioBusLayout" format=3]
+[gd_resource type="AudioBusLayout" format=3 uid="uid://dbj10qc11ltow"]
+
+[sub_resource type="AudioEffectLowPassFilter" id="AudioEffectLowPassFilter_amb"]
+resource_name = "LowPassFilter"
+cutoff_hz = 5500.0
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_mon"]
+resource_name = "Reverb"
+wet = 0.3
 
 [resource]
 bus/1/name = &"Ambient"
@@ -7,6 +15,8 @@ bus/1/mute = false
 bus/1/bypass_fx = false
 bus/1/volume_db = -4.0
 bus/1/send = &"Master"
+bus/1/effect/0/effect = SubResource("AudioEffectLowPassFilter_amb")
+bus/1/effect/0/enabled = true
 bus/2/name = &"SFX"
 bus/2/solo = false
 bus/2/mute = false
@@ -19,3 +29,11 @@ bus/3/mute = false
 bus/3/bypass_fx = false
 bus/3/volume_db = -6.0
 bus/3/send = &"Master"
+bus/4/name = &"Monster"
+bus/4/solo = false
+bus/4/mute = false
+bus/4/bypass_fx = false
+bus/4/volume_db = 0.0
+bus/4/send = &"Master"
+bus/4/effect/0/effect = SubResource("AudioEffectReverb_mon")
+bus/4/effect/0/enabled = true

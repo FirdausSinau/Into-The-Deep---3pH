@@ -1,12 +1,13 @@
-[gd_scene load_steps=11 format=3 uid="uid://hiwppq3fiusd"]
+[gd_scene format=3 uid="uid://hiwppq3fiusd"]
 
 [ext_resource type="PackedScene" uid="uid://m8jong0xcdml" path="res://sub/CabinShell.tscn" id="1_cabin"]
-[ext_resource type="Script" path="res://sub/SeatCamera.cs" id="2_seat"]
-[ext_resource type="Script" path="res://dive/TombolKabin.cs" id="3_tombol"]
-[ext_resource type="Script" path="res://dive/LayarKabin.cs" id="4_layar"]
+[ext_resource type="Script" uid="uid://c6ma5b72hbi6e" path="res://sub/SeatCamera.cs" id="2_seat"]
+[ext_resource type="Script" uid="uid://c8tsyqnlmeejs" path="res://dive/TombolKabin.cs" id="3_tombol"]
+[ext_resource type="Script" uid="uid://cnku7vomjsuas" path="res://dive/LayarKabin.cs" id="4_layar"]
 [ext_resource type="PackedScene" uid="uid://d0cv6i6ryjcw5" path="res://dive/DiveMission.tscn" id="5_dunia"]
-[ext_resource type="Script" path="res://dive/PetaKabin.cs" id="6_peta"]
-[ext_resource type="Script" path="res://dive/KabinInteraksi.cs" id="7_interaksi"]
+[ext_resource type="Script" uid="uid://bq4ouv8yuo480" path="res://dive/PetaKabin.cs" id="6_peta"]
+[ext_resource type="Script" uid="uid://dsorqsbtyqkcm" path="res://dive/KabinInteraksi.cs" id="7_interaksi"]
+[ext_resource type="PackedScene" path="res://audio/kapal/audio_kapal.tscn" id="8_oe8xh"]
 
 [sub_resource type="BoxShape3D" id="Box_tombol_kamera"]
 size = Vector3(0.3, 0.14, 0.52)
@@ -23,64 +24,63 @@ ambient_light_energy = 0.32
 tonemap_mode = 2
 tonemap_exposure = 0.9
 glow_enabled = true
-glow_intensity = 0.3
 glow_bloom = 0.06
 
-[node name="Dive" type="Node3D"]
+[node name="Dive" type="Node3D" unique_id=773133037]
 editor_description = "Kabin kapal selam: interior polos TANPA tekstur (material solid). Pemain duduk di Kursi, tanpa jalan/WASD. Mouse terkunci untuk melihat kabin 3D (SeatCamera); crosshair di tengah layar (KabinInteraksi) dipakai menekan tombol panel dengan klik kiri/E. Dunia laut (DiveMission) dirender di SubViewport DuniaLaut. Monitor kiri (RadarSonar) = peta/sonar (PetaViewport). Monitor kanan (KameraThermal) = layar mati, hanya menampilkan FOTO hasil TombolKamera."
 script = ExtResource("4_layar")
 
-[node name="CabinShell" parent="." instance=ExtResource("1_cabin")]
+[node name="CabinShell" parent="." unique_id=264387088 instance=ExtResource("1_cabin")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00900951, -0.0286032, 0.0516851)
 
-[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolKamera" index="0"]
+[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolKamera" index="0" unique_id=1493052617]
 script = ExtResource("3_tombol")
 Aksi = "Kamera"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolKamera/Klik"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolKamera/Klik" unique_id=1954966887]
 shape = SubResource("Box_tombol_kamera")
 
-[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolKanan" index="0"]
+[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolKanan" index="0" unique_id=576533575]
 script = ExtResource("3_tombol")
 Aksi = "Kanan"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolKanan/Klik"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolKanan/Klik" unique_id=2077687086]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.134836, -0.016254, 0.002002)
 shape = SubResource("Box_tombol_arah")
 
-[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolKiri" index="0"]
+[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolKiri" index="0" unique_id=11526604]
 script = ExtResource("3_tombol")
 Aksi = "Kiri"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolKiri/Klik"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolKiri/Klik" unique_id=1001689308]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.134836, -0.016254, 0.002002)
 shape = SubResource("Box_tombol_arah")
 
-[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolMaju" index="0"]
+[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolMaju" index="0" unique_id=1714712271]
 script = ExtResource("3_tombol")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolMaju/Klik"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolMaju/Klik" unique_id=959775680]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.134836, -0.016254, 0.002002)
 shape = SubResource("Box_tombol_arah")
 
-[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolMundur" index="0"]
+[node name="Klik" type="Area3D" parent="CabinShell/Interior/TombolMundur" index="0" unique_id=1648629738]
 script = ExtResource("3_tombol")
 Aksi = "Mundur"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolMundur/Klik"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CabinShell/Interior/TombolMundur/Klik" unique_id=954870032]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.134836, -0.016254, 0.002002)
 shape = SubResource("Box_tombol_arah")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=473375308]
 environment = SubResource("Env_kabin")
 
-[node name="LampuDarurat" type="OmniLight3D" parent="."]
+[node name="LampuDarurat" type="OmniLight3D" parent="." unique_id=109058418]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0.3)
 light_color = Color(1, 0.39, 0.16, 1)
 light_energy = 1.25
 omni_attenuation = 1.3
 
-[node name="LampuLayarSonar" type="OmniLight3D" parent="."]
+[node name="LampuLayarSonar" type="OmniLight3D" parent="." unique_id=381087105]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.56, 1.42, -0.98)
 light_color = Color(0.62, 0.85, 0.45, 1)
 light_energy = 0.55
@@ -88,7 +88,7 @@ light_specular = 0.0
 omni_range = 3.2
 omni_attenuation = 1.5
 
-[node name="LampuLayarTermal" type="OmniLight3D" parent="."]
+[node name="LampuLayarTermal" type="OmniLight3D" parent="." unique_id=352087188]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.88, 1.42, -0.98)
 light_color = Color(1, 0.55, 0.25, 1)
 light_energy = 0.4
@@ -96,20 +96,20 @@ light_specular = 0.0
 omni_range = 3.0
 omni_attenuation = 1.5
 
-[node name="Kursi" type="Node3D" parent="."]
+[node name="Kursi" type="Node3D" parent="." unique_id=1395743286]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0.56)
 script = ExtResource("2_seat")
 
-[node name="Camera3D" type="Camera3D" parent="Kursi"]
+[node name="Camera3D" type="Camera3D" parent="Kursi" unique_id=164828572]
 current = true
 
-[node name="PetaViewport" type="SubViewport" parent="."]
+[node name="PetaViewport" type="SubViewport" parent="." unique_id=42444095]
 disable_3d = true
 handle_input_locally = false
 size = Vector2i(640, 500)
 render_target_update_mode = 4
 
-[node name="Peta" type="Control" parent="PetaViewport"]
+[node name="Peta" type="Control" parent="PetaViewport" unique_id=16929695]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 640.0
@@ -117,21 +117,21 @@ offset_bottom = 500.0
 mouse_filter = 2
 script = ExtResource("6_peta")
 
-[node name="DuniaLaut" type="SubViewport" parent="."]
+[node name="DuniaLaut" type="SubViewport" parent="." unique_id=407116401]
 own_world_3d = true
 handle_input_locally = false
 size = Vector2i(640, 736)
 render_target_update_mode = 4
 
-[node name="DiveMission" parent="DuniaLaut" instance=ExtResource("5_dunia")]
+[node name="DiveMission" parent="DuniaLaut" unique_id=110135441 instance=ExtResource("5_dunia")]
 
 [node name="KameraKapal" parent="DuniaLaut/DiveMission/KapalSelamRig" index="1"]
 fov = 80.0
 
-[node name="KabinInteraksi" type="CanvasLayer" parent="."]
+[node name="KabinInteraksi" type="CanvasLayer" parent="." unique_id=817655169]
 layer = 5
 
-[node name="Crosshair" type="Control" parent="KabinInteraksi"]
+[node name="Crosshair" type="Control" parent="KabinInteraksi" unique_id=727580962]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -140,6 +140,8 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("7_interaksi")
+
+[node name="AudioKapal" parent="." unique_id=1858883906 instance=ExtResource("8_oe8xh")]
 
 [editable path="CabinShell"]
 [editable path="CabinShell/Interior"]
